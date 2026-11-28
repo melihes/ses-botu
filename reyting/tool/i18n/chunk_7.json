@@ -1,0 +1,2272 @@
+[
+{
+"k": "Kazanma şansı %{}",
+"t": 1,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Yapım maliyeti {} (kazanırsan ödenir)",
+"t": 1,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Tahmini kâr {}",
+"t": 1,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Teminat (iade edilir) {}",
+"t": 1,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Kalite çarpanın ×{} → puan {}",
+"t": 1,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Rakipler genelde bedelin %78-100'ü arasında teklif verir. Düşük teklif kazandırır ama kârı azaltır.",
+"t": 0,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Ekip",
+"t": 0,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Zarfı gönder",
+"t": 0,
+"f": "lib/ui/screens/tenders_screen.dart"
+},
+{
+"k": "Başarımlar {}/{}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Ödül dolabı {}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Koleksiyon {}/{}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Zenginler #{}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Şirket değeri {}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "★ {} prestij",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Her 30 günde bir Altın Anten Ödülleri dağıtılır. Kategorilerde barajı geçen programların ödül kazanır.",
+"t": 0,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Henüz kupan yok. İlk tören Gün {}'da!",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "{} · Gün {}",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Zenginler listesi Şirket Değeri'ne göre sıralanır. Şu an {}. sıradasın. Online sürümde bu listede gerçek oyuncular yarışacak.",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Lüks koleksiyonun. Sahip olmadıkların gölgede bekliyor!",
+"t": 0,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Sahipsin ✓",
+"t": 0,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Kazanıldı ✓",
+"t": 0,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Ödül: {} 💎",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Sen: {}. sıra · {}. İlk 100 için {} gerekiyor (%{} yoldasın).",
+"t": 1,
+"f": "lib/ui/screens/trophies_screen.dart"
+},
+{
+"k": "Ana ekran",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "KANAL",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "İNSAN KAYNAKLARI",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "STÜDYO",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Yapımlar",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "CANLI",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "FİLM YAPIM",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Sinema & haklar",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "VİDEOM",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Dijital · YouTuber'lar",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Sosyal",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Sosyal medya",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Takvim",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "ÖZEL GÜNLER",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Takvim & özel günler",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "ÇEKİM LOKASYONLARI",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Türkiye & dünya haritası",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "GENÇ YETENEKLER",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "YÖNETİM KURULU",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "REKLAM VERENLER",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Marka teklifleri",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "TESİSLER",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Stüdyo & ekipman",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "YAN İŞLER",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "SATIN ALMA",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Kanal & platform pazarı",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "DEVLET PROJELERİ",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Devlet ihaleleri",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Borsa",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "MEDYA BORSASI",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Banka",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "FİNANS",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Lüks",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "YAŞAM",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Lüks yaşam",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Kupalar",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "BAŞARIMLAR",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Kupalar & koleksiyon",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Online",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "SIRALAMA",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Online arena",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Şirket",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Para",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Yaşam",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "☁️ Bulutta kaydın var",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Bu hesapta daha ileri bir kariyer var (Gün {}). Telefondaki oyun: Gün {}. Hangisiyle devam edelim?",
+"t": 1,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Günlük görevler",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Prestij",
+"t": 0,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Gün {}",
+"t": 1,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "Gün {} · {}",
+"t": 1,
+"f": "lib/ui/shell.dart"
+},
+{
+"k": "ESM GAMES",
+"t": 0,
+"f": "lib/ui/splash.dart"
+},
+{
+"k": "Sürüm {}",
+"t": 1,
+"f": "lib/ui/splash.dart"
+},
+{
+"k": "TV Kanalı İmparatorluğu",
+"t": 0,
+"f": "lib/ui/widgets/brand_logo.dart"
+},
+{
+"k": "Saat {}:00",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Şimdi",
+"t": 0,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Bugün (Gün {})",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Gün {}–{}",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Bugün",
+"t": 0,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "7 gün",
+"t": 0,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "30 gün",
+"t": 0,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Net {}",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Grafik için birkaç gün oyna",
+"t": 0,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Gelir {}",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Gider {}",
+"t": 1,
+"f": "lib/ui/widgets/cash_chart.dart"
+},
+{
+"k": "Evet",
+"t": 0,
+"f": "lib/ui/widgets/common.dart"
+},
+{
+"k": "fill=\"{}\" stroke=\"#141014\" stroke-width=\"10\"",
+"t": 1,
+"f": "lib/ui/widgets/face.dart"
+},
+{
+"k": "fill=\"{}\" stroke=\"#141014\" stroke-width=\"7\"",
+"t": 1,
+"f": "lib/ui/widgets/face.dart"
+},
+{
+"k": "SAHNE 12 · ÇEKİM 3",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Atla! Bomba patlıyor!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Arkamızda helikopter var! 🚁",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Anahtarlar sende mi?!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Araba zaten yanıyor! 🔥",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu son görevim.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Hep böyle dersin… 😏",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Dublör hazır mı?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Patlama sayıyla: 3, 2, 1!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kırmızı kablo mu mavi mi?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "İkisi de kırmızı! 😱",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Pastayı kim attı?!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben değil, kedi! 😂",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Muz kabuğuna dikkat et!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Hangi muz kabu— ahh! 🤣",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kayınvalide geliyor!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Saklanın, çabuk! 😂",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu senin pijaman mı?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Hayır, düğün kıyafetim! 😅",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Kimse gülmesin!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Herkes gülüyor ama… 😂",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Yıllardır seni bekledim…",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Biliyorum. Affet beni.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu mektubu neden sakladın?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Seni korumak için…",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Babam bilmemeli.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Artık çok geç.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Yağmur hiç dinmeyecek mi?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Sen gidince başladı.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Herkes ağlıyor! 😢",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Mükemmeldi, çok gerçekti.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu ses de neydi?!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bodrum kapısı açık… 😨",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Işıkları kapatma!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben kapatmadım ki… 😱",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Arkana bakma!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "…Ne var arkamda? 👻",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kimse bu eve girmez.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "O zaman kim çaldı zili?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Sis makinesi fazla!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben de korktum açıkçası 😅",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu bankı hatırlıyor musun?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Burada tanışmıştık… ❤️",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Gitme, kal.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Uçağım bir saat sonra…",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Gün batımı senin için.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Sen benim gün doğumumsun 😍",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bir şey söylemem lazım…",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben de seni seviyorum. ❤️",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Kalpler eridi!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bir daha alalım, gözler daha nemli!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Işık hızına geç!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Motorlar dayanmaz kaptan! 🚀",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Bu gezegende hayat var.",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ve bize bakıyor… 👽",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Zaman çizgisi bozuldu!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Yarın dünden önce geldi! 😵",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Robot ne diyor?",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "\"Bip bop… arkadaş.\" 🤖",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Yeşil perde düştü!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Uzay biraz sallandı 😂",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Gökkuşağının sonuna gidelim!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Hazine orada mı? 🌈",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben konuşan bir ayıyım!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ben de uçan bir kurbağa! 🐸",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Seslendirme hazır!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Mikrofona daha yakın, tatlım! 🎙️",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ejderha geliyor!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Ama çok sevimli! 🐉",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Kestik! Çizimler harika!",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "Çocuklar bayılacak! 🎨",
+"t": 0,
+"f": "lib/ui/widgets/film_set.dart"
+},
+{
+"k": "ON AIR",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "%50 İNDİRİM",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "YENİ SEZON",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "HEMEN AL",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "SİNEMA",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "EN",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "IMAX",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "ATMOS",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "SATILIK",
+"t": 0,
+"f": "lib/ui/widgets/item_art.dart"
+},
+{
+"k": "Sade",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Herkese açık",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gökyüzü",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gül",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Nane",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gün batımı",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 2",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Okyanus",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 3",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Neon",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Elektrik",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 4",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Lav",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Zümrüt",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 5",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Yakut",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 6",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Yıldızlı gece",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gümüş defne",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 7",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Safir",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 8",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Altın defne",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 9",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Medya devi",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Stüdyo seviye 10",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gerçek oyuncu sıralamasında ilk 100",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "İlk 50",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gerçek oyuncu sıralamasında ilk 50",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gerçek oyuncu sıralamasında ilk 10",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Şampiyon",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gerçek oyuncu sıralamasında 1.",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "VIP",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "1000 💎 biriktir",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Profil çerçeven",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Gerçek oyuncular listesinde adının yanında görünür.",
+"t": 0,
+"f": "lib/ui/widgets/profile_frame.dart"
+},
+{
+"k": "Bu evde sır kalmadı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Annem ne der şimdi?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Çay demledim, gel otur.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sana güvenmiştim…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Komşu, duydun mu?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bakkala uğradın mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Akşama bize gelin!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu mahalle beni büyüttü.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yine mi sen?!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kapı açık kalmış!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ben demiştim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şaka değil, ciddiyim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dur! Polis!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ellerini göreyim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Arka sokağa kaçtı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Destek istiyorum!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Fermanım böyle!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Huzura çıkın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Saray entrikası bu!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Divan toplansın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hücuuum!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kale düşmeyecek!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sancağı kaldırın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu savaş bizim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "A şıkkı, son kararım!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Seyirciye soralım.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Telefon jokeri!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Doğru cevap…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Eşim bunu bilmez!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hayatım, emin misin?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kalpler bizden yana!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "İlk buluşmamız…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Çark dönüyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir sesli harf!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Pas geçiyorum.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "İflas olmasın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Döndüm!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu ses bambaşka!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Takımıma gel!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Tüylerim diken diken!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir dakika süren var!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Muhteşem!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Benden evet!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sahne senin!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ateşi yakın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dokunulmazlık bizde!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Oylama zamanı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kırmızı takım önde!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "İyi akşamlar.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şehirde trafik yoğun.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hava yarın güneşli.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Haberin devamı…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Son dakika!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Canlı bağlantı var.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dünyadan haberler…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ana haberdeyiz.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sözümü kesmeyin!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ama efendim…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Rakamlar ortada!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir saniye, bir saniye!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Olay yerindeyiz.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Beni duyuyor musun?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Görüntüler biraz sonra.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Stüdyoya dönelim.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sandıklar açılıyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Fark kapanıyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Son durum…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gece uzun olacak.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bomba bir haber!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kimle görüldü?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kulis kaynayıp duruyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bunu kimse bilmiyordu!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Buraya bakın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kimin tasarımı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Göz kamaştırıcı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Flaşlar patlıyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir fotoğraf lütfen!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yorum yok!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Arabaya bin, hadi!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yeni aşk mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Teşekkür ederim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Zarfı açıyorum…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu gece unutulmaz!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Günaydın Türkiye!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kahveler hazır!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bugün tarifimiz…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Güne enerjik başlayın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hoş geldin!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Anlat bakalım…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Alkışlar konuğumuza!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu hikâye efsane!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Geçen gün dolmuşta…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Durun daha bitmedi!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ön sıra hazır mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kayınpederim dedi ki…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kuyruk burada mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yanlış kapı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kostüm kaşındırıyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sahnede şaşırdım!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mutlu yıllar!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Havai fişekler!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yeni yıl, yeni reyting!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şimdi sessizlik…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kartal avlanıyor.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dağların efendisi.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Doğa uyanıyor.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mercanların arasında…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ne renkli balıklar!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Derinlere iniyoruz.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Okyanusun sırrı.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Binlerce yıl önce…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu taşlar konuşuyor.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Antik bir kent.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kayıp hazine…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kalkışa 3, 2, 1…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yörüngedeyiz!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dünya ne kadar küçük.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Houston değil, Ankara!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Maçın özeti…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Penaltı mıydı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hakem kararı tartışılır.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Haftanın golü!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gooool!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ofsayt!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kaleci uçtu!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Üçlük!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Smaç!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mola istendi!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Son saniye basketi!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Derbi ateşi!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Tribünler coştu!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kırmızı kart!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu maç tarihe geçer!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kupa bizim!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Uzatmalara gidiyoruz!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Penaltılar!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şampiyon!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hop hop hop!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yaşasın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hadi oynayalım!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir varmış bir yokmuş…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Merhaba çocuklar!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Arkanda arkanda!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kim gizledi topu?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hep birlikte!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dikkat, fokurduyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hipotezimiz doğru!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gözlükleri takalım.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Vay canına!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hep bir ağızdan!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Lalala ♪",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Alkışlar minik yıldıza!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir daha söyle!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Film başlıyor! 🍿",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şşş, sessiz olun!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu sahne efsane!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mısır kimde?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Motor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kestik!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir daha alalım!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Işıklar hazır mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sahne 12, çekim 3!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mükemmeldi, kestik!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yayına 5 dakika!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kameralar hazır!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Reji, beni duyuyor musun?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Reklamdan dönüyoruz.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Diyete başladım…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Buzdolabı geri çağırdı! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Sette ne oldu?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kostümüm yırtıldı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yeni projen ne?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şimdilik sır! 🤫",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kahveler hazır mı? ☕",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bugün tarifimiz ne?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Fırında mantı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Telefonumu sessize aldım…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Şimdi o bana küs! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Spor salonuna yazıldım.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "En çok kartım çalıştı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Doktor bey, unutkanım.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ne zamandan beri?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ne zamandan beri ne?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bilmem ki! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mavi takım dubayı düşürdü!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Skor 3-2, Mavi önde!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kırmızı takım geri döndü!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Eşitlik! 4-4!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Dokunulmazlık kimin?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "MAVİ TAKIMIN! 🏆",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gökkuşağında kaç renk var?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "C şıkkı, 7! Son kararım.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Doğru cevap… C!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kazandım! 🎉",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Çark dönüyor…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "5.000 puan! 🎉",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir harf alayım: R!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Tahtada 2 tane R var!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Eşinin en sevdiği yemek?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mantı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kartı açıyoruz…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Karnıyarık! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "♪ Uzun ince bir yoldayım ♪",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "3 jüri döndü! 🔥",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gözlerinizi kapatmayın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Vay canına! 😱",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu evden gidiyorum!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Gidemezsin… bir sır var.",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Mektubu sen mi sakladın?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Seni korumak için!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Anahtarı kim aldı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ben… ama içeride kaldı! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kapılar kapansın!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hünkârım, ihanet var!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kıpırdama, polis!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yanlış adamı yakaladınız!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "34. dakika… şut!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "GOOOL! 1-0! ⚽",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Son dakika, penaltı!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "GOL! Tribünler yıkılıyor!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Son saniye… üçlük!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ve basket! 🏀",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bakın, rakamlar ortada!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Hangi rakamlar? 😤",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Ünlü çift barıştı mı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kaynaklar evet diyor! 😍",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bu elbise kimin?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yerli bir tasarımcı! ✨",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "♪ La la la ♪",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Topu kim sakladı?",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Arkanda, arkanda! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Kestik! Mükemmeldi! 👏",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Duygu daha yoğun olsun!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Repliğimi unuttum…",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Bir daha alalım! 😂",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "Yayındayız!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "HA HA HA",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "HA HA HA!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "SON DAKİKA • Reytingler açıklandı • Yarın hava güneşli • Borsa güne yükselişle başladı •  ",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "TARTIŞMA",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "CANLI TARTIŞMA • Gündemin en sıcak konusu • Telefonla bağlanabilirsiniz •  ",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "SEÇİM ÖZEL • Sandıkların yüzde 64'ü açıldı • Sonuçlar canlı yayında •  ",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "FLAŞ!",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "HAHAHA",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "SKORLAR • Kartallar 2-1 Şimşekler • Martılar 0-0 Kartallar • Yıldızlar 3-2 Boğalar •  ",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "YÖNETMEN",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "SAHNE 12",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+},
+{
+"k": "REC",
+"t": 0,
+"f": "lib/ui/widgets/scene.dart"
+}
+]

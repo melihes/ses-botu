@@ -23,6 +23,7 @@ Future<void> main() async {
     DeviceOrientation.landscapeRight,
   ]);
   await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  await Lang.load();
   runApp(const ReytingApp());
 }
 
@@ -135,7 +136,13 @@ class _ReytingAppState extends State<ReytingApp> with WidgetsBindingObserver {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<String>(
+        valueListenable: Lang.code,
+        // dil değişince bütün ekranlar yeni dille baştan kurulur
+        builder: (_, lang, _) => KeyedSubtree(key: ValueKey(lang), child: _app(context)),
+      );
+
+  Widget _app(BuildContext context) {
     final g = _game;
     final app = MaterialApp(
       title: 'Reyting',

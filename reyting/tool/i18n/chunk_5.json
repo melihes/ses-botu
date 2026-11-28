@@ -1,0 +1,2292 @@
+[
+{
+"k": "Mavi takım",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kırmızı takım",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "ilk dubayı düşürdü",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "halatın sonuna ilk ulaştı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "topu potaya attı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "denge parkurunu bitirdi",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "bayrağı kaptı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "eşitlik!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} önde!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} {}! Skor {}-{}, {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🏝️ {} {} · skor {}-{}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Haydi! Pes etmek yok!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bu sayı aileme gelsin!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kumdan ayaklarım yandı ama değdi!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Daha bitmedi!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Türkiye'nin en yüksek dağı hangisidir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Erciyes",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Uludağ",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kaçkar",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bir yılda kaç hafta vardır?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Gökkuşağında kaç renk vardır?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Hangisi bir gezegen değildir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Mars",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Venüs",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Jüpiter",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Suyun kaynama noktası (deniz seviyesinde) kaç derecedir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kapadokya hangi bölgededir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bir futbol takımı sahada kaç kişidir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Hangisi bir müzik aletidir?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bağlama",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kepçe",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Merdane",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Süzgeç",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "SORU",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sıradaki ödül {} ₺",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Soru {}, {} lira için: {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} şıkkı… {}, son kararım!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Doğru cevap… {}! Tebrikler, {} lira kazandınız!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ah! Doğru cevap {} olacaktı… Yarışmamız burada bitiyor.",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kazanç {} ₺",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "İFLAS! 😱",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Çark dönüyor… dönüyor… {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bir harf alayım: {}!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Maalesef tahtada {} yok.",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Tahtada {} tane {} var! 🎉",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "TUR",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Eşinizin en sevdiği yemek ne?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Mantı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Karnıyarık",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Lahmacun",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Menemen",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "İlk buluşmanız nerede oldu?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sahilde",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sinemada",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Otobüste",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Düğünde",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Evde bulaşığı kim yıkar?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ben",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Makine",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kimse",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}! Kesin {}!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "10 puan! 🎉",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Olmadı! 😂",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kartı açıyoruz… \"{}\"! {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "♪ Gönlümün içinde bir şarkı var… ♪",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🎻 Kemanla zor bir parça çalıyor…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🤸 Akrobasi gösterisi başladı!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "♪ Uzun ince bir yoldayım… ♪",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Jüriden kimse dönmedi… 😢",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "İnanılmaz!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} jüri döndü! {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "DÖNEN JÜRİ",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "YARIŞMACI",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bu evden gidiyorum! Artık dayanamıyorum!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Gidemezsin… Sana söylemem gereken bir şey var.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "O mektubu sen mi sakladın?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Seni korumak için yaptım, inan bana!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yıllardır bu sırrı nasıl taşıdın?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Her gece aynı rüyayı gördüm… artık bitmeli.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kapıdaki adam kimdi?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Babanın eski ortağı… geri döndü.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Seni seviyorum, hep sevdim.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Neden şimdi? Neden bu kadar geç?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Anlatıcı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🎻 Hüzünlü müzik yükseliyor…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "⚡ Kapı çarpıyor!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "📱 Telefon çalıyor… ekranda bilinmeyen numara.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "📺 Sosyal medyada gündem: \"{}…\"",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Boğaz'da balık bolluğu: tezgâhlarda fiyatlar düştü.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yarın Karadeniz'de sağanak, Akdeniz'de güneşli hava bekleniyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kapadokya'da balon turları rekor kırdı.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yerli otomobil fuarına ziyaretçi akını.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Öğrenciler bilim olimpiyatından altın madalyayla döndü.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Şehirde yeni metro hattı yarın açılıyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "İyi akşamlar. {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🔴 SON DAKİKA · {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Muhabirimiz {} olay yerinde. Buyurun…",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Teşekkürler. Şu an bulunduğum noktada yoğun bir ilgi var…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "EV SAHİBİ",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "DEPLASMAN",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Puanlar paylaşıldı.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Tebrikler!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ve maç bitiyor! Sonuç {}-{}! {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ev sahibi",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Konuk takım",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}'. GOOOOL! {} ağları sarstı! {}-{}!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "⚽ {}' GOL · {} {}-{} {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Muhteşem bir vuruş! Kaleci sadece baktı!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}'. Kaleci uçtu, gol yok! İnanılmaz kurtarış!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}'. Sarı kart! Hakem cebine gitti.",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bence doğru karar, ayak yüksekte.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}'. Top orta sahada, tribünler coşuyor!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} havalimanında görüntülendi, yanındaki gizemli kişi kim?",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kırmızı halıda yılın elbisesi! Herkes onu konuşuyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ünlü çiftten barışma sinyali geldi!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} yeni albümünün ilk şarkısını bizimle paylaştı!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bence aşk var! 😍",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ben zaten biliyordum!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kaynaklarımız doğruluyor…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bozkurt sürüsü karlı tepede avını bekliyor…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Mercanların arasında renkli balıklar dans ediyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bu antik kent yüzyıllardır sırrını saklıyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Gökyüzünde milyonlarca yıldız… ve uzakta bir kuyruklu yıldız.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Leylekler binlerce kilometrelik yolculuğa çıkıyor.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Hadi çocuklar, hep birlikte sayalım: bir, iki, üç!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bugün renkleri öğreniyoruz! Bu ne renk?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kim dans etmek istiyor? Herkes ayağa!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Çocuklar",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🎈 Yaşasııın!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "🎵 La la la!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "👏 Bir daha, bir daha!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Stüdyo ışıkları yanıyor…",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Online sistem hazırlanıyor…",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Kayıtların okunuyor…",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Yayın akışı hazırlanıyor…",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Reytingler hesaplanıyor…",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Yayındasın!",
+"t": 0,
+"f": "lib/main.dart"
+},
+{
+"k": "Geç",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "ALTIN ANTEN ÖDÜLLERİ",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "Kırmızı halıda yıldızlar, flaşlar patlıyor…",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "{} kategoride {} aday!",
+"t": 1,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "Ve ödül gidiyor…",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "Adaylar…",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "🎉 Kazandın! +15 prestij, +3 💎",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "Bu sefer rakip kazandı. Bir dahaki törene!",
+"t": 0,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "{}/{} · dokun: sonraki",
+"t": 1,
+"f": "lib/ui/dialogs/award_ceremony.dart"
+},
+{
+"k": "📰 SEN YOKKEN · ANA HABER",
+"t": 0,
+"f": "lib/ui/dialogs/bulletin.dart"
+},
+{
+"k": "haberler geliyor…",
+"t": 0,
+"f": "lib/ui/dialogs/bulletin.dart"
+},
+{
+"k": "bülten bitti",
+"t": 0,
+"f": "lib/ui/dialogs/bulletin.dart"
+},
+{
+"k": "{} gün geçti · {}",
+"t": 1,
+"f": "lib/ui/dialogs/bulletin.dart"
+},
+{
+"k": "Raporu gör",
+"t": 0,
+"f": "lib/ui/dialogs/bulletin.dart"
+},
+{
+"k": "Karar zamanı",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Altın Anten Ödülleri",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "{} ödül kazandın! 🏆",
+"t": 1,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Bu sefer olmadı…",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Her ödül: +15 prestij, +3 💎",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Reytinglerini yükselt, 30 gün sonra yeni tören var.",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Aday: {}",
+"t": 1,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "KAZANDI",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Aday",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Tören bitti",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Küçült",
+"t": 0,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Seçmezsen \"{}\" otomatik seçilir.",
+"t": 1,
+"f": "lib/ui/dialogs/events_dialogs.dart"
+},
+{
+"k": "Şirketim",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Kanal",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "{} farklı logo mümkün",
+"t": 1,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Şirket adı",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "İsim öner",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Kanal adı",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Sembol",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Renk",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Çerçeve",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Rastgele",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "🎬 Yapım şirketini kur",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Şirket kimliği",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Her yeni yapımın başında bu logo ekrana gelir.",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Şirketi kur ve başla",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "Kaydet",
+"t": 0,
+"f": "lib/ui/dialogs/identity_dialog.dart"
+},
+{
+"k": "🎯 Günlük görevler",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "🔥 {} gün seri",
+"t": 1,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Her gün 3 yeni görev. Gece yarısı yenilenir.",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "{}/{} · ödül {} 💎 + {}",
+"t": 1,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "ALINDI",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Ödülü al",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Devam ediyor",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "⏳ Önce görevi tamamla: {} ({}/{})",
+"t": 1,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "🎁 Günlük giriş ödülü",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "{}. gün üst üste geldin!",
+"t": 1,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "{}. gün",
+"t": 1,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Her gün gelirsen ödül büyür (7. günde en yüksek). Bir gün kaçırırsan seri sıfırlanır.",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Topla!",
+"t": 0,
+"f": "lib/ui/dialogs/missions_dialog.dart"
+},
+{
+"k": "Rıza Bey",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Nevin Hanım",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Cemil Bey",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Saadet Hanım",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Ferhat Bey",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Leyla Hanım",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Hoş geldiniz! Fiyatımız belli ama konuşuruz.",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "İstenen: {}",
+"t": 1,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Kasan: {}",
+"t": 1,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Satıcı · {}",
+"t": 1,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "{}  Sabır ",
+"t": 1,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Sen",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Satıcı",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "🎉 Anlaşma tamam! Hayırlı olsun.",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Harika!",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Teklifin",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Teklif ver",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Kabul: {}",
+"t": 1,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Kasanız bu parayı karşılamıyor.",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Anlaştık!",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "İpucu: Satıcının gizli bir taban fiyatı var. Çok düşük teklif sabrını tüketir; sabrı biterse 3 gün masaya dönmez.",
+"t": 0,
+"f": "lib/ui/dialogs/negotiation_dialog.dart"
+},
+{
+"k": "Sen yokken",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "{} gün geçti",
+"t": 1,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": " · en fazla {} saat işlenir",
+"t": 1,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "yarı",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "{} dk uzaktaydın{} · kanal {} hızda çalıştı",
+"t": 1,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Kasa değişimi",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "💡 Kasa eksiye düştü. Yayına program koy, gereksiz kadroyu çıkar ya da Banka'dan kredi çek.",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "VIP paketle (Mağaza) 16 saate kadar, tam hızda işlenir.",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Tamam",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Reklam geliri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Kanal gelirleri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Sinema gişesi",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Platform aboneleri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Holding işletmeleri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "YouTuber gelirleri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Sponsorlar",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Ödenen maaşlar",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Stüdyo kirası",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Ekipman bakımı",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Kredi taksitleri",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Olaylar ({})",
+"t": 1,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Ortalama reyting",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Biten çekimler",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Biten filmler",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Biten sezonlar",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Genel Müdür yeniledi",
+"t": 0,
+"f": "lib/ui/dialogs/offline_dialog.dart"
+},
+{
+"k": "Ayarlar",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Logo ve isim",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "🎬 Açılış logosu",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Yeni yapım başlarken şirket logon ekrana gelsin",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "🔔 Bildirimler",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Çekim bitince, özel gün yaklaşınca ve uzun süre girmezsen haber ver",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "🎭 Kulis dramaları",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Kadrodaki aşklar, kavgalar, yıldız talepleri ne sıklıkla çıksın?",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Test modu · zaman hızı",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Denemeyi kolaylaştırmak için. Normalde 1 oyun günü = 1 dakika.",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "⚠️ Bu kariyerde test modu kullanıldı: online sıralamaya giremez (bulut yedeği çalışır).",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "10× hızlı",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "60× hızlı",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Test modu açılsın mı?",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Hızlı zaman sadece denemek içindir. Bir kez kullanırsan bu kariyer online zenginler listesine bir daha giremez (kayıt buluta yedeklenmeye devam eder). Listeye girmek için sonra yeni kariyer başlatman gerekir.",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Yine de aç",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Reklam gizlilik ayarları",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Hesabı başka cihaza taşı",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Hesabımı sil",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Hesabın silinsin mi?",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Online hesabın, bulut kaydın ve zenginler listesindeki yerin kalıcı olarak silinir. Telefondaki oyunun kalır; istersen \"Oyunu sıfırla\" ile onu da silebilirsin. Satın aldığın Reklamsız/VIP hakları Google Play hesabına bağlıdır, geri yüklenebilir.",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Kalıcı olarak sil",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Hesabın ve sunucudaki verilerin silindi.",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Oyunu sıfırla",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Oyunu sıfırla?",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Tüm ilerlemen silinecek ve Gün 1'den başlayacaksın.",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Sıfırla",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "Reyting · v1.2.0",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "📺 Reklam hazırlanıyor, biraz sonra tekrar dene.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Reklam sonuna kadar izlenmedi, ödül verilmedi.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Mağaza",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Ücretli ürünler Google Play üzerinden yüklenen sürümde açılır.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Ücretsiz",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Reklam izle, {} kazan",
+"t": 1,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Kısa bir reklam izle, kasana para eklensin.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "İzle",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Çekim hızlandır, aday yenile, gözlemci gönder.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Oyun parası",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "{} oyun parası",
+"t": 1,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Tutar şirketin büyüdükçe artar ({} günlük kazanç).",
+"t": 1,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Özel",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Reklamsız ✓",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Reklamsız oyun",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Araya giren reklamlar kalkar (ödüllü reklamları istersen izlemeye devam edersin).",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Alındı",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "VIP ✓",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "VIP paket",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Çevrimdışı 16 saat tam hızda kazanç, reklamsız oyun, +300 💎.",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Satın alımları geri yükle",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Kısa bir reklam izle, kasana eklensin",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Kapat",
+"t": 0,
+"f": "lib/ui/dialogs/shop_dialog.dart"
+},
+{
+"k": "Hoş geldin patron! 🎬",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Küçük bir yerel kanalın sahibisin. Hedefin: Türkiye'nin en büyük medya imparatorluğunu kurmak. Her şey kurgusal, her şey senin elinde!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "1 · Kadronu kur",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Senarist, yönetmen, oyuncu ve sunucu işe al. Yetenekleri arttıkça maaşları da artar. Arada bir ★ yıldızlar çıkar, kaçırma!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "2 · Program üret",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Tür seç, sonra formatını seç. Her türün seviyeleri var: bilgi yarışmasından başlayıp dev ada yarışmasına kadar çıkabilirsin. Üst formatlar pahalı ama reytingi uçurur.",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "3 · Yayına koy, reklamı ayarla",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Hazır programı bir kuşağa koy. Reklam süresini kaydır: reklam uzarsa gelir artar ama izleyici kaçar. En iyi noktayı bulmak senin işin!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "4 · Paranı büyüt",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Film çek, vizyona sok, platformlara sat; haklar sende kalsın. YouTuber transfer et, holding kur, rakip kanalları satın al. Yatlar, adalar seni bekliyor!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "5 · Büyük oyna",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Bütçeyi yükselt, ünlü konuk getir, Kapadokya'da ya da Paris'te çekim yap. Genç yetenekleri ajansında yetiştir, yıldız yapıp sat. Markalar zamanla kapını çalar.",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "6 · Zaman akıyor",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "1 oyun günü = 1 dakika. Maaşlar ve kira her gün ödenir. Sen yokken kanalın 8 saate kadar yarı hızda çalışır; yönetim kuruluna uzman yöneticiler alırsan işler sen yokken de iyi gider. Başındayken çıkan senaryo kararları ekstra reyting getirir!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Öğretici · {}/{}",
+"t": 1,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Atla",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Başla!",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "İleri",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "🎯 Görev {}/{}",
+"t": 1,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "🎯 Görev {}/{} · {}",
+"t": 1,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "{} Ödül: {} 💎",
+"t": 1,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Git",
+"t": 0,
+"f": "lib/ui/dialogs/tutorial.dart"
+},
+{
+"k": "Ajans seviyesi {}/{}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Ajans henüz kurulmadı",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Günde {} genç · potansiyel en fazla {} · akademi {}/{} · gelişim ×{}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Genç yetenekleri keşfet, yetiştir, yıldız yap; sonra kendi dizilerinde oynat ya da rakiplere sat.",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "🏆 Efsaneler akademisi!",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Sonraki: {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Kuruluş: {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": " · Stüdyo sv {} gerekli",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Potansiyel {} · akademi {} · transfer listesi {}{}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Yükselt",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Ajansı kur",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Genç yetenekler {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Akademi {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Transfer pazarı {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": " · {} teklif",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Satış{}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Gözlemci gönder · 2 💎",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Her gün yeni gençler gelir. Potansiyel (⭐) ne kadar yüksekse o kadar büyük yıldız olur. Akademide hızlı gelişirler; kadroya alınca dizilerinde oynarlar ve şöhret kazanırlar.",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Bugünlük aday kalmadı.",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "İmzala · {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Akademidekiler her gün gelişir (yaş 26'ya kadar). Hazır olduklarında kadroya al.",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Akademin boş. \"Genç yetenekler\" sekmesinden imzala.",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Kadroya al",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Satıştan çek",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Satışa çıkar",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Başka ajansların yetiştirdiği hazır yıldızlar. Şöhretleri programlarının reytingini artırır. Liste 3 günde bir yenilenir. (Gerçek oyuncularla takas online sürümde açılacak.)",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Transfer · {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Satışa çıkardığın kişilere rakip kanallar her gün teklif yapar (3 gün geçerli). Toplam satış: {} kişi · {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Gelen teklifler",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "{} → {}: {} (değeri {}, {}) · {} gün",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Kabul",
+"t": 0,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Hemen sat {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "{} satılsın mı?",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Ajanslara hemen {} karşılığında satılır.",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Yetenek {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Potansiyel {} · şöhret {} · değer {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "📣 Tanıtım {}",
+"t": 1,
+"f": "lib/ui/screens/agency_screen.dart"
+},
+{
+"k": "Kredi, büyümeyi hızlandırır ama taksitler her 7 günde bir otomatik kesilir. Kasa eksiye düşerse yeni yatırım yapamazsın. En fazla 3 açık kredi.",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Kredi teklifleri",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "{} haftalık taksit × {}",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Toplam faiz {} · geri ödeme {}",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Krediyi çek",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "{} kredi çekilsin mi?",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Her 7 günde bir {} kasandan otomatik kesilecek ({} taksit).",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Çek",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Açık kredilerim · {}",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Borcun yok. Tebrikler! 🎉",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Kalan {} taksit × {} · sonraki: Gün {}",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Kalan borç",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Erken kapat · {}",
+"t": 1,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Erken kapatmada kalan borçtan %10 indirim yapılır.",
+"t": 0,
+"f": "lib/ui/screens/bank_screen.dart"
+},
+{
+"k": "Sen telefon başında değilken işleri yöneticiler yürütür. Orta seviye yöneticiler ucuzdur ama az kazandırır; uzmanlar pahalıdır ama çok daha yüksek kâr getirir. Adaylar 5 günde bir yenilenir (sıradaki: {} gün sonra). Toplam maaş: {}/gün",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Stüdyo seviyesi {} ile açılır",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "+{} {} · {}/gün",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Kov",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "{} kovulsun mu?",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Otomatik işler duracak.",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Koltuk boş",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Adaylar",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Daha iyisini bul",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "🏅 Uzman",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "İyi",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "{} · {} {} · +{} · {}/gün",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Al {}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Yerel",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Bölgesel",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Ulusal",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Büyük",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Marka seviyesi: {}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Anlaşma geliri {}/gün",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "🤖 Pazarlama Müdürü teklifleri otomatik kabul ediyor",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Prestijin, şöhretli oyuncuların ve büyüklüğün arttıkça daha büyük markalar kapını çalar. Teklifler 3 gün geçerlidir.",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Şu an bekleyen teklif yok. Yayındaki programların ve ünlü kadron arttıkça teklif gelir.",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Tek seferlik +{}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": " · reyting -%{}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "+{}/gün × {} gün = {}{}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "{} gün geçerli",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Süren anlaşmalar",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Ürün yerleştirme · {}",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Henüz anlaşma yok.",
+"t": 0,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "+{}/gün · {} gün",
+"t": 1,
+"f": "lib/ui/screens/board_screen.dart"
+},
+{
+"k": "Yayın akışı",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Reyting raporu · Gün {}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Reyting raporu",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Rakip kanallar zamanla güçlenir ve seyirci çalar.",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Rakip baskısı -{}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "🏆 Prime time birinciliği: {}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Reklam: ⭐ En iyi bugünkü geliri en yükseğe çıkarır. 🌱 Az reklam izleyici sadakati kazandırır (reytinge +%25'e kadar), 💸 çok reklam sadakati eritir. Reklam talebi her gün değişir.",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "İlk rapor yarın sabah gelecek. Programlarını yayına koy!",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sen: {}.",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "{} M potansiyel · reklam ×{}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Bu kuşak boş — ekranda test kartı dönüyor 📺",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Hazır programın yok. Yapım'dan yeni program çek.",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "⚠️ Aynı türden çok program: reyting -{}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "🤝 {} · +{}/gün · {}g",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "{} · Bölüm {}/{}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Reklam: {} dk/saat",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "İzleyici kaybı {}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "🌱 Az",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sadakat büyür",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "⭐ En iyi",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "En yüksek gelir",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "💸 Çok",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sadakat erir",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "{} · {} dk",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "+{}/gün",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sadakat +%{} · reklam talebi bugün ×{}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Gelir/gün",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sezon geliri",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Kuşak değiştir",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Yayından kaldır",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Yayından kaldırılsın mı?",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "\"{}\" sezonu erken bitecek. Ekip serbest kalır.",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Kaldır",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "\"{}\" hangi kuşağa geçsin?",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Sezon kesilmez. Hedef kuşak doluysa iki program yer değiştirir.",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Boş",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "Yer değiştirir: {}",
+"t": 1,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "▲ daha iyi",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "▼ daha zayıf",
+"t": 0,
+"f": "lib/ui/screens/broadcast_screen.dart"
+},
+{
+"k": "{}. yayın yılı · Gün {} · {}",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "{} {} sürüyor",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Yaklaşan özel günler",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "🌍 Kilitli dünya günleri gösteriliyor",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "🌍 Kilitli dünya günlerini göster",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Özel günden 10 gün önce \"Özel bölüm hazırla\" açılır. Uygun türdeki programın o günlerde büyük reyting alır ve sponsor geliri getirir. Dünya özel günleri için o ülkede çekim lokasyonun olmalı (Harita). Bayramlarda sinema salonları dolar.",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "{} · {}. yıl",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": " · Türkiye",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Şimdi!",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Yarın",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "{} gün",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "+%{} reyting",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Tüm filmler",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Tatil: izleyici -%{}",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "🔒 {} lokasyonu gerekli (Harita)",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "✅ Hazır: {}",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "{} {} hazırla",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Özel bölüm {} gün sonra hazırlanabilir.",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Yayında ya da çekimde uygun program yok. Uygun türler: {}.",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "yurt dışı satışından",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "1,5 katını",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "%90'ını",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Özel bölüm, özel gün boyunca reytingi +%{} artırır ve {} maliyetin {} geri getirir.",
+"t": 1,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Yayında",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Çekimde",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "Hazır ✅",
+"t": 0,
+"f": "lib/ui/screens/calendar_screen.dart"
+},
+{
+"k": "TV kanalları · {}/{}",
+"t": 1,
+"f": "lib/ui/screens/channels_screen.dart"
+}
+]

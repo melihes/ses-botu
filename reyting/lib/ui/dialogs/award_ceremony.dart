@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import '../../core/format.dart';
 import 'dart:math';
 
@@ -145,7 +146,7 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
                   ),
                   onPressed: _finish,
                   icon: const Icon(Icons.skip_next_rounded),
-                  label: const Text('Geç', style: TextStyle(fontWeight: FontWeight.w800)),
+                  label: const Tx('Geç', style: TextStyle(fontWeight: FontWeight.w800)),
                 ),
               ),
             ),
@@ -163,8 +164,8 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
         child: Transform.scale(
           scale: 0.85 + a * 0.15,
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text('🏆', style: TextStyle(fontSize: small ? 46 : 64)),
-            Text('ALTIN ANTEN ÖDÜLLERİ',
+            Tx('🏆', style: TextStyle(fontSize: small ? 46 : 64)),
+            Tx('ALTIN ANTEN ÖDÜLLERİ',
                 style: TextStyle(
                   fontSize: small ? 24 : 34,
                   fontWeight: FontWeight.w900,
@@ -173,10 +174,10 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
                   shadows: const [Shadow(color: Color(0xFFB8860B), blurRadius: 18)],
                 )),
             const SizedBox(height: 6),
-            Text('Kırmızı halıda yıldızlar, flaşlar patlıyor…',
+            Tx('Kırmızı halıda yıldızlar, flaşlar patlıyor…',
                 style: TextStyle(color: Colors.white70, fontSize: small ? 12 : 15)),
             const SizedBox(height: 4),
-            Text('${widget.results.length} kategoride ${widget.channel} aday!',
+            Tx('${widget.results.length} kategoride ${widget.channel} aday!',
                 style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: small ? 13 : 16)),
           ]),
         ),
@@ -194,7 +195,7 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
       child: Column(children: [
         Opacity(
           opacity: appear.clamp(0.0, 1.0),
-          child: Text(trUpper(r.category),
+          child: Tx(trUpper(r.category),
               textAlign: TextAlign.center,
               style: TextStyle(
                   fontSize: small ? 18 : 24,
@@ -220,7 +221,7 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
                     width: revealed && n == winner ? 2.5 : 1.2,
                   ),
                 ),
-                child: Text(
+                child: Tx(
                   n == r.nominee ? '⭐ $n' : n,
                   style: TextStyle(
                     color: revealed && n != winner ? Colors.white38 : Colors.white,
@@ -237,17 +238,17 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
             offset: Offset(shake, 0),
             child: Opacity(
               opacity: (p / 1.0).clamp(0.0, 1.0),
-              child: Text('✉️', style: TextStyle(fontSize: small ? 42 : 60)),
+              child: Tx('✉️', style: TextStyle(fontSize: small ? 42 : 60)),
             ),
           ),
-          Text(p > 1.6 ? 'Ve ödül gidiyor…' : 'Adaylar…',
+          Tx(p > 1.6 ? 'Ve ödül gidiyor…' : 'Adaylar…',
               style: TextStyle(color: Colors.white70, fontSize: small ? 14 : 18, fontStyle: FontStyle.italic)),
         ] else ...[
           Transform.scale(
             scale: Curves.elasticOut.transform(((p - 3.0) / 0.9).clamp(0.0, 1.0)),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Text(r.won ? '🏆' : '👏', style: TextStyle(fontSize: small ? 40 : 56)),
-              Text(winner,
+              Tx(r.won ? '🏆' : '👏', style: TextStyle(fontSize: small ? 40 : 56)),
+              Tx(winner,
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: small ? 18 : 24,
@@ -255,7 +256,7 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
                     color: r.won ? const Color(0xFFFFD43B) : Colors.white70,
                   )),
               const SizedBox(height: 4),
-              Text(
+              Tx(
                 r.won ? '🎉 Kazandın! +15 prestij, +3 💎' : 'Bu sefer rakip kazandı. Bir dahaki törene!',
                 style: TextStyle(
                     color: r.won ? AppColors.green : Colors.white54,
@@ -266,7 +267,7 @@ class _AwardCeremonyState extends State<AwardCeremony> with SingleTickerProvider
           ),
         ],
         SizedBox(height: small ? 4 : 10),
-        Text('$_step/${widget.results.length} · dokun: sonraki',
+        Tx('$_step/${widget.results.length} · dokun: sonraki',
             style: const TextStyle(color: Colors.white30, fontSize: 11)),
       ]),
     );

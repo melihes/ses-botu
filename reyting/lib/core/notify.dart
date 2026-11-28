@@ -10,6 +10,7 @@ import '../engine/economy.dart';
 import '../engine/game.dart';
 import '../models/models.dart';
 import 'format.dart';
+import 'translate.dart';
 
 /// Telefon bildirimleri: oyun kapalıyken olacakları önceden zamanlar
 /// (çekim bitti, özel gün geliyor, sen yokken kazandın). Oyun açılınca
@@ -82,6 +83,8 @@ class Notify {
 
   static Future<void> _at(int id, Duration after, String title, String body) async {
     if (after.inSeconds < 60) return;
+    title = tr(title);
+    body = tr(body);
     await _p.zonedSchedule(
       id: id,
       scheduledDate: tz.TZDateTime.now(tz.UTC).add(after),

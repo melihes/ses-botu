@@ -94,7 +94,7 @@ class _CashCard extends StatelessWidget {
                 ),
               ),
               const Spacer(),
-              Text(
+              Tx(
                 '${net >= 0 ? '▲' : '▼'} ${fmtSigned(net)}/gün',
                 style: TextStyle(
                   fontSize: 12,
@@ -107,7 +107,7 @@ class _CashCard extends StatelessWidget {
           FittedBox(
             alignment: Alignment.centerLeft,
             fit: BoxFit.scaleDown,
-            child: Text(
+            child: Tx(
               fmtFull(game.cash),
               style: TextStyle(
                 fontSize: 28,
@@ -164,7 +164,7 @@ class _CashCard extends StatelessWidget {
             _GoalRow(game: game),
           ] else if (ev != null) ...[
             const SizedBox(height: 4),
-            Text(
+            Tx(
               '${ev.title} — ${ev.body}',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -477,7 +477,7 @@ class _MiniButton extends StatelessWidget {
               children: [
                 Icon(m.icon, color: m.color, size: 24),
                 const SizedBox(height: 2),
-                Text(
+                Tx(
                   m.label,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -493,7 +493,7 @@ class _MiniButton extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
                 decoration: BoxDecoration(color: AppColors.green, borderRadius: BorderRadius.circular(8)),
-                child: Text(m.badge!, style: const TextStyle(fontSize: 9, fontWeight: FontWeight.w900)),
+                child: Tx(m.badge!, style: const TextStyle(fontSize: 9, fontWeight: FontWeight.w900)),
               ),
             ),
         ],
@@ -554,14 +554,14 @@ class _Tile extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(
+                  Tx(
                     title,
                     style: const TextStyle(
                       fontSize: 14,
                       fontWeight: FontWeight.w900,
                     ),
                   ),
-                  Text(
+                  Tx(
                     status,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -587,7 +587,7 @@ class _Tile extends StatelessWidget {
                     color: AppColors.green,
                     borderRadius: BorderRadius.circular(8),
                   ),
-                  child: Text(
+                  child: Tx(
                     alert!,
                     style: const TextStyle(
                       fontSize: 10,
@@ -616,7 +616,7 @@ class _Tile extends StatelessWidget {
                         BoxShadow(color: Colors.black45, blurRadius: 6),
                       ],
                     ),
-                    child: Text(
+                    child: Tx(
                       action!,
                       style: const TextStyle(
                         fontSize: 11,
@@ -653,7 +653,7 @@ class _GoalRow extends StatelessWidget {
         child: Row(
           children: [
             Expanded(
-              child: Text(
+              child: Tx(
                 '🎯 Görev ${i + 1}/${game.goals.length}: ${g.$1} · ${g.$4} 💎',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
@@ -663,7 +663,7 @@ class _GoalRow extends StatelessWidget {
                 ),
               ),
             ),
-            const Text(
+            const Tx(
               'Git ›',
               style: TextStyle(
                 color: AppColors.accent,
@@ -715,7 +715,7 @@ class _HomeTicker extends StatelessWidget {
                 borderRadius: BorderRadius.circular(10),
                 border: Border.all(color: color.withValues(alpha: 0.4)),
               ),
-              child: Text(text,
+              child: Tx(text,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800)),

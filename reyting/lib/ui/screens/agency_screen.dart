@@ -42,7 +42,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
                     SectionLabel(
                       'Ajans seviyesi ${game.agencyLevel}/${agencyLevels.length - 1}',
                     ),
-                    Text(
+                    Tx(
                       game.agencyOpen
                           ? game.agency.name
                           : 'Ajans henüz kurulmadı',
@@ -52,7 +52,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
                       ),
                     ),
                     if (game.agencyOpen)
-                      Text(
+                      Tx(
                         'Günde ${game.agency.scouts} genç · potansiyel en fazla ${game.agency.maxPotential} · '
                         'akademi ${game.academy.length}/${game.agency.academySlots} · gelişim ×${fmtDec(game.agency.growth, 2)}',
                         style: const TextStyle(
@@ -61,7 +61,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
                         ),
                       )
                     else
-                      const Text(
+                      const Tx(
                         'Genç yetenekleri keşfet, yetiştir, yıldız yap; sonra kendi dizilerinde oynat ya da rakiplere sat.',
                         style: TextStyle(
                           color: AppColors.textDim,
@@ -75,20 +75,20 @@ class _AgencyScreenState extends State<AgencyScreen> {
               SizedBox(
                 width: 250,
                 child: next == null
-                    ? const Text(
+                    ? const Tx(
                         '🏆 Efsaneler akademisi!',
                         style: TextStyle(fontWeight: FontWeight.w800),
                       )
                     : Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
+                          Tx(
                             game.agencyOpen
                                 ? 'Sonraki: ${next.name}'
                                 : 'Kuruluş: ${next.name}',
                             style: const TextStyle(fontWeight: FontWeight.w800),
                           ),
-                          Text(
+                          Tx(
                             'Potansiyel ${next.maxPotential} · akademi ${next.academySlots} · transfer listesi ${next.transferList}'
                             '${game.studioLevel + 1 < game.agencyLevel + 1 ? ' · Stüdyo sv ${game.agencyLevel + 1} gerekli' : ''}',
                             style: const TextStyle(
@@ -151,7 +151,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
             'Akademide hızlı gelişirler; kadroya alınca dizilerinde oynarlar ve şöhret kazanırlar.',
           ),
           if (game.youthMarket.isEmpty)
-            const Text(
+            const Tx(
               'Bugünlük aday kalmadı.',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -179,7 +179,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
             'Akademidekiler her gün gelişir (yaş 26\'ya kadar). Hazır olduklarında kadroya al.',
           ),
           if (game.academy.isEmpty)
-            const Text(
+            const Tx(
               'Akademin boş. "Genç yetenekler" sekmesinden imzala.',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -257,7 +257,7 @@ class _AgencyScreenState extends State<AgencyScreen> {
                         ),
                         const SizedBox(width: 8),
                         Expanded(
-                          child: Text(
+                          child: Tx(
                             '${o.from} → ${p.name}: ${fmtShort(o.amount)} '
                             '(değeri ${fmtShort(v)}, ${v > 0 ? (o.amount >= v ? "+" : "") + fmtPct((o.amount / v - 1) * 100, 0) : "—"}) · ${o.expires - game.day + 1} gün',
                             style: const TextStyle(
@@ -341,13 +341,13 @@ class TalentCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   '${p.name} · ${p.age}',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontWeight: FontWeight.w900),
                 ),
-                Text(
+                Tx(
                   '${p.role.label} · ${p.specDef.label}',
                   style: TextStyle(
                     color: p.role.color,
@@ -356,7 +356,7 @@ class TalentCard extends StatelessWidget {
                   ),
                 ),
                 if (p.trait != 0)
-                  Text(
+                  Tx(
                     '${p.traitDef.emoji} ${p.traitDef.label} — ${p.traitDef.desc}',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -368,7 +368,7 @@ class TalentCard extends StatelessWidget {
                 const SizedBox(height: 4),
                 Row(
                   children: [
-                    Text(
+                    Tx(
                       'Yetenek ${p.skill}',
                       style: const TextStyle(
                         fontSize: 11,
@@ -389,7 +389,7 @@ class TalentCard extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(width: 6),
-                    Text(
+                    Tx(
                       '${'★' * stars.round()}${'☆' * (5 - stars.round())}',
                       style: const TextStyle(
                         color: AppColors.yellow,
@@ -398,7 +398,7 @@ class TalentCard extends StatelessWidget {
                     ),
                   ],
                 ),
-                Text(
+                Tx(
                   'Potansiyel ${p.potential} · şöhret ${p.fame.round()} · değer ${fmtShort(game.talentValue(p))}',
                   style: const TextStyle(
                     color: AppColors.textFaint,

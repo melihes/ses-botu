@@ -50,7 +50,7 @@ class _SettingsState extends State<_Settings> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            const Tx(
               'Ayarlar',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
             ),
@@ -83,7 +83,7 @@ class _SettingsState extends State<_Settings> {
                 CompanyLogoView(logo: game.logo, size: 40),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: Text(
+                  child: Tx(
                     game.companyFullName,
                     style: const TextStyle(fontWeight: FontWeight.w900),
                   ),
@@ -100,11 +100,11 @@ class _SettingsState extends State<_Settings> {
               contentPadding: EdgeInsets.zero,
               value: game.stingOn,
               onChanged: (v) => game.setSting(v),
-              title: const Text(
+              title: const Tx(
                 '🎬 Açılış logosu',
                 style: TextStyle(fontWeight: FontWeight.w800),
               ),
-              subtitle: const Text(
+              subtitle: const Tx(
                 'Yeni yapım başlarken şirket logon ekrana gelsin',
                 style: TextStyle(fontSize: 12, color: AppColors.textDim),
               ),
@@ -118,16 +118,24 @@ class _SettingsState extends State<_Settings> {
                   setS(() {});
                   Notify.setEnabled(v);
                 },
-                title: const Text('🔔 Bildirimler', style: TextStyle(fontWeight: FontWeight.w800)),
-                subtitle: const Text(
+                title: const Tx('🔔 Bildirimler', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Tx(
                   'Çekim bitince, özel gün yaklaşınca ve uzun süre girmezsen haber ver',
                   style: TextStyle(fontSize: 12, color: AppColors.textDim),
                 ),
               ),
             ),
             const SizedBox(height: 4),
-            const Text('🎭 Kulis dramaları', style: TextStyle(fontWeight: FontWeight.w800)),
-            const Text(
+            const Text('🌐 Dil / Language', style: TextStyle(fontWeight: FontWeight.w800)),
+            const SizedBox(height: 6),
+            PillTabs(
+              labels: const ['🇹🇷 Türkçe', '🇬🇧 English'],
+              selected: Lang.en ? 1 : 0,
+              onChanged: (i) => Lang.set(i == 1 ? 'en' : 'tr'),
+            ),
+            const SizedBox(height: 10),
+            const Tx('🎭 Kulis dramaları', style: TextStyle(fontWeight: FontWeight.w800)),
+            const Tx(
               'Kadrodaki aşklar, kavgalar, yıldız talepleri ne sıklıkla çıksın?',
               style: TextStyle(fontSize: 12, color: AppColors.textDim),
             ),
@@ -143,7 +151,7 @@ class _SettingsState extends State<_Settings> {
               color: AppColors.yellow,
             ),
             const SizedBox(height: 4),
-            const Text(
+            const Tx(
               'Denemeyi kolaylaştırmak için. Normalde 1 oyun günü = 1 dakika.',
               style: TextStyle(color: AppColors.textDim, fontSize: 12),
             ),
@@ -151,7 +159,7 @@ class _SettingsState extends State<_Settings> {
             if (game.tainted)
               const Padding(
                 padding: EdgeInsets.only(bottom: 6),
-                child: Text('⚠️ Bu kariyerde test modu kullanıldı: online sıralamaya giremez (bulut yedeği çalışır).',
+                child: Tx('⚠️ Bu kariyerde test modu kullanıldı: online sıralamaya giremez (bulut yedeği çalışır).',
                     style: TextStyle(color: AppColors.orange, fontSize: 12, fontWeight: FontWeight.w700)),
               ),
             PillTabs(
@@ -234,7 +242,7 @@ class _SettingsState extends State<_Settings> {
               },
             ),
             const SizedBox(height: 12),
-            const Text(
+            const Tx(
               'Reyting · v1.2.0',
               style: TextStyle(color: AppColors.textFaint, fontSize: 11),
             ),

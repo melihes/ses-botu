@@ -1,3 +1,4 @@
+import '../core/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -64,7 +65,7 @@ class _SplashScreenState extends State<SplashScreen>
                     const Spacer(),
                     _GoldBar(progress: widget.progress, width: barW, t: _c),
                     const SizedBox(height: 10),
-                    Text(
+                    Tx(
                       widget.status,
                       style: const TextStyle(
                         color: Color(0xFFF2D58A),
@@ -81,7 +82,7 @@ class _SplashScreenState extends State<SplashScreen>
                         child: Transform.translate(
                             offset: Offset(0, 8 * (1 - v)), child: child),
                       ),
-                      child: const Text(
+                      child: const Tx(
                         'ESM GAMES',
                         style: TextStyle(
                           color: Colors.white,
@@ -93,7 +94,7 @@ class _SplashScreenState extends State<SplashScreen>
                       ),
                     ),
                     const SizedBox(height: 2),
-                    Text(
+                    Tx(
                       'Sürüm ${widget.version}',
                       style: TextStyle(
                         color: Colors.white.withValues(alpha: 0.45),

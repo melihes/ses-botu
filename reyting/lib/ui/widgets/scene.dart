@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -556,7 +557,7 @@ class _StageSceneState extends State<StageScene>
                   child: Container(
                     padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                     decoration: BoxDecoration(color: const Color(0xFFE11D48), borderRadius: BorderRadius.circular(5)),
-                    child: const Text('● CANLI', style: TextStyle(fontSize: 9, fontWeight: FontWeight.w900)),
+                    child: const Tx('● CANLI', style: TextStyle(fontSize: 9, fontWeight: FontWeight.w900)),
                   ),
                 ),
               if (widget.badge != null)
@@ -572,7 +573,7 @@ class _StageSceneState extends State<StageScene>
                       color: Colors.black.withValues(alpha: 0.6),
                       borderRadius: BorderRadius.circular(6),
                     ),
-                    child: Text(
+                    child: Tx(
                       widget.badge!,
                       style: const TextStyle(
                         fontSize: 9,
@@ -843,7 +844,7 @@ class Draw {
   }) {
     final tp = TextPainter(
       text: TextSpan(
-        text: t,
+        text: tr(t),
         style: TextStyle(fontFamily: 'Roboto', fontFamilyFallback: const ['NotoColorEmoji'], 
           color: col,
           fontSize: size * H,
@@ -3318,7 +3319,7 @@ class _SpeechBubble extends StatelessWidget {
             borderRadius: BorderRadius.circular(10),
             boxShadow: const [BoxShadow(color: Colors.black38, blurRadius: 4)],
           ),
-          child: Text(
+          child: Tx(
             text,
             style: const TextStyle(
               color: Color(0xFF1E182B),

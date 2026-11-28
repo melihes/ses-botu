@@ -95,7 +95,7 @@ class _IdentityEditorState extends State<_IdentityEditor> {
           ),
         ),
         const SizedBox(height: 10),
-        Text(
+        Tx(
           trUpper(full),
           textAlign: TextAlign.center,
           style: TextStyle(
@@ -105,17 +105,17 @@ class _IdentityEditorState extends State<_IdentityEditor> {
             color: logoPalettes[_logo.palette][0],
           ),
         ),
-        Text(
+        Tx(
           'sunar',
           style: const TextStyle(color: AppColors.textDim, fontSize: 12),
         ),
         const SizedBox(height: 8),
-        Text(
+        Tx(
           '📺 ${_channel.text.trim().isEmpty ? 'Kanal' : _channel.text.trim()}',
           style: const TextStyle(fontWeight: FontWeight.w800),
         ),
         const SizedBox(height: 6),
-        Text(
+        Tx(
           '$logoCombinations farklı logo mümkün',
           style: const TextStyle(color: AppColors.textFaint, fontSize: 11),
         ),
@@ -132,8 +132,8 @@ class _IdentityEditorState extends State<_IdentityEditor> {
                 controller: _company,
                 maxLength: 22,
                 onChanged: (_) => setState(() {}),
-                decoration: const InputDecoration(
-                  labelText: 'Şirket adı',
+                decoration: InputDecoration(
+                  labelText: tr('Şirket adı'),
                   counterText: '',
                   isDense: true,
                 ),
@@ -153,8 +153,8 @@ class _IdentityEditorState extends State<_IdentityEditor> {
                 controller: _channel,
                 maxLength: 18,
                 onChanged: (_) => setState(() {}),
-                decoration: const InputDecoration(
-                  labelText: 'Kanal adı',
+                decoration: InputDecoration(
+                  labelText: tr('Kanal adı'),
                   counterText: '',
                   isDense: true,
                 ),
@@ -253,7 +253,7 @@ class _IdentityEditorState extends State<_IdentityEditor> {
           children: [
             Row(
               children: [
-                Text(
+                Tx(
                   widget.first ? '🎬 Yapım şirketini kur' : 'Şirket kimliği',
                   style: const TextStyle(
                     fontSize: 18,
@@ -262,7 +262,7 @@ class _IdentityEditorState extends State<_IdentityEditor> {
                 ),
                 const SizedBox(width: 10),
                 const Expanded(
-                  child: Text(
+                  child: Tx(
                     'Her yeni yapımın başında bu logo ekrana gelir.',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -330,7 +330,7 @@ class _IdentityEditorState extends State<_IdentityEditor> {
         borderRadius: BorderRadius.circular(20),
         border: Border.all(color: sel ? AppColors.accent : AppColors.border),
       ),
-      child: Text(
+      child: Tx(
         label,
         style: TextStyle(
           fontSize: 12,
@@ -360,7 +360,7 @@ class _IdentityEditorState extends State<_IdentityEditor> {
         ),
       ),
       child: Tooltip(
-        message: label ?? '',
+        message: tr(label ?? ''),
         child: CompanyLogoView(logo: l, size: 60),
       ),
     ),
@@ -438,7 +438,7 @@ class _StingOverlayState extends State<StingOverlay>
                 const SizedBox(height: 14),
                 Opacity(
                   opacity: textO,
-                  child: Text(
+                  child: Tx(
                     trUpper(widget.company),
                     style: TextStyle(
                       fontWeight: FontWeight.w900,
@@ -450,7 +450,7 @@ class _StingOverlayState extends State<StingOverlay>
                 ),
                 Opacity(
                   opacity: textO,
-                  child: const Text(
+                  child: const Tx(
                     'sunar',
                     style: TextStyle(color: Colors.white70, letterSpacing: 2),
                   ),
@@ -458,7 +458,7 @@ class _StingOverlayState extends State<StingOverlay>
                 const SizedBox(height: 10),
                 Opacity(
                   opacity: titleO,
-                  child: Text(
+                  child: Tx(
                     '“${widget.title}”',
                     style: const TextStyle(
                       fontSize: 20,

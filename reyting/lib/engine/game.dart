@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/format.dart';
+import '../core/translate.dart';
 import '../data/content.dart';
 import '../data/calendar.dart';
 import '../data/cities.dart';

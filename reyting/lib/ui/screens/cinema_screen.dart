@@ -55,7 +55,7 @@ class CinemaScreen extends StatelessWidget {
         ),
         if (game.films.isEmpty)
           const Panel(
-            child: Text(
+            child: Tx(
               'Henüz filmin yok. Komedi ve korku ucuz ve hızlı çekilir, ilk film için ideal!',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -112,7 +112,7 @@ class _FilmCard extends StatelessWidget {
                 Row(
                   children: [
                     Expanded(
-                      child: Text(
+                      child: Tx(
                         f.name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -133,7 +133,7 @@ class _FilmCard extends StatelessWidget {
                       ),
                   ],
                 ),
-                Text(
+                Tx(
                   '${budgetTiers[f.tier].label} bütçe · maliyet ${fmtShort(f.cost)}'
                   '${f.totalIncome > 0 ? ' · kazanç ${fmtShort(f.totalIncome)}' : ''}',
                   style: TextStyle(color: f.def.color, fontSize: 12),
@@ -162,7 +162,7 @@ class _FilmCard extends StatelessWidget {
             children: [
               Padding(
                 padding: const EdgeInsets.only(right: 4),
-                child: Text(
+                child: Tx(
                   '${fmtDec(f.prodLeft, 1)} gün kaldı',
                   style: const TextStyle(fontSize: 12),
                 ),
@@ -215,7 +215,7 @@ class _FilmCard extends StatelessWidget {
         return [
           Bar(f.theaterDay / theaterRunDays, color: AppColors.accent),
           const SizedBox(height: 6),
-          Text(
+          Tx(
             'Vizyonda ${f.theaterDay + 1}/$theaterRunDays. gün · '
             'gişe ${fmtShort(f.boxOffice)} · bugün ~${fmtShort(boxOfficeForDay(f, f.theaterDay, game.reach, game.boxOfficeBonus))}',
             style: const TextStyle(fontSize: 12),
@@ -226,14 +226,14 @@ class _FilmCard extends StatelessWidget {
             .map((l) => '${platformById(l.platformId)?.name} ${l.daysLeft}g')
             .join(', ');
         return [
-          Text(
+          Tx(
             active.isEmpty
                 ? 'Şu an hiçbir platformda değil.'
                 : 'Lisanslar: $active',
             style: const TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
           if (f.onOwnPlatform)
-            Text(
+            Tx(
               'Kendi platformunda yayında · +${fmtShort(filmValue(f) * 0.004 * f.def.streaming)}/gün',
               style: const TextStyle(color: AppColors.green, fontSize: 12),
             ),
@@ -278,7 +278,7 @@ class _FilmCard extends StatelessWidget {
         ];
       case FilmStatus.rightsSold:
         return [
-          Text(
+          Tx(
             'Haklar ${fmtShort(f.soldFor)} karşılığında satıldı.',
             style: const TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
@@ -301,14 +301,14 @@ Future<void> showLicenseDialog(BuildContext context, Film f) {
     builder: (c) {
       final game = GameScope.of(c);
       return AlertDialog(
-        title: Text('"${f.name}" · platform teklifleri'),
+        title: Tx('"${f.name}" · platform teklifleri'),
         content: SizedBox(
           width: 560,
           child: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                Tx(
                   'Lisans $licenseDays gün sürer, haklar sende kalır. '
                   'Her satışta filmin piyasa değeri biraz düşer.',
                   style: const TextStyle(
@@ -334,7 +334,7 @@ Future<void> showLicenseDialog(BuildContext context, Film f) {
                         Expanded(child: StatBlock('Hakları şimdi sat', fmtShort(rights), color: AppColors.yellow)),
                       ]),
                       const SizedBox(height: 6),
-                      Text(
+                      Tx(
                         licBetter
                             ? '💡 Öneri: Lisansla. Haklar sende kalır, her ay tekrar satarsın; 12 ayda hak satışının '
                                 '${fmtDec(life / max(1, rights), 1)} katı kazanırsın. Hemen paraya ihtiyacın varsa hakları sat.'
@@ -366,7 +366,7 @@ Future<void> showLicenseDialog(BuildContext context, Film f) {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(c),
-            child: const Text('Kapat'),
+            child: const Tx('Kapat'),
           ),
         ],
       );
@@ -403,11 +403,11 @@ Widget _offerRow(BuildContext c, Game game, Film f, PlatformDef p) {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   p.name,
                   style: const TextStyle(fontWeight: FontWeight.w800),
                 ),
-                Text(
+                Tx(
                   sub,
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -525,12 +525,12 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
           children: [for (final g in FilmGenre.values) _chip(game, g)],
         ),
         const SizedBox(height: 6),
-        Text(
+        Tx(
           def.desc,
           style: const TextStyle(color: AppColors.textDim, fontSize: 12),
         ),
         const SizedBox(height: 4),
-        Text(
+        Tx(
           'Gişe çekiciliği ×${fmtDec(def.boxOffice, 2)} · platform çekiciliği ×${fmtDec(def.streaming, 2)}',
           style: const TextStyle(color: AppColors.cyan, fontSize: 12),
         ),
@@ -549,7 +549,7 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
         const SectionLabel('📍 Çekim yeri'),
         const SizedBox(height: 6),
         if (locs.isEmpty)
-          const Text(
+          const Tx(
             'Harita\'dan set kurarsan filmini Kapadokya\'da, Los Angeles\'ta çekebilirsin.',
             style: TextStyle(color: AppColors.textFaint, fontSize: 12),
           )
@@ -559,13 +559,13 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
             runSpacing: 6,
             children: [
               ChoiceChip(
-                label: const Text('Stüdyo'),
+                label: const Tx('Stüdyo'),
                 selected: _loc == null,
                 onSelected: (_) => setState(() => _loc = null),
               ),
               for (final l in locs)
                 ChoiceChip(
-                  label: Text(
+                  label: Tx(
                     '${l.city}${game.locationFitsFilm(l, _genre) ? ' ⭐+%${(l.bonus * 100).round()}' : ''}',
                   ),
                   selected: _loc == l.id,
@@ -673,7 +673,7 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
           children: [
             Row(
               children: [
-                const Text(
+                const Tx(
                   'Yeni film',
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
                 ),
@@ -742,7 +742,7 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
               color: unlocked ? d.color : AppColors.textFaint,
             ),
             const SizedBox(width: 5),
-            Text(
+            Tx(
               d.label,
               style: TextStyle(
                 fontWeight: FontWeight.w700,
@@ -763,7 +763,7 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
+          Tx(
             '${role.label} · $picked/$count',
             style: TextStyle(
               color: picked >= count ? AppColors.green : role.color,
@@ -804,7 +804,7 @@ class _NewFilmWizardState extends State<NewFilmWizard> {
                           ? role.color
                           : AppColors.border,
                     ),
-                    label: Text(
+                    label: Tx(
                       '${p.name.split(' ').first} · ${p.skill}',
                       style: const TextStyle(fontSize: 12),
                     ),

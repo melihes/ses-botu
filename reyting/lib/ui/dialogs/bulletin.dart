@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -69,11 +70,11 @@ class _BulletinState extends State<_Bulletin> {
             padding: const EdgeInsets.symmetric(horizontal: 12),
             color: const Color(0xFFC92A2A),
             child: Row(children: [
-              const Text('📰 SEN YOKKEN · ANA HABER',
+              const Tx('📰 SEN YOKKEN · ANA HABER',
                   style: TextStyle(fontWeight: FontWeight.w900, letterSpacing: 1.5, fontSize: 14, color: Colors.white)),
               const SizedBox(width: 10),
               Expanded(
-                child: Text(
+                child: Tx(
                   '${trUpper(widget.channel)} · ${dateLabel(widget.dayFrom)} – ${dateLabel(widget.dayTo)}',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -84,7 +85,7 @@ class _BulletinState extends State<_Bulletin> {
                 onPressed: () => Navigator.pop(context),
                 style: TextButton.styleFrom(foregroundColor: Colors.white),
                 icon: const Icon(Icons.skip_next_rounded),
-                label: const Text('Geç', style: TextStyle(fontWeight: FontWeight.w800)),
+                label: const Tx('Geç', style: TextStyle(fontWeight: FontWeight.w800)),
               ),
             ]),
           ),
@@ -132,11 +133,11 @@ class _BulletinState extends State<_Bulletin> {
                                 ),
                               ),
                               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                                Text(h.$1,
+                                Tx(h.$1,
                                     style: TextStyle(
                                         fontWeight: FontWeight.w900, fontSize: i == 0 ? 16 : 14, color: Colors.white)),
                                 const SizedBox(height: 2),
-                                Text(h.$2,
+                                Tx(h.$2,
                                     maxLines: 3,
                                     overflow: TextOverflow.ellipsis,
                                     style: const TextStyle(color: Colors.white70, fontSize: 12)),
@@ -157,14 +158,14 @@ class _BulletinState extends State<_Bulletin> {
             padding: const EdgeInsets.symmetric(horizontal: 12),
             child: Row(children: [
               Expanded(
-                child: Text(
+                child: Tx(
                   '${widget.s.days} gün geçti · ${_shown < _items.length ? 'haberler geliyor…' : 'bülten bitti'}',
                   style: const TextStyle(color: Colors.white54, fontSize: 12),
                 ),
               ),
               FilledButton(
                 onPressed: () => Navigator.pop(context),
-                child: const Text('Raporu gör'),
+                child: const Tx('Raporu gör'),
               ),
             ]),
           ),

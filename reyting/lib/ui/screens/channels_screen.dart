@@ -81,14 +81,14 @@ class _PlatformCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   p.name,
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                Text(
+                Tx(
                   '${p.tagline} · ${fmtDec(p.subscribersM, 1)} M abone',
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -96,14 +96,14 @@ class _PlatformCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 4),
-                Text(
+                Tx(
                   'Günlük abone geliri +${fmtShort(p.dailyIncome)}',
                   style: const TextStyle(
                     color: AppColors.green,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
-                Text(
+                Tx(
                   'Fiyat ${fmtShort(p.price)} · film alımı ★${fmtDec(game.minScoreFor(p), 0)}+',
                   style: const TextStyle(fontSize: 12),
                 ),
@@ -178,7 +178,7 @@ class _ChannelCard extends StatelessWidget {
               ),
             ),
             alignment: Alignment.center,
-            child: Text(
+            child: Tx(
               initials,
               style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900),
             ),
@@ -188,14 +188,14 @@ class _ChannelCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   c.name,
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                Text(
+                Tx(
                   c.region,
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -203,14 +203,14 @@ class _ChannelCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 4),
-                Text(
+                Tx(
                   'Günlük gelir +${fmtShort(c.dailyIncome)}',
                   style: const TextStyle(
                     color: AppColors.green,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
-                Text(
+                Tx(
                   'Fiyat ${fmtShort(c.price)} · ~$payback günde amorti',
                   style: const TextStyle(fontSize: 12),
                 ),

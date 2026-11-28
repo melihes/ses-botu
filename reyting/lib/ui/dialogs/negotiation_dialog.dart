@@ -105,18 +105,18 @@ class _NegotiationState extends State<_Negotiation> {
             height: 150,
           ),
           const SizedBox(height: 8),
-          Text(
+          Tx(
             widget.name,
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
           ),
-          Text(
+          Tx(
             widget.subtitle,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
           const SizedBox(height: 6),
-          Text(
+          Tx(
             'İstenen: ${fmtShort(widget.price)}',
             style: const TextStyle(
               color: AppColors.yellow,
@@ -124,7 +124,7 @@ class _NegotiationState extends State<_Negotiation> {
               fontSize: 16,
             ),
           ),
-          Text(
+          Tx(
             'Kasan: ${fmtShort(game.cash)}',
             style: TextStyle(
               color: game.cash >= widget.price * 0.5
@@ -153,13 +153,13 @@ class _NegotiationState extends State<_Negotiation> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  Tx(
                     'Satıcı · $_seller',
                     style: const TextStyle(fontWeight: FontWeight.w900),
                   ),
                   Row(
                     children: [
-                      Text(
+                      Tx(
                         '$face  Sabır ',
                         style: const TextStyle(
                           fontSize: 12,
@@ -208,7 +208,7 @@ class _NegotiationState extends State<_Negotiation> {
               ),
             ),
           ),
-          child: Text(
+          child: Tx(
             '"$_say"',
             style: const TextStyle(fontWeight: FontWeight.w700),
           ),
@@ -229,7 +229,7 @@ class _NegotiationState extends State<_Negotiation> {
         ],
         const SizedBox(height: 8),
         if (_done) ...[
-          const Text(
+          const Tx(
             '🎉 Anlaşma tamam! Hayırlı olsun.',
             style: TextStyle(
               fontSize: 16,
@@ -246,12 +246,12 @@ class _NegotiationState extends State<_Negotiation> {
         ] else ...[
           Row(
             children: [
-              const Text(
+              const Tx(
                 'Teklifin',
                 style: TextStyle(color: AppColors.textDim),
               ),
               const Spacer(),
-              Text(
+              Tx(
                 '${fmtShort(_offer)}  ',
                 style: const TextStyle(
                   fontSize: 18,
@@ -323,7 +323,7 @@ class _NegotiationState extends State<_Negotiation> {
             ],
           ),
           const SizedBox(height: 6),
-          const Text(
+          const Tx(
             'İpucu: Satıcının gizli bir taban fiyatı var. Çok düşük teklif sabrını tüketir; sabrı biterse 3 gün masaya dönmez.',
             style: TextStyle(color: AppColors.textFaint, fontSize: 11),
           ),

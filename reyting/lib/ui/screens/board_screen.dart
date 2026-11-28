@@ -73,11 +73,11 @@ class _Seat extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    Tx(
                       d.label,
                       style: const TextStyle(fontWeight: FontWeight.w900),
                     ),
-                    Text(
+                    Tx(
                       '🤖 ${d.auto}',
                       maxLines: 2,
                       style: const TextStyle(
@@ -116,14 +116,14 @@ class _Seat extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
+                          Tx(
                             '${cur.name} · ${_grade(cur.skill)} ${cur.skill}',
                             style: const TextStyle(
                               fontWeight: FontWeight.w800,
                               fontSize: 12,
                             ),
                           ),
-                          Text(
+                          Tx(
                             '+${fmtPct(game.execBonus(role) * 100, 1)} ${d.bonusLabel} · ${fmtShort(cur.salary)}/gün',
                             style: const TextStyle(
                               color: AppColors.green,
@@ -152,12 +152,12 @@ class _Seat extends StatelessWidget {
                 ),
               )
             else
-              const Text(
+              const Tx(
                 'Koltuk boş',
                 style: TextStyle(color: AppColors.textFaint, fontSize: 12),
               ),
             const SizedBox(height: 6),
-            Text(
+            Tx(
               cur == null ? 'Adaylar' : 'Daha iyisini bul',
               style: const TextStyle(
                 color: AppColors.textDim,
@@ -183,7 +183,7 @@ class _Seat extends StatelessWidget {
           PersonAvatar(name: e.name, seed: e.id.hashCode, color: d.color, size: 26),
           const SizedBox(width: 6),
           Expanded(
-            child: Text(
+            child: Tx(
               '${e.name} · ${_grade(e.skill)} ${e.skill} · +${fmtPct(bonus * 100, 1)} · ${fmtShort(e.salary)}/gün',
               maxLines: 2,
               style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700),
@@ -241,7 +241,7 @@ class BrandsScreen extends StatelessWidget {
         const SectionLabel('Gelen teklifler'),
         const SizedBox(height: 4),
         if (game.brandOffers.isEmpty)
-          const Text(
+          const Tx(
             'Şu an bekleyen teklif yok. Yayındaki programların ve ünlü kadron arttıkça teklif gelir.',
             style: TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
@@ -268,18 +268,18 @@ class BrandsScreen extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
+                          Tx(
                             o.brand,
                             style: const TextStyle(fontWeight: FontWeight.w900),
                           ),
-                          Text(
+                          Tx(
                             '${o.kind.label} · ${game.brandTargetName(o)}',
                             style: const TextStyle(
                               color: AppColors.textDim,
                               fontSize: 12,
                             ),
                           ),
-                          Text(
+                          Tx(
                             o.lump > 0
                                 ? 'Tek seferlik +${fmtShort(o.lump)}'
                                 : '+${fmtShort(o.perDay * kIncome)}/gün × ${o.days} gün = ${fmtShort(o.total * kIncome)}'
@@ -290,7 +290,7 @@ class BrandsScreen extends StatelessWidget {
                               fontWeight: FontWeight.w800,
                             ),
                           ),
-                          Text(
+                          Tx(
                             '${o.expires - game.day + 1} gün geçerli',
                             style: const TextStyle(
                               color: AppColors.textFaint,
@@ -339,7 +339,7 @@ class BrandsScreen extends StatelessWidget {
             d.daysLeft,
           ),
         if (game.deals.isEmpty && !game.shows.any((s) => s.sponsorDays > 0))
-          const Text(
+          const Tx(
             'Henüz anlaşma yok.',
             style: TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
@@ -357,7 +357,7 @@ class BrandsScreen extends StatelessWidget {
               const Icon(Icons.handshake_rounded, color: AppColors.yellow),
               const SizedBox(width: 8),
               Expanded(
-                child: Text(
+                child: Tx(
                   '$brand — $what',
                   style: const TextStyle(
                     fontWeight: FontWeight.w700,
@@ -365,7 +365,7 @@ class BrandsScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              Text(
+              Tx(
                 '+${fmtShort(perDay * kIncome)}/gün · $days gün',
                 style: const TextStyle(
                   color: AppColors.green,

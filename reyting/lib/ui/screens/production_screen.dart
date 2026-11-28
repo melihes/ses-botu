@@ -51,7 +51,7 @@ class ProductionScreen extends StatelessWidget {
         const SizedBox(height: 6),
         if (game.shows.isEmpty)
           const Panel(
-            child: Text(
+            child: Tx(
               'Henüz programın yok. "Yeni program" ile ilk yapımını başlat!',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -119,7 +119,7 @@ class _ShowCard extends StatelessWidget {
                 Row(
                   children: [
                     Expanded(
-                      child: Text(
+                      child: Tx(
                         s.name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -132,12 +132,12 @@ class _ShowCard extends StatelessWidget {
                     statusTag,
                   ],
                 ),
-                Text(
+                Tx(
                   '${s.def.label} · ${formatOf(s.genre, s.tier).name} · '
                   'Kalite ${(s.quality * 100).round()}',
                   style: TextStyle(color: s.def.color, fontSize: 12),
                 ),
-                Text(
+                Tx(
                   crew.isEmpty ? '' : 'Ekip: $crew',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -214,7 +214,7 @@ class _ShowCard extends StatelessWidget {
             children: [
               Padding(
                 padding: const EdgeInsets.only(right: 4),
-                child: Text(
+                child: Tx(
                   '${fmtDec(s.prodLeft, 1)} gün kaldı',
                   style: const TextStyle(fontSize: 12),
                 ),
@@ -255,7 +255,7 @@ class _ShowCard extends StatelessWidget {
         return [
           Bar(s.seasonProgress, color: AppColors.accent),
           const SizedBox(height: 6),
-          Text(
+          Tx(
             'Bölüm ${s.episodesAired}/${s.seasonDays} · '
             '${fmtPct(game.currentRating(s), 2)} · '
             'Sezon geliri ${fmtShort(s.seasonRevenue)}'
@@ -265,7 +265,7 @@ class _ShowCard extends StatelessWidget {
         ];
       case ShowStatus.ended:
         return [
-          Text(
+          Tx(
             'Toplam gelir ${fmtShort(s.totalRevenue)} · '
             'Yeni sezon: ${fmtShort(game.showCostOf(s))}',
             style: const TextStyle(fontSize: 12, color: AppColors.textDim),
@@ -300,7 +300,7 @@ Future<void> pickSlotFor(BuildContext context, Show s) {
     builder: (c) {
       final game = GameScope.of(c);
       return AlertDialog(
-        title: Text('"${s.name}" hangi kuşakta yayınlansın?'),
+        title: Tx('"${s.name}" hangi kuşakta yayınlansın?'),
         content: SizedBox(
           width: 520,
           child: SingleChildScrollView(
@@ -315,7 +315,7 @@ Future<void> pickSlotFor(BuildContext context, Show s) {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(c),
-            child: const Text('Kapat'),
+            child: const Tx('Kapat'),
           ),
         ],
       );
@@ -370,11 +370,11 @@ Widget _slotOption(BuildContext c, Game game, Show s, SlotId id) {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  Tx(
                     '${def.label} · ${def.hours}',
                     style: const TextStyle(fontWeight: FontWeight.w800),
                   ),
-                  Text(
+                  Tx(
                     !unlocked
                         ? 'Stüdyo seviyesi ${def.unlockLevel} gerekli'
                         : occupied != null
@@ -400,7 +400,7 @@ Widget _slotOption(BuildContext c, Game game, Show s, SlotId id) {
                 child: Tag('⭐ Önerilen', color: AppColors.yellow),
               ),
             if (unlocked)
-              Text(
+              Tx(
                 '~${fmtPct(preview, 1)}',
                 style: const TextStyle(
                   fontWeight: FontWeight.w900,
@@ -524,7 +524,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
             SectionLabel('2 · ${def.label} formatı', color: def.color),
             const SizedBox(width: 8),
             Expanded(
-              child: Text(
+              child: Tx(
                 'Seviye arttıkça maliyet ve reyting artar',
                 textAlign: TextAlign.right,
                 maxLines: 1,
@@ -560,7 +560,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
           ),
         ),
         const SizedBox(height: 4),
-        Text(
+        Tx(
           fmt.desc,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
@@ -694,12 +694,12 @@ class _NewShowWizardState extends State<NewShowWizard> {
           children: [
             Row(
               children: [
-                const Text(
+                const Tx(
                   'Yeni program',
                   style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
                 ),
                 const SizedBox(width: 10),
-                Text(
+                Tx(
                   'Kasa ${fmtShort(game.cash)}',
                   style: const TextStyle(color: AppColors.textDim),
                 ),
@@ -800,7 +800,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(
+                    Tx(
                       f.name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -809,7 +809,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
                         fontSize: 12,
                       ),
                     ),
-                    Text(
+                    Tx(
                       unlocked
                           ? '${fmtShort(productionCost(_genre, i))} · kalite ×${fmtDec(f.qualityMult, 2)}'
                           : (f.reqEquip != null &&
@@ -850,7 +850,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: sel ? color : AppColors.border),
       ),
-      child: Text(
+      child: Tx(
         locked ? '🔒 $label' : label,
         style: TextStyle(
           fontSize: 11,
@@ -870,7 +870,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
         width: 82,
         child: Padding(
           padding: const EdgeInsets.only(top: 4),
-          child: Text(
+          child: Tx(
             title,
             style: const TextStyle(
               fontSize: 11,
@@ -900,7 +900,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         if (share < 0.999)
-          Text(
+          Tx(
             'Büyük yapım bölüm başı gider ister: yayın gelirinin %${((1 - share) * 100).round()}\'i '
             'set, konuk ve ekip payına gider. Reyting daha çok artar.',
             style: const TextStyle(fontSize: 10, color: AppColors.textFaint),
@@ -963,7 +963,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
           if (locs.isEmpty)
             const Padding(
               padding: EdgeInsets.only(top: 4),
-              child: Text(
+              child: Tx(
                 'Harita\'dan set kurarsan burada seçebilirsin',
                 style: TextStyle(fontSize: 11, color: AppColors.textFaint),
               ),
@@ -1012,7 +1012,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
               ),
               const SizedBox(width: 6),
               Expanded(
-                child: Text(
+                child: Tx(
                   d.label,
                   style: TextStyle(
                     fontWeight: FontWeight.w800,
@@ -1036,7 +1036,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
+          Tx(
             '${role.label} · $picked/$count',
             style: TextStyle(
               color: picked >= count ? AppColors.green : role.color,
@@ -1110,7 +1110,7 @@ class _NewShowWizardState extends State<NewShowWizard> {
                             size: 22,
                           ),
                           const SizedBox(width: 4),
-                          Text(
+                          Tx(
                             '${p.name.split(' ').first} · ${p.skill}',
                             style: const TextStyle(
                               fontSize: 11,
@@ -1139,7 +1139,7 @@ Future<Staff?> showQuickHire(BuildContext context, Role role) {
         ..sort((a, b) => b.skill.compareTo(a.skill));
       return AlertDialog(
         title: Row(children: [
-          Expanded(child: Text('${role.label} işe al')),
+          Expanded(child: Tx('${role.label} işe al')),
           Tag('Yeni adaylar ${game.marketRefreshSeconds} sn sonra',
               color: AppColors.textDim, icon: Icons.schedule_rounded),
         ]),
@@ -1151,7 +1151,7 @@ Future<Staff?> showQuickHire(BuildContext context, Role role) {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (cands.isEmpty)
-                  Text('Şu an iş ilanlarında ${role.label.toLowerCase()} yok.',
+                  Tx('Şu an iş ilanlarında ${role.label.toLowerCase()} yok.',
                       style: const TextStyle(color: AppColors.textDim)),
                 for (final p in cands)
                   Padding(
@@ -1164,11 +1164,11 @@ Future<Staff?> showQuickHire(BuildContext context, Role role) {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text('${p.name} · yetenek ${p.skill}${p.isStar ? ' ⭐' : ''}',
+                              Tx('${p.name} · yetenek ${p.skill}${p.isStar ? ' ⭐' : ''}',
                                   style: TextStyle(
                                       fontWeight: FontWeight.w800,
                                       color: p.skill >= 70 ? AppColors.green : AppColors.text)),
-                              Text('${p.specDef.label} · maaş ${fmtShort(p.salary)}/gün',
+                              Tx('${p.specDef.label} · maaş ${fmtShort(p.salary)}/gün',
                                   style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
                             ],
                           ),
@@ -1197,7 +1197,7 @@ Future<Staff?> showQuickHire(BuildContext context, Role role) {
           ),
         ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(c), child: const Text('Kapat')),
+          TextButton(onPressed: () => Navigator.pop(c), child: const Tx('Kapat')),
         ],
       );
     },
@@ -1241,12 +1241,12 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
       final shock = game.castShockFor(s, replace);
       final returning = replace.values.where((id) => s.pastCrew.contains(id)).length;
       return AlertDialog(
-        title: Text('"${s.name}" · ${s.season + 1}. sezon'),
+        title: Tx('"${s.name}" · ${s.season + 1}. sezon'),
         content: SizedBox(
           width: 520,
           child: SingleChildScrollView(
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              const Text(
+              const Tx(
                 'Ekip aynı kalırsa izleyici kaldığı yerden devam eder. Başka programdaki ya da ayrılan '
                 'birinin yerine yeni isim seçebilirsin; ama yüzler değişince reyting bir süre düşük başlar.',
                 style: TextStyle(color: AppColors.textDim, fontSize: 12),
@@ -1272,16 +1272,16 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                         SizedBox(
                           width: 86,
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                            Text(role.label,
+                            Tx(role.label,
                                 style: TextStyle(color: role.color, fontWeight: FontWeight.w800, fontSize: 12)),
                             if (weight >= 0.25)
-                              Text(role == Role.oyuncu ? 'başrol' : 'programın yüzü',
+                              Tx(role == Role.oyuncu ? 'başrol' : 'programın yüzü',
                                   style: const TextStyle(color: AppColors.yellow, fontSize: 10)),
                           ]),
                         ),
                         Expanded(
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                            Text(
+                            Tx(
                               rep != null
                                   ? '${old?.name ?? 'Ayrılan kişi'} → ${rep.name}'
                                   : (old?.name ?? 'Ayrılan kişi'),
@@ -1289,7 +1289,7 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(fontWeight: FontWeight.w800),
                             ),
-                            Text(
+                            Tx(
                               rep != null
                                   ? (s.pastCrew.contains(rep.id)
                                       ? '🎉 Eski kadrodan, izleyici sevinir · yetenek ${rep.skill}'
@@ -1314,13 +1314,13 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                           }),
                           itemBuilder: (_) => [
                             if (rep != null && old != null && blockers[id] == null)
-                              PopupMenuItem(value: '__keep', child: Text('${old.name} kalsın')),
+                              PopupMenuItem(value: '__keep', child: Tx('${old.name} kalsın')),
                             if (cands.isEmpty)
-                              const PopupMenuItem(enabled: false, child: Text('Boşta uygun kimse yok · Kadro\'dan işe al')),
+                              const PopupMenuItem(enabled: false, child: Tx('Boşta uygun kimse yok · Kadro\'dan işe al')),
                             for (final p in cands.take(12))
                               PopupMenuItem(
                                 value: p.id,
-                                child: Text(
+                                child: Tx(
                                     '${p.name} · ${p.skill}${s.pastCrew.contains(p.id) ? ' · eski kadro' : ''}'),
                               ),
                           ],
@@ -1330,7 +1330,7 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                               borderRadius: BorderRadius.circular(10),
                               border: Border.all(color: AppColors.cyan.withValues(alpha: 0.6)),
                             ),
-                            child: const Text('Değiştir',
+                            child: const Tx('Değiştir',
                                 style: TextStyle(color: AppColors.cyan, fontWeight: FontWeight.w800, fontSize: 12)),
                           ),
                         ),
@@ -1355,11 +1355,11 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                       child: Row(children: [
                         SizedBox(
                           width: 86,
-                          child: Text(role.label,
+                          child: Tx(role.label,
                               style: TextStyle(color: role.color, fontWeight: FontWeight.w800, fontSize: 12)),
                         ),
                         Expanded(
-                          child: Text(
+                          child: Tx(
                             rep == null
                                 ? '⛔ Sezonda ayrıldı, yerine biri lazım'
                                 : '${rep.name} · ${s.pastCrew.contains(rep.id) ? '🎉 eski kadro' : '🎭 yeni yüz'} · yetenek ${rep.skill}',
@@ -1371,9 +1371,9 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                           onSelected: (v) => setD(() => replace[key] = v),
                           itemBuilder: (_) => [
                             if (cands.isEmpty)
-                              const PopupMenuItem(enabled: false, child: Text('Boşta uygun kimse yok · Kadro\'dan işe al')),
+                              const PopupMenuItem(enabled: false, child: Tx('Boşta uygun kimse yok · Kadro\'dan işe al')),
                             for (final p in cands.take(12))
-                              PopupMenuItem(value: p.id, child: Text('${p.name} · ${p.skill}')),
+                              PopupMenuItem(value: p.id, child: Tx('${p.name} · ${p.skill}')),
                           ],
                           child: Container(
                             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
@@ -1381,7 +1381,7 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                               borderRadius: BorderRadius.circular(10),
                               border: Border.all(color: AppColors.cyan.withValues(alpha: 0.6)),
                             ),
-                            child: const Text('Seç',
+                            child: const Tx('Seç',
                                 style: TextStyle(color: AppColors.cyan, fontWeight: FontWeight.w800, fontSize: 12)),
                           ),
                         ),
@@ -1391,22 +1391,22 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                 }),
               const SizedBox(height: 4),
               if (shock > 0)
-                Text(
+                Tx(
                   '🎭 Kadro değişti: yeni sezon reytingi -%${(shock * 100).round()} ile başlar, 20 günde normale döner.'
                   '${shock >= 0.2 ? ' İzleyici sadakatinin yarısı gider.' : ''}',
                   style: const TextStyle(color: AppColors.orange, fontSize: 12, fontWeight: FontWeight.w700),
                 ),
               if (returning > 0)
-                const Text('🎉 Eski kadro geri dönüyor: ilk 3 gün +%10.',
+                const Tx('🎉 Eski kadro geri dönüyor: ilk 3 gün +%10.',
                     style: TextStyle(color: AppColors.green, fontSize: 12, fontWeight: FontWeight.w700)),
               const SizedBox(height: 4),
-              Text('Maliyet: ${fmtShort(game.showCostOf(s))}',
+              Tx('Maliyet: ${fmtShort(game.showCostOf(s))}',
                   style: const TextStyle(fontWeight: FontWeight.w800)),
             ]),
           ),
         ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(c), child: const Text('Vazgeç')),
+          TextButton(onPressed: () => Navigator.pop(c), child: const Tx('Vazgeç')),
           FilledButton(
             onPressed: unresolved > 0
                 ? null
@@ -1415,7 +1415,7 @@ Future<void> showRenewDialog(BuildContext context, Show s) {
                     report(c, err);
                     if (err == null) Navigator.pop(c);
                   },
-            child: Text(unresolved > 0 ? '$unresolved kişi eksik' : 'Sezonu başlat'),
+            child: Tx(unresolved > 0 ? '$unresolved kişi eksik' : 'Sezonu başlat'),
           ),
         ],
       );

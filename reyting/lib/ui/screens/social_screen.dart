@@ -41,7 +41,7 @@ class _SocialScreenState extends State<SocialScreen> {
       const SizedBox(height: 8),
       if (posts.isEmpty)
         const Panel(
-          child: Text(
+          child: Tx(
             'Henüz kimse bir şey yazmadı. Programların yayına girince izleyiciler konuşmaya başlar.',
             style: TextStyle(color: AppColors.textDim),
           ),
@@ -79,32 +79,32 @@ class _Trends extends StatelessWidget {
         const SectionLabel('🔥 Gündem'),
         const SizedBox(height: 4),
         if (list.isEmpty)
-          const Text('Gündem sakin.', style: TextStyle(color: AppColors.textFaint, fontSize: 12)),
+          const Tx('Gündem sakin.', style: TextStyle(color: AppColors.textFaint, fontSize: 12)),
         for (int i = 0; i < list.length; i++)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 3),
             child: Row(children: [
               SizedBox(
                 width: 20,
-                child: Text('${i + 1}',
+                child: Tx('${i + 1}',
                     style: TextStyle(
                         fontWeight: FontWeight.w900,
                         color: i == 0 ? AppColors.yellow : AppColors.textDim)),
               ),
               Expanded(
-                child: Text(list[i].key,
+                child: Tx(list[i].key,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
                         fontWeight: FontWeight.w800,
                         color: mine.contains(list[i].key) ? AppColors.cyan : AppColors.text)),
               ),
-              Text('${fmtInt(list[i].value.round())} etkileşim',
+              Tx('${fmtInt(list[i].value.round())} etkileşim',
                   style: const TextStyle(color: AppColors.textFaint, fontSize: 10)),
             ]),
           ),
         const SizedBox(height: 6),
-        const Text(
+        const Tx(
           'Mavi olanlar senin programların. Gündemde açık ara 1 numara olan program ertesi gün +%7 izlenir.',
           style: TextStyle(color: AppColors.textFaint, fontSize: 10),
         ),
@@ -158,9 +158,9 @@ class _PostCardState extends State<_PostCard> with SingleTickerProviderStateMixi
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Wrap(spacing: 6, crossAxisAlignment: WrapCrossAlignment.center, children: [
-                Text(p.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13)),
-                Text(p.handle, style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
-                Text('· Gün ${p.day} ${p.hour.toString().padLeft(2, '0')}:00',
+                Tx(p.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13)),
+                Tx(p.handle, style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
+                Tx('· Gün ${p.day} ${p.hour.toString().padLeft(2, '0')}:00',
                     style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
               ]),
               const SizedBox(height: 3),
@@ -169,11 +169,11 @@ class _PostCardState extends State<_PostCard> with SingleTickerProviderStateMixi
               Row(children: [
                 const Icon(Icons.chat_bubble_outline_rounded, size: 14, color: AppColors.textFaint),
                 const SizedBox(width: 3),
-                Text(fmtInt((p.shares * 0.6).round()), style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
+                Tx(fmtInt((p.shares * 0.6).round()), style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
                 const SizedBox(width: 14),
                 const Icon(Icons.repeat_rounded, size: 14, color: AppColors.textFaint),
                 const SizedBox(width: 3),
-                Text(fmtInt(p.shares), style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
+                Tx(fmtInt(p.shares), style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
                 const SizedBox(width: 14),
                 GestureDetector(
                   onTap: () => setState(() => _liked = !_liked),
@@ -181,7 +181,7 @@ class _PostCardState extends State<_PostCard> with SingleTickerProviderStateMixi
                     Icon(_liked ? Icons.favorite_rounded : Icons.favorite_border_rounded,
                         size: 14, color: _liked ? AppColors.red : AppColors.textFaint),
                     const SizedBox(width: 3),
-                    Text(fmtInt(p.likes + (_liked ? 1 : 0)),
+                    Tx(fmtInt(p.likes + (_liked ? 1 : 0)),
                         style: TextStyle(color: _liked ? AppColors.red : AppColors.textFaint, fontSize: 11)),
                   ]),
                 ),
@@ -211,6 +211,6 @@ class _PostCardState extends State<_PostCard> with SingleTickerProviderStateMixi
         ),
       ));
     }
-    return Text.rich(TextSpan(children: spans), style: const TextStyle(fontSize: 13, height: 1.3));
+    return Tx.rich(TextSpan(children: spans), style: const TextStyle(fontSize: 13, height: 1.3));
   }
 }

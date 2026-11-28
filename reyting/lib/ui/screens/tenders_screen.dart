@@ -61,7 +61,7 @@ class _TendersScreenState extends State<TendersScreen> {
           )
         else if (mine.isEmpty)
           const Panel(
-            child: Text(
+            child: Tx(
               'Henüz proje yok.',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -123,7 +123,7 @@ class _TenderCard extends StatelessWidget {
                 Row(
                   children: [
                     Expanded(
-                      child: Text(
+                      child: Tx(
                         d.title,
                         maxLines: 2,
                         style: const TextStyle(
@@ -135,7 +135,7 @@ class _TenderCard extends StatelessWidget {
                     statusTag,
                   ],
                 ),
-                Text(
+                Tx(
                   d.desc,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
@@ -145,7 +145,7 @@ class _TenderCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 4),
-                Text(
+                Tx(
                   'Tahmini bedel ${fmtShort(t.budget)} · ${d.days} gün · +${d.prestige} prestij',
                   style: const TextStyle(
                     color: AppColors.yellow,
@@ -187,7 +187,7 @@ class _TenderCard extends StatelessWidget {
                           icon: Icons.gavel_rounded,
                           onTap: () => showBidDialog(context, t),
                         )
-                      : Text(
+                      : Tx(
                           '🔒 $why',
                           style: const TextStyle(
                             color: AppColors.orange,
@@ -195,19 +195,19 @@ class _TenderCard extends StatelessWidget {
                           ),
                         ),
                 if (t.status == TenderStatus.open && t.myBid != null)
-                  Text(
+                  Tx(
                     'Teklifin ${fmtShort(t.myBid!)} · kalite ×${fmtDec(t.qualityFactor, 2)} · teminat ${fmtShort(t.deposit)}',
                     style: const TextStyle(fontSize: 12),
                   ),
                 if (t.status == TenderStatus.producing) ...[
                   Bar(1 - t.prodLeft / d.days, color: AppColors.yellow),
-                  Text(
+                  Tx(
                     '${fmtDec(t.prodLeft, 1)} gün kaldı · teslimde ${fmtShort(t.myBid!)}+prim',
                     style: const TextStyle(fontSize: 12),
                   ),
                 ],
                 if (t.status == TenderStatus.delivered)
-                  Text(
+                  Tx(
                     'Alınan ödeme ${fmtShort(t.paid)}',
                     style: const TextStyle(
                       color: AppColors.green,
@@ -216,7 +216,7 @@ class _TenderCard extends StatelessWidget {
                   ),
                 if (t.status == TenderStatus.lost ||
                     t.status == TenderStatus.expired)
-                  Text(
+                  Tx(
                     'Kazanan: ${t.winner} · ${fmtShort(t.winningBid ?? 0)}'
                     '${t.myBid != null ? ' (senin teklifin ${fmtShort(t.myBid!)})' : ''}',
                     style: const TextStyle(
@@ -271,7 +271,7 @@ class _BidState extends State<_Bid> {
             borderRadius: BorderRadius.circular(16),
             border: Border.all(color: AppColors.border),
           ),
-          child: Text(label, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+          child: Tx(label, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
         ),
       );
 
@@ -292,18 +292,18 @@ class _BidState extends State<_Bid> {
           border: Border.all(color: sel ? AppColors.accent : AppColors.border, width: sel ? 2 : 1),
         ),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(label, maxLines: 1, overflow: TextOverflow.ellipsis,
+          Tx(label, maxLines: 1, overflow: TextOverflow.ellipsis,
               style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 12)),
-          Text('%${(pct * 100).round()} · ${fmtShort(bid)}',
+          Tx('%${(pct * 100).round()} · ${fmtShort(bid)}',
               style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
-          Text('Kâr ${fmtSigned(profit)}',
+          Tx('Kâr ${fmtSigned(profit)}',
               style: TextStyle(
                   fontSize: 11,
                   fontWeight: FontWeight.w800,
                   color: profit >= 0 ? AppColors.green : AppColors.red)),
           const SizedBox(height: 4),
           Bar(ch, color: ch >= 0.6 ? AppColors.green : (ch >= 0.3 ? AppColors.yellow : AppColors.red), height: 5),
-          Text('Şans %${(ch * 100).round()}',
+          Tx('Şans %${(ch * 100).round()}',
               style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800)),
         ]),
       ),
@@ -335,11 +335,11 @@ class _BidState extends State<_Bid> {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(
+            Tx(
               '📨 ${t.def.title}',
               style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
             ),
-            Text(
+            Tx(
               '${t.def.agency} · tahmini bedel ${fmtShort(t.budget)} · zarflar ${t.closesDay}. gün açılır',
               style: const TextStyle(color: AppColors.textDim, fontSize: 12),
             ),
@@ -354,7 +354,7 @@ class _BidState extends State<_Bid> {
                       const SectionLabel('Teklifin'),
                       Row(
                         children: [
-                          Text(
+                          Tx(
                             fmtShort(bid),
                             style: const TextStyle(
                               fontSize: 22,
@@ -384,7 +384,7 @@ class _BidState extends State<_Bid> {
                       const SizedBox(height: 6),
                       Row(
                         children: [
-                          const Text('İnce ayar',
+                          const Tx('İnce ayar',
                               style: TextStyle(color: AppColors.textDim, fontSize: 12)),
                           const SizedBox(width: 8),
                           _step('−1%', () => setState(() => _pct = (_pct - 0.01).clamp(0.5, 1.2))),
@@ -401,21 +401,21 @@ class _BidState extends State<_Bid> {
                         ],
                       ),
                       const SizedBox(height: 6),
-                      Text(
+                      Tx(
                         'Yapım maliyeti ${fmtShort(t.productionCost)} (kazanırsan ödenir)',
                         style: const TextStyle(
                           color: AppColors.textDim,
                           fontSize: 12,
                         ),
                       ),
-                      Text(
+                      Tx(
                         'Tahmini kâr ${fmtSigned(profit)}',
                         style: TextStyle(
                           color: profit >= 0 ? AppColors.green : AppColors.red,
                           fontWeight: FontWeight.w800,
                         ),
                       ),
-                      Text(
+                      Tx(
                         'Teminat (iade edilir) ${fmtShort(bid * 0.05)}',
                         style: const TextStyle(
                           color: AppColors.textDim,
@@ -423,7 +423,7 @@ class _BidState extends State<_Bid> {
                         ),
                       ),
                       const SizedBox(height: 6),
-                      Text(
+                      Tx(
                         'Kalite çarpanın ×${fmtDec(q, 2)} → puan ${fmtShort(bid / q)}',
                         style: const TextStyle(
                           color: AppColors.yellow,
@@ -431,7 +431,7 @@ class _BidState extends State<_Bid> {
                           fontWeight: FontWeight.w700,
                         ),
                       ),
-                      const Text(
+                      const Tx(
                         'Rakipler genelde bedelin %78-100\'ü arasında teklif verir. Düşük teklif kazandırır ama kârı azaltır.',
                         style: TextStyle(
                           color: AppColors.textFaint,
@@ -449,7 +449,7 @@ class _BidState extends State<_Bid> {
                     children: [
                       const SectionLabel('Ekip'),
                       for (final e in t.def.crew.entries) ...[
-                        Text(
+                        Tx(
                           '${e.key.label} · ${crew.where((c) => c.role == e.key).length}/${e.value}',
                           style: TextStyle(
                             color: e.key.color,
@@ -502,7 +502,7 @@ class _BidState extends State<_Bid> {
                                         size: 20,
                                       ),
                                       const SizedBox(width: 4),
-                                      Text(
+                                      Tx(
                                         '${p.name.split(' ').first} · ${p.skill}',
                                         style: const TextStyle(fontSize: 11),
                                       ),

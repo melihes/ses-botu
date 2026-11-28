@@ -78,7 +78,7 @@ class _StaffScreenState extends State<StaffScreen> {
                       border: Border.all(
                           color: _role == r ? (r?.color ?? AppColors.accent) : AppColors.border),
                     ),
-                    child: Text(
+                    child: Tx(
                       r == null ? 'Tümü' : '${r.label} ${all.where((p) => p.role == r).length}',
                       style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
                     ),
@@ -109,7 +109,7 @@ class _StaffScreenState extends State<StaffScreen> {
         ),
         if (list.isEmpty)
           Panel(
-            child: Text(
+            child: Tx(
               _tab == 0
                   ? 'Kadron boş. "İş ilanları" sekmesinden ilk çalışanlarını al!'
                   : 'Şu an aday yok.',
@@ -166,13 +166,13 @@ class _PersonCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    Tx(
                       p.name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(fontWeight: FontWeight.w800),
                     ),
-                    Text(
+                    Tx(
                       '${p.role.label} · ${p.specDef.label}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -182,7 +182,7 @@ class _PersonCard extends StatelessWidget {
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                    Text(
+                    Tx(
                       '${p.age} yaş${p.trait != 0 ? ' · ${p.traitDef.emoji} ${p.traitDef.label}' : ''}'
                       '${p.fame >= 1 ? ' · şöhret ${p.fame.round()}' : ''}'
                       '${game.bondsOf(p).map((b) => ' · ${bondInfo[b.$1]!.$1} ${b.$2.name.split(' ').first}').join()}',
@@ -209,7 +209,7 @@ class _PersonCard extends StatelessWidget {
           const SizedBox(height: 10),
           Row(
             children: [
-              const Text(
+              const Tx(
                 'Yetenek',
                 style: TextStyle(color: AppColors.textDim, fontSize: 12),
               ),
@@ -225,14 +225,14 @@ class _PersonCard extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              Text(
+              Tx(
                 '${p.skill}',
                 style: const TextStyle(fontWeight: FontWeight.w900),
               ),
             ],
           ),
           const SizedBox(height: 6),
-          Text(
+          Tx(
             hired && p.showId == null
                 ? 'Maaş: ${fmtShort(p.salary)}/gün (boştayken yarısı)'
                 : 'Maaş: ${fmtShort(p.salary)}/gün',
@@ -240,7 +240,7 @@ class _PersonCard extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           if (hired) ...[
-            Text(
+            Tx(
               show == null ? '● Boşta' : '🎬 $show',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -326,14 +326,14 @@ class _ManagerCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   '🤵 Yönetim kurulu · $n yönetici',
                   style: const TextStyle(
                     fontWeight: FontWeight.w900,
                     fontSize: 15,
                   ),
                 ),
-                Text(
+                Tx(
                   n == 0
                       ? 'Genel Müdür, Yayın Planlama, İK, Pazarlama… Sen yokken kanalı onlar yönetir.'
                       : game.execs.values

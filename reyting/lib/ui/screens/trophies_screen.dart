@@ -70,7 +70,7 @@ class _TrophiesScreenState extends State<TrophiesScreen> {
           ),
           if (game.trophies.isEmpty)
             Panel(
-              child: Text(
+              child: Tx(
                 'Henüz kupan yok. İlk tören Gün ${((game.day ~/ 30) + 1) * 30}\'da!',
                 style: const TextStyle(color: AppColors.textDim),
               ),
@@ -106,7 +106,7 @@ class _TrophiesScreenState extends State<TrophiesScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
+                            Tx(
                               t.award,
                               maxLines: 2,
                               style: const TextStyle(
@@ -114,7 +114,7 @@ class _TrophiesScreenState extends State<TrophiesScreen> {
                                 fontSize: 13,
                               ),
                             ),
-                            Text(
+                            Tx(
                               '${t.winner} · Gün ${t.day}',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
@@ -162,7 +162,7 @@ class _TrophiesScreenState extends State<TrophiesScreen> {
                           height: 80,
                         ),
                         const SizedBox(height: 4),
-                        Text(
+                        Tx(
                           d.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
@@ -171,7 +171,7 @@ class _TrophiesScreenState extends State<TrophiesScreen> {
                             fontSize: 12,
                           ),
                         ),
-                        Text(
+                        Tx(
                           game.ownedLuxury.contains(d.id)
                               ? 'Sahipsin ✓'
                               : fmtShort(d.price),
@@ -237,19 +237,19 @@ class _Badge extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
+              Tx(
                 title,
                 style: const TextStyle(
                   fontWeight: FontWeight.w900,
                   fontSize: 13,
                 ),
               ),
-              Text(
+              Tx(
                 desc,
                 maxLines: 2,
                 style: const TextStyle(color: AppColors.textDim, fontSize: 11),
               ),
-              Text(
+              Tx(
                 done ? 'Kazanıldı ✓' : 'Ödül: $reward 💎',
                 style: TextStyle(
                   fontSize: 11,
@@ -291,7 +291,7 @@ class _RichList extends StatelessWidget {
           Panel(
             padding: const EdgeInsets.all(10),
             borderColor: AppColors.accent.withValues(alpha: 0.6),
-            child: Text(
+            child: Tx(
               'Sen: $myRank. sıra · ${fmtShort(me)}. İlk 100 için ${fmtShort(needed)} gerekiyor '
               '(%${(me / needed * 100).clamp(0, 100).toStringAsFixed(1)} yoldasın).',
               style: const TextStyle(fontWeight: FontWeight.w800),
@@ -321,7 +321,7 @@ class _RichList extends StatelessWidget {
                   children: [
                     SizedBox(
                       width: 34,
-                      child: Text(
+                      child: Tx(
                         '${row.$1}',
                         style: TextStyle(
                           fontWeight: FontWeight.w900,
@@ -332,7 +332,7 @@ class _RichList extends StatelessWidget {
                       ),
                     ),
                     Expanded(
-                      child: Text(
+                      child: Tx(
                         row.$2,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -343,7 +343,7 @@ class _RichList extends StatelessWidget {
                         ),
                       ),
                     ),
-                    Text(
+                    Tx(
                       fmtShort(row.$3),
                       style: const TextStyle(
                         fontWeight: FontWeight.w800,

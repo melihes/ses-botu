@@ -106,7 +106,7 @@ class _IntroState extends State<_Intro> {
                     color: AppColors.accent,
                   ),
                   const SizedBox(height: 6),
-                  Text(
+                  Tx(
                     p.title,
                     style: const TextStyle(
                       fontSize: 21,
@@ -116,7 +116,7 @@ class _IntroState extends State<_Intro> {
                   const SizedBox(height: 8),
                   Expanded(
                     child: SingleChildScrollView(
-                      child: Text(
+                      child: Tx(
                         p.body,
                         style: const TextStyle(
                           fontSize: 14,
@@ -148,7 +148,7 @@ class _IntroState extends State<_Intro> {
                       if (!last)
                         TextButton(
                           onPressed: () => Navigator.pop(context),
-                          child: const Text(
+                          child: const Tx(
                             'Atla',
                             style: TextStyle(color: AppColors.textDim),
                           ),
@@ -204,7 +204,7 @@ class _CoachBubbleState extends State<CoachBubble> {
             borderRadius: BorderRadius.circular(20),
             boxShadow: const [BoxShadow(color: Colors.black54, blurRadius: 8)],
           ),
-          child: Text(
+          child: Tx(
             '🎯 Görev ${i + 1}/${goals.length}',
             style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 12),
           ),
@@ -227,14 +227,14 @@ class _CoachBubbleState extends State<CoachBubble> {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                Tx(
                   '🎯 Görev ${i + 1}/${goals.length} · ${g.$1}',
                   style: const TextStyle(
                     fontWeight: FontWeight.w900,
                     fontSize: 13,
                   ),
                 ),
-                Text(
+                Tx(
                   '${g.$2} Ödül: ${g.$4} 💎',
                   style: const TextStyle(
                     color: AppColors.textDim,

@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -64,7 +65,7 @@ class _ItemArtState extends State<ItemArt> with SingleTickerProviderStateMixin {
                     color: Colors.black.withValues(alpha: 0.6),
                     borderRadius: BorderRadius.circular(6),
                   ),
-                  child: Text(
+                  child: Tx(
                     widget.badge!,
                     style: const TextStyle(
                       fontSize: 9,

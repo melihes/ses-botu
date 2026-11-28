@@ -206,7 +206,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           color: color,
           boxShadow: [BoxShadow(color: color.withValues(alpha: 0.6), blurRadius: 18)],
         ),
-        child: Text(text,
+        child: Tx(text,
             style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 14, letterSpacing: 2, color: Colors.white)),
       ),
     );
@@ -226,13 +226,13 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           scale: 0.2 + pop * 0.8,
           child: Transform.rotate(
             angle: (1 - pop) * 0.6,
-            child: Text(c.def.emoji, style: TextStyle(fontSize: small ? 54 : 76)),
+            child: Tx(c.def.emoji, style: TextStyle(fontSize: small ? 54 : 76)),
           ),
         ),
         SizedBox(height: small ? 4 : 8),
         Opacity(
           opacity: ((p - 0.45) / 0.3).clamp(0.0, 1.0),
-          child: Text(c.title,
+          child: Tx(c.title,
               textAlign: TextAlign.center,
               style: TextStyle(
                   fontSize: small ? 20 : 26,
@@ -255,15 +255,15 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
       padding: EdgeInsets.all(small ? 6 : 12),
       child: Column(children: [
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(c.def.emoji, style: TextStyle(fontSize: small ? 26 : 34)),
+          Tx(c.def.emoji, style: TextStyle(fontSize: small ? 26 : 34)),
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(c.title,
+              Tx(c.title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontWeight: FontWeight.w900, fontSize: small ? 15 : 19, color: Colors.white)),
-              Text(chars.take(typed).toString(),
+              Tx(chars.take(typed).toString(),
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontSize: small ? 11 : 13, color: Colors.white70)),
@@ -283,7 +283,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
                   backgroundColor: Colors.white12,
                   valueColor: AlwaysStoppedAnimation(urgent ? AppColors.red : AppColors.yellow),
                 ),
-                Text('${left.ceil()}',
+                Tx('${left.ceil()}',
                     style: TextStyle(
                         fontWeight: FontWeight.w900,
                         fontSize: small ? 16 : 20,
@@ -293,7 +293,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           ),
         ]),
         const Spacer(),
-        Text('Reji sende! Ne yapacaksın?',
+        Tx('Reji sende! Ne yapacaksın?',
             style: TextStyle(color: AppColors.yellow, fontWeight: FontWeight.w900, fontSize: small ? 11 : 13)),
         SizedBox(height: small ? 4 : 8),
         Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -329,10 +329,10 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
               ),
               child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [
-                  Text(o.emoji, style: TextStyle(fontSize: small ? 16 : 22)),
+                  Tx(o.emoji, style: TextStyle(fontSize: small ? 16 : 22)),
                   const SizedBox(width: 4),
                   Expanded(
-                    child: Text(o.label,
+                    child: Tx(o.label,
                         maxLines: 2,
                         style: TextStyle(fontWeight: FontWeight.w900, fontSize: small ? 11 : 13, color: Colors.white)),
                   ),
@@ -348,9 +348,9 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
                   ),
                 ),
                 const SizedBox(height: 3),
-                Text('Şans %${(ch * 100).round()}',
+                Tx('Şans %${(ch * 100).round()}',
                     style: TextStyle(color: color, fontWeight: FontWeight.w900, fontSize: small ? 10 : 11)),
-                Text('Ödül +%${(22 * o.reward).round()} · Risk -%${(8 * o.risk).round()}',
+                Tx('Ödül +%${(22 * o.reward).round()} · Risk -%${(8 * o.risk).round()}',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(color: Colors.white60, fontSize: small ? 9 : 10)),
@@ -371,8 +371,8 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
     final needle = target * Curves.easeOut.transform(p) + wobble;
     return Center(
       child: Column(mainAxisSize: MainAxisSize.min, children: [
-        Text(o.emoji, style: TextStyle(fontSize: small ? 40 : 56)),
-        Text(o.label,
+        Tx(o.emoji, style: TextStyle(fontSize: small ? 40 : 56)),
+        Tx(o.label,
             style: TextStyle(fontWeight: FontWeight.w900, fontSize: small ? 16 : 20, color: Colors.white)),
         SizedBox(height: small ? 8 : 14),
         SizedBox(
@@ -381,7 +381,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           child: CustomPaint(painter: _GaugePainter(needle: needle.clamp(-1.2, 1.2).toDouble())),
         ),
         const SizedBox(height: 6),
-        Text('Seyirci nefesini tuttu${'.' * (1 + (t * 3).floor() % 3)}',
+        Tx('Seyirci nefesini tuttu${'.' * (1 + (t * 3).floor() % 3)}',
             style: TextStyle(color: Colors.white70, fontSize: small ? 11 : 13)),
       ]),
     );
@@ -411,7 +411,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
                     borderRadius: BorderRadius.circular(10),
                     color: Colors.black.withValues(alpha: 0.3),
                   ),
-                  child: Text(win ? (out.ratingDelta >= 0.2 ? 'VİRAL!' : 'KURTARDIN!') : 'REZALET!',
+                  child: Tx(win ? (out.ratingDelta >= 0.2 ? 'VİRAL!' : 'KURTARDIN!') : 'REZALET!',
                       style: TextStyle(
                           fontSize: small ? 28 : 40,
                           fontWeight: FontWeight.w900,
@@ -424,7 +424,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           SizedBox(height: small ? 8 : 14),
           Opacity(
             opacity: ((p - 0.3) / 0.4).clamp(0.0, 1.0),
-            child: Text(out.text,
+            child: Tx(out.text,
                 textAlign: TextAlign.center,
                 maxLines: 3,
                 style: TextStyle(
@@ -440,13 +440,13 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
               Icon(win ? Icons.trending_up_rounded : Icons.trending_down_rounded,
                   color: win ? AppColors.green : AppColors.red, size: small ? 22 : 30),
               const SizedBox(width: 6),
-              Text('Reyting ${delta >= 0 ? '+' : ''}%$delta',
+              Tx('Reyting ${delta >= 0 ? '+' : ''}%$delta',
                   style: TextStyle(
                       fontWeight: FontWeight.w900,
                       fontSize: small ? 18 : 24,
                       color: win ? AppColors.green : AppColors.red)),
               const SizedBox(width: 8),
-              Text(win ? '(2 gün)' : '(1 gün)',
+              Tx(win ? '(2 gün)' : '(1 gün)',
                   style: const TextStyle(color: Colors.white60, fontSize: 12)),
             ]),
           ),
@@ -455,7 +455,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
               opacity: ((p - 1.0) / 0.4).clamp(0.0, 1.0),
               child: Padding(
                 padding: const EdgeInsets.only(top: 6),
-                child: Text('📱 Sosyal medya bu anı konuşuyor!',
+                child: Tx('📱 Sosyal medya bu anı konuşuyor!',
                     style: TextStyle(color: AppColors.cyan, fontWeight: FontWeight.w800, fontSize: small ? 11 : 13)),
               ),
             ),

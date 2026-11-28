@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -225,12 +226,12 @@ Future<void> showFramePicker(BuildContext context, Game game, Widget center) => 
                 final rank = Cloud.instance.myRank;
                 return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Row(children: [
-                    const Text('Profil çerçeven',
+                    const Tx('Profil çerçeven',
                         style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
                     const Spacer(),
                     IconButton(onPressed: () => Navigator.pop(ctx), icon: const Icon(Icons.close_rounded)),
                   ]),
-                  const Text('Gerçek oyuncular listesinde adının yanında görünür.',
+                  const Tx('Gerçek oyuncular listesinde adının yanında görünür.',
                       style: TextStyle(fontSize: 12, color: Colors.white60)),
                   const SizedBox(height: 8),
                   Expanded(
@@ -268,12 +269,12 @@ Future<void> showFramePicker(BuildContext context, Game game, Widget center) => 
                                       child: ProfileFrame(frame: f.id, size: 70, child: center),
                                     ),
                                   ),
-                                  Text(open ? f.name : '🔒 ${f.name}',
+                                  Tx(open ? f.name : '🔒 ${f.name}',
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
                                       style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800)),
                                   if (!open)
-                                    Text(f.unlockText,
+                                    Tx(f.unlockText,
                                         maxLines: 1,
                                         overflow: TextOverflow.ellipsis,
                                         style: const TextStyle(fontSize: 9, color: Colors.white54)),

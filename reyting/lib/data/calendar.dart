@@ -1,8 +1,14 @@
+import '../core/lang.dart';
 import 'content.dart';
 
 /// Oyun takvimi: 1 yıl = 360 gün (12 ay × 30 gün). 1. gün = 1 Eylül
 /// (televizyonda yeni sezonun açıldığı gün).
 const daysPerYear = 360;
+
+const monthNamesEn = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
 
 const monthNames = [
   'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
@@ -26,7 +32,7 @@ int max0(int v) => v < 0 ? 0 : v;
 /// "12 Eylül"
 String dateLabel(int day) {
   final d = dateOfDay(day);
-  return '${d.dom} ${monthNames[d.month - 1]}';
+  return Lang.en ? '${monthNamesEn[d.month - 1]} ${d.dom}' : '${d.dom} ${monthNames[d.month - 1]}';
 }
 
 /// Ay ve gün → yılın kaçıncı günü (0 = 1 Eylül)

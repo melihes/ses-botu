@@ -25,7 +25,7 @@ class _Missions extends StatelessWidget {
           children: [
             Row(
               children: [
-                const Text(
+                const Tx(
                   '🎯 Günlük görevler',
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
                 ),
@@ -33,7 +33,7 @@ class _Missions extends StatelessWidget {
                 Tag('🔥 ${game.loginStreak} gün seri', color: AppColors.orange),
               ],
             ),
-            const Text(
+            const Tx(
               'Her gün 3 yeni görev. Gece yarısı yenilenir.',
               style: TextStyle(color: AppColors.textDim, fontSize: 12),
             ),
@@ -58,7 +58,7 @@ class _Missions extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
+                            Tx(
                               m.title,
                               style: const TextStyle(
                                 fontWeight: FontWeight.w800,
@@ -70,7 +70,7 @@ class _Missions extends StatelessWidget {
                               color: m.done ? AppColors.green : AppColors.cyan,
                             ),
                             const SizedBox(height: 2),
-                            Text(
+                            Tx(
                               '${m.progress}/${m.target} · ödül ${m.gems} 💎 + ${fmtShort(game.missionCash(m))}',
                               style: const TextStyle(
                                 color: AppColors.textDim,
@@ -123,12 +123,12 @@ Future<void> showLoginReward(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Text(
+            const Tx(
               '🎁 Günlük giriş ödülü',
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
             ),
             const SizedBox(height: 4),
-            Text(
+            Tx(
               '${r.$1}. gün üst üste geldin!',
               style: const TextStyle(color: AppColors.textDim),
             ),
@@ -153,14 +153,14 @@ Future<void> showLoginReward(
                       ),
                       child: Column(
                         children: [
-                          Text(
+                          Tx(
                             '$d. gün',
                             style: const TextStyle(
                               fontSize: 10,
                               color: AppColors.textDim,
                             ),
                           ),
-                          Text(
+                          Tx(
                             '$d 💎',
                             style: const TextStyle(fontWeight: FontWeight.w900),
                           ),
@@ -171,7 +171,7 @@ Future<void> showLoginReward(
               ],
             ),
             const SizedBox(height: 12),
-            Text(
+            Tx(
               '+${r.$2} 💎  ·  +${fmtShort(r.$3)}',
               style: const TextStyle(
                 fontSize: 18,
@@ -180,7 +180,7 @@ Future<void> showLoginReward(
               ),
             ),
             const SizedBox(height: 4),
-            const Text(
+            const Tx(
               'Her gün gelirsen ödül büyür (7. günde en yüksek). Bir gün kaçırırsan seri sıfırlanır.',
               textAlign: TextAlign.center,
               style: TextStyle(color: AppColors.textFaint, fontSize: 11),

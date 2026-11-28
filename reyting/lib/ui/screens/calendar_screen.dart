@@ -38,15 +38,15 @@ class _CalendarScreenState extends State<CalendarScreen> {
             crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-                Text('${today.dom} ${monthNames[today.month - 1]}',
+                Tx('${today.dom} ${monthNames[today.month - 1]}',
                     style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
-                Text('${today.year}. yayın yılı · Gün ${game.day} · ${weekdayOf(game.day)}',
+                Tx('${today.year}. yayın yılı · Gün ${game.day} · ${weekdayOf(game.day)}',
                     style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
               ]),
               Tag('$sEmoji $sName', color: AppColors.yellow),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 320),
-                child: Text(sDesc, style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
+                child: Tx(sDesc, style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
               ),
               for (final (d, _) in active)
                 Tag('${d.emoji} ${d.name} sürüyor', color: AppColors.green),
@@ -116,7 +116,7 @@ class _MonthGrid extends StatelessWidget {
         Row(children: [
           IconButton(onPressed: monthStart - 30 >= 1 ? onPrev : null, icon: const Icon(Icons.chevron_left_rounded)),
           Expanded(
-            child: Text('${monthNames[m.month - 1]} · ${m.year}. yıl',
+            child: Tx('${monthNames[m.month - 1]} · ${m.year}. yıl',
                 textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 15)),
           ),
           IconButton(onPressed: onNext, icon: const Icon(Icons.chevron_right_rounded)),
@@ -133,7 +133,7 @@ class _MonthGrid extends StatelessWidget {
                 final ms = marks[i] ?? const [];
                 final avail = ms.where(game.specialAvailable).toList();
                 return Tooltip(
-                  message: ms.isEmpty ? '${i + 1} ${monthNames[m.month - 1]}' : ms.map((e) => e.name).join(', '),
+                  message: ms.isEmpty ? dateLabel(monthStart + i) : ms.map((e) => tr(e.name)).join(', '),
                   child: Container(
                     width: w,
                     height: 40,
@@ -150,7 +150,7 @@ class _MonthGrid extends StatelessWidget {
                       Positioned(
                         left: 4,
                         top: 2,
-                        child: Text('${i + 1}',
+                        child: Tx('${i + 1}',
                             style: TextStyle(
                                 fontSize: 10,
                                 fontWeight: FontWeight.w800,
@@ -160,7 +160,7 @@ class _MonthGrid extends StatelessWidget {
                         Center(
                           child: Opacity(
                             opacity: avail.isEmpty ? 0.35 : 1,
-                            child: Text(ms.first.emoji, style: const TextStyle(fontSize: 16)),
+                            child: Tx(ms.first.emoji, style: const TextStyle(fontSize: 16)),
                           ),
                         ),
                     ]),
@@ -198,12 +198,12 @@ class _DayCard extends StatelessWidget {
       borderColor: running ? AppColors.green : (open ? AppColors.yellow : null),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(d.emoji, style: const TextStyle(fontSize: 30)),
+          Tx(d.emoji, style: const TextStyle(fontSize: 30)),
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(d.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 14)),
-              Text(
+              Tx(d.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 14)),
+              Tx(
                 '${dateLabel(start)}${d.length > 1 ? ' – ${dateLabel(start + d.length - 1)}' : ''}'
                 '${d.world ? ' · ${locNames.join(', ')}' : ' · Türkiye'}',
                 style: const TextStyle(color: AppColors.textDim, fontSize: 11),
@@ -216,7 +216,7 @@ class _DayCard extends StatelessWidget {
           ),
         ]),
         const SizedBox(height: 6),
-        Text(d.desc, style: const TextStyle(fontSize: 12, color: AppColors.textDim)),
+        Tx(d.desc, style: const TextStyle(fontSize: 12, color: AppColors.textDim)),
         const SizedBox(height: 6),
         Wrap(spacing: 4, runSpacing: 4, children: [
           for (final g in d.genres) Tag(genreDefs[g]!.label, color: genreDefs[g]!.color),
@@ -228,10 +228,10 @@ class _DayCard extends StatelessWidget {
         ]),
         const SizedBox(height: 8),
         if (!avail)
-          Text('🔒 ${locNames.join(' / ')} lokasyonu gerekli (Harita)',
+          Tx('🔒 ${locNames.join(' / ')} lokasyonu gerekli (Harita)',
               style: const TextStyle(color: AppColors.textFaint, fontSize: 12, fontWeight: FontWeight.w700))
         else if (prepared.isNotEmpty)
-          Text('✅ Hazır: ${prepared.map((s) => s.name).join(', ')}',
+          Tx('✅ Hazır: ${prepared.map((s) => s.name).join(', ')}',
               style: const TextStyle(color: AppColors.green, fontSize: 12, fontWeight: FontWeight.w800)),
         if (avail)
           Padding(
@@ -242,7 +242,7 @@ class _DayCard extends StatelessWidget {
                     expand: true,
                     onTap: () => _pickShow(context, game, d),
                   )
-                : Text('Özel bölüm ${left - 10} gün sonra hazırlanabilir.',
+                : Tx('Özel bölüm ${left - 10} gün sonra hazırlanabilir.',
                     style: const TextStyle(color: AppColors.textFaint, fontSize: 11)),
           ),
       ]),
@@ -257,17 +257,17 @@ class _DayCard extends StatelessWidget {
         final g = GameScope.of(c);
         final start = d.nextStart(g.day);
         return AlertDialog(
-          title: Text('${d.emoji} ${d.special}'),
+          title: Tx('${d.emoji} ${d.special}'),
           content: SizedBox(
             width: 460,
             child: cands.isEmpty
-                ? Text(
+                ? Tx(
                     'Yayında ya da çekimde uygun program yok. Uygun türler: '
                     '${d.genres.map((x) => genreDefs[x]!.label).join(', ')}.',
                     style: const TextStyle(color: AppColors.textDim))
                 : SingleChildScrollView(
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
-                      Text(
+                      Tx(
                         'Özel bölüm, özel gün boyunca reytingi +%${(g.specialBoost(d) * 100).round()} artırır ve '
                         '${d.world ? 'yurt dışı satışından' : 'sponsorlardan'} maliyetin '
                         '${d.world ? '1,5 katını' : '%90\'ını'} geri getirir.',
@@ -285,8 +285,8 @@ class _DayCard extends StatelessWidget {
                               const SizedBox(width: 8),
                               Expanded(
                                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                                  Text(s.name, style: const TextStyle(fontWeight: FontWeight.w800)),
-                                  Text(s.status == ShowStatus.onAir ? 'Yayında' : 'Çekimde',
+                                  Tx(s.name, style: const TextStyle(fontWeight: FontWeight.w800)),
+                                  Tx(s.status == ShowStatus.onAir ? 'Yayında' : 'Çekimde',
                                       style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
                                 ]),
                               ),
@@ -306,7 +306,7 @@ class _DayCard extends StatelessWidget {
                     ]),
                   ),
           ),
-          actions: [TextButton(onPressed: () => Navigator.pop(c), child: const Text('Kapat'))],
+          actions: [TextButton(onPressed: () => Navigator.pop(c), child: const Tx('Kapat'))],
         );
       },
     );

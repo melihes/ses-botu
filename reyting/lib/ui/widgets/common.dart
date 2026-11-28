@@ -1,3 +1,5 @@
+export '../../core/i18n.dart';
+import '../../core/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -125,7 +127,7 @@ class AccentButton extends StatelessWidget {
                     const SizedBox(width: 6),
                   ],
                   Flexible(
-                    child: Text(
+                    child: Tx(
                       label,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
@@ -196,7 +198,7 @@ class GhostButton extends StatelessWidget {
                   const SizedBox(width: 6),
                 ],
                 Flexible(
-                  child: Text(
+                  child: Tx(
                     label,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
@@ -220,7 +222,7 @@ class SectionLabel extends StatelessWidget {
   final Color color;
   const SectionLabel(this.text, {super.key, this.color = AppColors.cyan});
   @override
-  Widget build(BuildContext context) => Text(
+  Widget build(BuildContext context) => Tx(
     trUpper(text),
     maxLines: 1,
     overflow: TextOverflow.ellipsis,
@@ -254,7 +256,7 @@ class Tag extends StatelessWidget {
           const SizedBox(width: 4),
         ],
         Flexible(
-          child: Text(
+          child: Tx(
             text,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
@@ -285,7 +287,7 @@ class StatBlock extends StatelessWidget {
     crossAxisAlignment: CrossAxisAlignment.start,
     mainAxisSize: MainAxisSize.min,
     children: [
-      Text(
+      Tx(
         trUpper(label),
         style: const TextStyle(
           color: AppColors.textDim,
@@ -298,7 +300,7 @@ class StatBlock extends StatelessWidget {
       FittedBox(
         fit: BoxFit.scaleDown,
         alignment: Alignment.centerLeft,
-        child: Text(
+        child: Tx(
           value,
           style: TextStyle(
             color: color,
@@ -444,7 +446,7 @@ class ArtTile extends StatelessWidget {
                 color: Colors.black54,
                 borderRadius: BorderRadius.circular(6),
               ),
-              child: Text(
+              child: Tx(
                 badge!,
                 style: const TextStyle(
                   fontSize: 9,
@@ -522,7 +524,7 @@ class PillTabs extends StatelessWidget {
                   gradient: i == selected ? AppColors.accentGradient : null,
                   borderRadius: BorderRadius.circular(24),
                 ),
-                child: Text(
+                child: Tx(
                   labels[i],
                   style: TextStyle(
                     fontWeight: FontWeight.w700,
@@ -547,16 +549,16 @@ Future<bool> confirm(
   final r = await showDialog<bool>(
     context: context,
     builder: (c) => AlertDialog(
-      title: Text(title),
-      content: Text(body),
+      title: Tx(title),
+      content: Tx(body),
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(c, false),
-          child: const Text('Vazgeç'),
+          child: const Tx('Vazgeç'),
         ),
         TextButton(
           onPressed: () => Navigator.pop(c, true),
-          child: Text(
+          child: Tx(
             ok,
             style: const TextStyle(
               color: AppColors.accent,
@@ -577,7 +579,7 @@ class PageHint extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.only(bottom: 10),
-    child: Text(
+    child: Tx(
       text,
       style: const TextStyle(color: AppColors.textDim, fontSize: 13),
     ),

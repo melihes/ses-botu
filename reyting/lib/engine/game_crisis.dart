@@ -10,7 +10,7 @@ class LiveCrisis {
   final Map<String, String> names;
   LiveCrisis(this.def, this.title, this.desc, this.options, this.chances, this.names);
 
-  String fill(String t) => t.replaceAllMapped(RegExp(r'\{(\w+)(?::(\w+))?\}'), (m) {
+  String fill(String t) => tr(t).replaceAllMapped(RegExp(r'\{(\w+)(?::(\w+))?\}'), (m) {
     final v = names[m.group(1)] ?? '';
     return m.group(2) == null ? v : trEk(v, m.group(2)!);
   });

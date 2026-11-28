@@ -83,7 +83,7 @@ class _CityMapViewState extends State<CityMapView> {
                   future: _future,
                   builder: (ctx, snap) {
                     if (snap.hasError) {
-                      return const Center(child: Text('Harita yüklenemedi.'));
+                      return const Center(child: Tx('Harita yüklenemedi.'));
                     }
                     if (!snap.hasData) {
                       return const Center(child: CircularProgressIndicator());
@@ -151,7 +151,7 @@ class _CityMapViewState extends State<CityMapView> {
                         borderRadius: BorderRadius.circular(17),
                         border: Border.all(color: open ? AppColors.yellow : AppColors.border),
                       ),
-                      child: Text(
+                      child: Tx(
                         '${c.plate.toString().padLeft(2, '0')}  ${c.name}',
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -340,17 +340,17 @@ class _CityPanel extends StatelessWidget {
                       color: Color(0xFF1E4FD8),
                       borderRadius: BorderRadius.horizontal(left: Radius.circular(6))),
                   alignment: Alignment.bottomCenter,
-                  child: const Text('TR', style: TextStyle(color: Colors.white, fontSize: 6, fontWeight: FontWeight.w900)),
+                  child: const Tx('TR', style: TextStyle(color: Colors.white, fontSize: 6, fontWeight: FontWeight.w900)),
                 ),
                 const SizedBox(width: 8),
-                Text(c.plate.toString().padLeft(2, '0'),
+                Tx(c.plate.toString().padLeft(2, '0'),
                     style: const TextStyle(color: Colors.black, fontWeight: FontWeight.w900, fontSize: 20)),
               ]),
             ),
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(c.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 20)),
+                Tx(c.name, style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 20)),
                 Wrap(spacing: 4, children: [
                   if (c.metro) const Tag('BÜYÜKŞEHİR', color: AppColors.cyan),
                   Tag(reg.name, color: AppColors.textDim),
@@ -364,13 +364,13 @@ class _CityPanel extends StatelessWidget {
             Expanded(child: StatBlock('Bölge', '$regOpen/${regCities.length} açık')),
           ]),
           const SizedBox(height: 6),
-          Text(
+          Tx(
               '${reg.name} seyircisi sever: ${[
                 ...reg.genres.map((g) => genreDefs[g]!.label),
                 ...reg.films.map((g) => '${filmGenreDefs[g]!.label} filmi'),
               ].join(', ')}',
               style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700)),
-          Text(
+          Tx(
               'Bölgedeki her açık şehir bu türlere reyting katar (bölgenin tamamı: +%3). '
               'Şu an +%${fmtDec(game.cityGenreBonus(reg.genres.first) * 100, 1)}',
               style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
@@ -414,10 +414,10 @@ class _LocCard extends StatelessWidget {
         Row(children: [
           Icon(l.icon, color: l.color, size: 18),
           const SizedBox(width: 6),
-          Expanded(child: Text(l.name, style: const TextStyle(fontWeight: FontWeight.w900))),
+          Expanded(child: Tx(l.name, style: const TextStyle(fontWeight: FontWeight.w900))),
         ]),
-        Text(l.desc, style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
-        Text(
+        Tx(l.desc, style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
+        Tx(
             'Uyumlu çekimde kalite +%${(l.bonus * 100).round()} · +${l.prestige} prestij · bakım ${fmtShort(l.upkeep * kIncome)}/gün',
             style: const TextStyle(color: AppColors.green, fontSize: 11, fontWeight: FontWeight.w700)),
         const SizedBox(height: 6),

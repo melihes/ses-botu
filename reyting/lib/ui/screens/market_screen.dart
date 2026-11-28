@@ -69,7 +69,7 @@ class _MarketScreenState extends State<MarketScreen> {
               ),
               Expanded(
                 flex: 2,
-                child: Text(
+                child: Tx(
                   game.lastStockNews ?? 'Piyasalar sakin…',
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
@@ -92,7 +92,7 @@ class _MarketScreenState extends State<MarketScreen> {
             ),
             const SizedBox(width: 10),
             const Expanded(
-              child: Text(
+              child: Tx(
                 'Fiyatlar her saat değişir, haberler sert hareket ettirir. Komisyon %0,3. '
                 'Büyük alım-satımlar fiyatı oynatır.',
                 style: TextStyle(color: AppColors.textDim, fontSize: 11),
@@ -103,7 +103,7 @@ class _MarketScreenState extends State<MarketScreen> {
         const SizedBox(height: 8),
         if (list.isEmpty)
           const Panel(
-            child: Text(
+            child: Tx(
               'Henüz hissen yok. "Hisseler" sekmesinden al!',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -146,7 +146,7 @@ class _StockCard extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    Text(
+                    Tx(
                       d.ticker,
                       style: TextStyle(
                         color: d.color,
@@ -156,7 +156,7 @@ class _StockCard extends StatelessWidget {
                     ),
                     const SizedBox(width: 6),
                     Flexible(
-                      child: Text(
+                      child: Tx(
                         trUpper(d.sector),
                         overflow: TextOverflow.ellipsis,
                         style: const TextStyle(
@@ -168,7 +168,7 @@ class _StockCard extends StatelessWidget {
                     ),
                   ],
                 ),
-                Text(
+                Tx(
                   d.name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -178,7 +178,7 @@ class _StockCard extends StatelessWidget {
                   ),
                 ),
                 if (own > 0)
-                  Text(
+                  Tx(
                     '${fmtShort(own).replaceAll(' ₺', '')} lot',
                     style: const TextStyle(color: AppColors.cyan, fontSize: 11),
                   ),
@@ -199,7 +199,7 @@ class _StockCard extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              Text(
+              Tx(
                 _price(game.priceOf(d.ticker)),
                 style: const TextStyle(fontWeight: FontWeight.w900),
               ),
@@ -255,7 +255,7 @@ class _TradeState extends State<_Trade> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  Tx(
                     '${widget.d.ticker} · ${widget.d.name}',
                     style: TextStyle(
                       fontSize: 18,
@@ -263,7 +263,7 @@ class _TradeState extends State<_Trade> {
                       color: widget.d.color,
                     ),
                   ),
-                  Text(
+                  Tx(
                     widget.d.sector,
                     style: const TextStyle(
                       color: AppColors.textDim,
@@ -273,7 +273,7 @@ class _TradeState extends State<_Trade> {
                   const SizedBox(height: 6),
                   Row(
                     children: [
-                      Text(
+                      Tx(
                         _price(price),
                         style: const TextStyle(
                           fontSize: 24,
@@ -296,7 +296,7 @@ class _TradeState extends State<_Trade> {
                     ),
                   ),
                   const SizedBox(height: 6),
-                  Text(
+                  Tx(
                     'Piyasa değeri ${fmtShort(price * widget.d.shares)} · '
                     'elindeki ${fmtShort(own).replaceAll(' ₺', '')} lot'
                     '${own > 0 ? ' · ortalama maliyet ${_price(avg)}' : ''}',
@@ -320,14 +320,14 @@ class _TradeState extends State<_Trade> {
                     onChanged: (i) => setState(() => _buy = i == 0),
                   ),
                   const SizedBox(height: 10),
-                  Text(
+                  Tx(
                     '${fmtShort(qty).replaceAll(' ₺', '')} lot',
                     style: const TextStyle(
                       fontSize: 20,
                       fontWeight: FontWeight.w900,
                     ),
                   ),
-                  Text(
+                  Tx(
                     '${_buy ? 'Ödenecek' : 'Alınacak'}: ${fmtShort(total)}',
                     style: const TextStyle(color: AppColors.textDim),
                   ),
@@ -375,7 +375,7 @@ class _TradeState extends State<_Trade> {
                           },
                   ),
                   const SizedBox(height: 6),
-                  const Text(
+                  const Tx(
                     'Bir şirketin en fazla %25\'ine sahip olabilirsin.',
                     style: TextStyle(color: AppColors.textFaint, fontSize: 11),
                   ),

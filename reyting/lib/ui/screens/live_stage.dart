@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import '../../core/format.dart';
 import 'dart:math';
 import 'dart:ui' as ui;
@@ -461,7 +462,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
   Widget _pill(String t, Color c) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
         decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(5)),
-        child: Text(t, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 11)),
+        child: Tx(t, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 11)),
       );
 
   List<Widget> _overlays(_Shot shot, double w, double h) {
@@ -476,7 +477,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
         child: Row(mainAxisSize: MainAxisSize.min, children: [
           SizedBox(width: 22, height: 22, child: widget.channelLogo),
           const SizedBox(width: 6),
-          Text(trUpper(widget.channel),
+          Tx(trUpper(widget.channel),
               style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 12)),
         ]),
       ),
@@ -521,13 +522,13 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
                 decoration: BoxDecoration(
                   gradient: LinearGradient(colors: [widget.color, Color.lerp(widget.color, const Color(0xFF7A3CFF), 0.6)!]),
                 ),
-                child: Text(name,
+                child: Tx(name,
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 17)),
               ),
               Container(
                 color: Colors.white,
                 padding: const EdgeInsets.fromLTRB(12, 2, 14, 2),
-                child: Text(role ?? '',
+                child: Tx(role ?? '',
                     style: const TextStyle(color: Color(0xFF1A1033), fontWeight: FontWeight.w700, fontSize: 12)),
               ),
             ]),
@@ -538,7 +539,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
     // alt yazı (harf harf)
     if (b != null && (shot != _Shot.audience || b.side == 2)) {
       // karakter karakter (emoji ortadan bölünürse yazı çöker)
-      final chars = b.text.characters;
+      final chars = tr(b.text).characters;
       final n = min(chars.length, (_u * 28).floor());
       final txt = (b.side == 2 ? '' : '${b.who}: ') + chars.take(n).toString();
       out.add(Positioned(
@@ -549,7 +550,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(color: const Color(0xCC000000), borderRadius: BorderRadius.circular(8)),
-            child: Text(
+            child: Tx(
               n < b.text.length ? '$txt▌' : txt,
               textAlign: TextAlign.center,
               style: TextStyle(
@@ -579,7 +580,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(color: const Color(0xCC000000), borderRadius: BorderRadius.circular(8)),
-              child: Text(txt, style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w900)),
+              child: Tx(txt, style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w900)),
             ),
           ),
         ),
@@ -598,7 +599,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
             color: const Color(0xFFE11D48),
             padding: const EdgeInsets.symmetric(horizontal: 10),
             alignment: Alignment.center,
-            child: Text(widget.genre == Genre.haber ? 'SON DAKİKA' : 'GÜNDEM',
+            child: Tx(widget.genre == Genre.haber ? 'SON DAKİKA' : 'GÜNDEM',
                 style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 12)),
           ),
           Expanded(
@@ -610,7 +611,7 @@ class _LiveStageState extends State<LiveStage> with SingleTickerProviderStateMix
                   Positioned(
                     left: x,
                     top: 6,
-                    child: Text(text,
+                    child: Tx(text,
                         softWrap: false,
                         style: const TextStyle(color: Color(0xFF1A1033), fontWeight: FontWeight.w800, fontSize: 12)),
                   ),
@@ -660,7 +661,7 @@ class _OpeningView extends StatelessWidget {
                 shaderCallback: (r) => LinearGradient(
                   colors: [const Color(0xFFFFD43B), color, const Color(0xFFA64DFF)],
                 ).createShader(r),
-                child: Text(trUpper(title),
+                child: Tx(trUpper(title),
                     textAlign: TextAlign.center,
                     style: const TextStyle(
                         color: Colors.white,
@@ -671,7 +672,7 @@ class _OpeningView extends StatelessWidget {
               ),
               Opacity(
                 opacity: max(0.0, u * 2 - 1),
-                child: Text('${trUpper(genreDefs[genre]!.label)} · CANLI',
+                child: Tx('${trUpper(genreDefs[genre]!.label)} · CANLI',
                     style: const TextStyle(color: Colors.white, letterSpacing: 8, fontSize: 14)),
               ),
             ]),
@@ -705,12 +706,12 @@ class _BumperView extends StatelessWidget {
           child: Transform.scale(
             scale: min(1, 0.6 + t * 2),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              const Text('BİRAZDAN',
+              const Tx('BİRAZDAN',
                   style: TextStyle(color: Colors.white70, fontSize: 18, letterSpacing: 8)),
-              const Text('REKLAMLAR',
+              const Tx('REKLAMLAR',
                   style: TextStyle(color: Colors.white, fontSize: 52, fontWeight: FontWeight.w900)),
               const SizedBox(height: 6),
-              Text('$title · birazdan devam ediyor',
+              Tx('$title · birazdan devam ediyor',
                   style: const TextStyle(color: Colors.white70, fontSize: 14)),
             ]),
           ),
@@ -877,7 +878,7 @@ void _text(Canvas c, String t, Offset center, double size, Color color,
     {FontWeight w = FontWeight.w900, double spacing = 0, List<Shadow>? shadows}) {
   final tp = TextPainter(
     text: TextSpan(
-        text: t,
+        text: tr(t),
         style: TextStyle(
             fontFamily: 'Roboto',
             fontSize: size,

@@ -53,7 +53,7 @@ class StudioScreen extends StatelessWidget {
                     SectionLabel(
                       'Seviye ${game.studioLevel + 1}/${studioLevels.length}',
                     ),
-                    Text(
+                    Tx(
                       cur.name,
                       style: const TextStyle(
                         fontSize: 22,
@@ -89,7 +89,7 @@ class StudioScreen extends StatelessWidget {
               SizedBox(
                 width: narrow ? 200 : 260,
                 child: next == null
-                    ? const Text(
+                    ? const Tx(
                         '🏆 Medya imparatorluğunun zirvesindesin!',
                         style: TextStyle(fontWeight: FontWeight.w800),
                       )
@@ -100,14 +100,14 @@ class StudioScreen extends StatelessWidget {
                             'Sonraki seviye',
                             color: AppColors.accent,
                           ),
-                          Text(
+                          Tx(
                             next.name,
                             style: const TextStyle(
                               fontWeight: FontWeight.w900,
                               fontSize: 16,
                             ),
                           ),
-                          Text(
+                          Tx(
                             'Erişim ${fmtPct(next.reach * 100, 0)} · '
                             'kadro ${next.maxStaff} · kira ${fmtShort(next.rentPerDay * kIncome)}'
                             '${nextSlots.isEmpty ? '' : ' · ${nextSlots.join(', ')} kuşağı açılır'}',
@@ -214,11 +214,11 @@ class _EquipCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   e.name,
                   style: const TextStyle(fontWeight: FontWeight.w800),
                 ),
-                Text(
+                Tx(
                   e.desc,
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -227,7 +227,7 @@ class _EquipCard extends StatelessWidget {
                 ),
                 const SizedBox(height: 4),
                 for (final f in effects)
-                  Text(
+                  Tx(
                     '• $f',
                     style: const TextStyle(
                       color: AppColors.green,
@@ -235,7 +235,7 @@ class _EquipCard extends StatelessWidget {
                       fontWeight: FontWeight.w700,
                     ),
                   ),
-                Text(
+                Tx(
                   'Bakım: ${fmtShort(e.upkeepPerDay * kIncome)}/gün',
                   style: const TextStyle(
                     color: AppColors.textFaint,

@@ -56,7 +56,7 @@ class _MapScreenState extends State<MapScreen>
               ),
               const SizedBox(width: 10),
               Expanded(
-                child: Text(
+                child: Tx(
                   world
                       ? 'Dünyada set kur: uyumlu türlerde kalite artar, etkinlik düzenle.'
                       : 'Şehir aç: izleyici erişimin büyür, bölgenin sevdiği türlerde reyting artar. '
@@ -104,7 +104,7 @@ class _MapScreenState extends State<MapScreen>
                             color: l.id == _sel ? l.color : AppColors.border,
                           ),
                         ),
-                        child: Text(
+                        child: Tx(
                           '${game.ownedLocations.contains(l.id) ? '✓ ' : ''}${l.city}',
                           style: TextStyle(
                             fontSize: 12,
@@ -277,7 +277,7 @@ class _MapScreenState extends State<MapScreen>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
+                      Tx(
                         trUpper(l.city),
                         style: const TextStyle(
                           color: AppColors.textDim,
@@ -285,7 +285,7 @@ class _MapScreenState extends State<MapScreen>
                           fontWeight: FontWeight.w800,
                         ),
                       ),
-                      Text(
+                      Tx(
                         l.name,
                         style: const TextStyle(
                           fontWeight: FontWeight.w900,
@@ -298,16 +298,16 @@ class _MapScreenState extends State<MapScreen>
               ],
             ),
             const SizedBox(height: 6),
-            Text(
+            Tx(
               l.desc,
               style: const TextStyle(color: AppColors.textDim, fontSize: 12),
             ),
             const SizedBox(height: 8),
-            Text(
+            Tx(
               'Uyumlu: ${fits.join(', ')}',
               style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
             ),
-            Text(
+            Tx(
               '• Uyumlu çekimlerde kalite +${fmtPct(l.bonus * 100, 0)}',
               style: const TextStyle(
                 color: AppColors.green,
@@ -315,7 +315,7 @@ class _MapScreenState extends State<MapScreen>
                 fontWeight: FontWeight.w700,
               ),
             ),
-            Text(
+            Tx(
               '• +${l.prestige} prestij',
               style: const TextStyle(
                 color: AppColors.green,
@@ -323,11 +323,11 @@ class _MapScreenState extends State<MapScreen>
                 fontWeight: FontWeight.w700,
               ),
             ),
-            Text(
+            Tx(
               '• Yol/konaklama: yapım maliyetinin %${l.world ? 30 : 12}\'si',
               style: const TextStyle(color: AppColors.textDim, fontSize: 12),
             ),
-            Text(
+            Tx(
               'Bakım: ${fmtShort(l.upkeep * kIncome)}/gün',
               style: const TextStyle(color: AppColors.textFaint, fontSize: 11),
             ),
@@ -346,15 +346,15 @@ class _MapScreenState extends State<MapScreen>
             if (ev != null) ...[
               const SizedBox(height: 12),
               const SectionLabel('Etkinlik', color: AppColors.yellow),
-              Text(
+              Tx(
                 ev.name,
                 style: const TextStyle(fontWeight: FontWeight.w900),
               ),
-              Text(
+              Tx(
                 ev.desc,
                 style: const TextStyle(color: AppColors.textDim, fontSize: 12),
               ),
-              Text(
+              Tx(
                 'Maliyet ${fmtShort(game.eventCost(l))} · beklenen getiri ~${fmtShort(game.eventExpected(l))} · +${ev.prestige} prestij · ${ev.cooldown} günde bir',
                 style: const TextStyle(fontSize: 11, color: AppColors.textDim),
               ),
@@ -372,7 +372,7 @@ class _MapScreenState extends State<MapScreen>
                         onTap: () => report(context, game.holdEvent(l)),
                       )
               else
-                const Text(
+                const Tx(
                   'Önce set kurmalısın.',
                   style: TextStyle(color: AppColors.textFaint, fontSize: 11),
                 ),

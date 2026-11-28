@@ -99,14 +99,14 @@ class _BizCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   b.name,
                   style: const TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                Text(
+                Tx(
                   b.desc,
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -130,7 +130,7 @@ class _BizCard extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 6),
-                Text(
+                Tx(
                   lv == 0
                       ? 'Kurulunca: ${_effect(1)} · +${fmtShort(bizIncome(b, 1))}/gün'
                       : '${_effect(lv)} · +${fmtShort(bizIncome(b, lv))}/gün',
@@ -141,7 +141,7 @@ class _BizCard extends StatelessWidget {
                   ),
                 ),
                 if (lv > 0 && !maxed)
-                  Text(
+                  Tx(
                     'Sonraki: ${_effect(lv + 1)} · +${fmtShort(bizIncome(b, lv + 1))}/gün',
                     style: const TextStyle(
                       color: AppColors.textFaint,

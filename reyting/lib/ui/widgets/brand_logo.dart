@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -31,7 +32,7 @@ class BrandLogo extends StatelessWidget {
               end: Alignment.bottomCenter,
               colors: [Color(0xFFFFF1B8), Color(0xFFE8B04A), Color(0xFFB07A22)],
             ).createShader(r),
-            child: Text(
+            child: Tx(
               'REYTİNG',
               style: TextStyle(
                 fontSize: size * 0.3,
@@ -46,7 +47,7 @@ class BrandLogo extends StatelessWidget {
             ),
           ),
           SizedBox(height: size * 0.03),
-          Text(
+          Tx(
             'TV Kanalı İmparatorluğu',
             style: TextStyle(
               fontSize: size * 0.1,

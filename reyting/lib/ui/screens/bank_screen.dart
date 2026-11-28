@@ -30,7 +30,7 @@ class BankScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    Tx(
                       fmtShort(o.amount),
                       style: const TextStyle(
                         fontSize: 24,
@@ -38,11 +38,11 @@ class BankScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 4),
-                    Text(
+                    Tx(
                       '${o.installments} haftalık taksit × ${fmtShort(o.installment)}',
                       style: const TextStyle(color: AppColors.textDim),
                     ),
-                    Text(
+                    Tx(
                       'Toplam faiz ${fmtPct(o.interest * 100, 0)} · '
                       'geri ödeme ${fmtShort(o.installment * o.installments)}',
                       style: const TextStyle(
@@ -79,7 +79,7 @@ class BankScreen extends StatelessWidget {
         const SizedBox(height: 8),
         if (game.loans.isEmpty)
           const Panel(
-            child: Text(
+            child: Tx(
               'Borcun yok. Tebrikler! 🎉',
               style: TextStyle(color: AppColors.textDim),
             ),
@@ -100,11 +100,11 @@ class BankScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
+                        Tx(
                           '${fmtShort(l.principal)} kredi',
                           style: const TextStyle(fontWeight: FontWeight.w800),
                         ),
-                        Text(
+                        Tx(
                           'Kalan ${l.installmentsLeft} taksit × ${fmtShort(l.installment)} · '
                           'sonraki: Gün ${l.nextDueDay}',
                           style: const TextStyle(
@@ -131,7 +131,7 @@ class BankScreen extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 6),
-        const Text(
+        const Tx(
           'Erken kapatmada kalan borçtan %10 indirim yapılır.',
           style: TextStyle(color: AppColors.textFaint, fontSize: 12),
         ),

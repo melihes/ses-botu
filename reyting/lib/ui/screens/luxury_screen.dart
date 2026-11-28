@@ -78,7 +78,7 @@ List<Widget> _marketBody(BuildContext context, Game game) {
                 ItemArt(id: d.artId, color: d.cat.color, width: 56, height: 44),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: Text(
+                  child: Tx(
                       '${o.from} → ${d.name} #${game.luxSerial[d.id] ?? '-'}: ${fmtShort(o.amount)} '
                       '(alış ${fmtShort(d.price)}) · ${o.expires - game.day + 1} gün',
                       style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
@@ -93,7 +93,7 @@ List<Widget> _marketBody(BuildContext context, Game game) {
     const SectionLabel('Satılık parçalar (koleksiyonculardan)'),
     const SizedBox(height: 4),
     if (game.luxListings.isEmpty)
-      const Text('Şu an ilan yok. Fabrikada tükenen parçalar burada satışa çıkar (5 günde bir yenilenir).',
+      const Tx('Şu an ilan yok. Fabrikada tükenen parçalar burada satışa çıkar (5 günde bir yenilenir).',
           style: TextStyle(color: AppColors.textDim, fontSize: 12)),
     AutoGrid(minItemWidth: 300, spacing: 10, children: [
       for (final l in game.luxListings.where((l) => luxuryDefs.any((x) => x.id == l.defId)))
@@ -106,10 +106,10 @@ List<Widget> _marketBody(BuildContext context, Game game) {
               const SizedBox(width: 8),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(d.name, style: const TextStyle(fontWeight: FontWeight.w900)),
-                  Text('Seri #${l.serial}/${d.edition} · satıcı ${l.seller}',
+                  Tx(d.name, style: const TextStyle(fontWeight: FontWeight.w900)),
+                  Tx('Seri #${l.serial}/${d.edition} · satıcı ${l.seller}',
                       style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
-                  Text(fmtShort(l.price),
+                  Tx(fmtShort(l.price),
                       style: const TextStyle(color: AppColors.yellow, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 4),
                   AccentButton('Satın al', compact: true, onTap: () => report(context, game.buyLuxListing(l))),
@@ -123,7 +123,7 @@ List<Widget> _marketBody(BuildContext context, Game game) {
     const SectionLabel('Benim parçalarım'),
     const SizedBox(height: 4),
     if (mine.isEmpty)
-      const Text('Henüz lüks parçan yok.', style: TextStyle(color: AppColors.textDim, fontSize: 12)),
+      const Tx('Henüz lüks parçan yok.', style: TextStyle(color: AppColors.textDim, fontSize: 12)),
     for (final d in mine)
       Padding(
         padding: const EdgeInsets.only(bottom: 6),
@@ -133,7 +133,7 @@ List<Widget> _marketBody(BuildContext context, Game game) {
             ItemArt(id: d.artId, color: d.cat.color, width: 56, height: 44),
             const SizedBox(width: 8),
             Expanded(
-              child: Text(
+              child: Tx(
                   '${d.name}${game.luxSerial[d.id] != null ? ' · #${game.luxSerial[d.id]}/${d.edition}' : ''} · '
                   'piyasa değeri ~${fmtShort(game.luxMarketValue(d, game.luxSerial[d.id]))}',
                   style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
@@ -146,7 +146,7 @@ List<Widget> _marketBody(BuildContext context, Game game) {
         ),
       ),
     const SizedBox(height: 6),
-    const Text('Gerçek oyuncularla alım-satım, online sürümde bu pazara bağlanacak.',
+    const Tx('Gerçek oyuncularla alım-satım, online sürümde bu pazara bağlanacak.',
         style: TextStyle(color: AppColors.textFaint, fontSize: 11)),
   ];
 }
@@ -177,14 +177,14 @@ class _LuxCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                Tx(
                   d.name,
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                Text(
+                Tx(
                   d.desc,
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -197,7 +197,7 @@ class _LuxCard extends StatelessWidget {
                   runSpacing: 4,
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
-                    Text(
+                    Tx(
                       fmtShort(d.price),
                       style: const TextStyle(
                         color: AppColors.yellow,
@@ -214,7 +214,7 @@ class _LuxCard extends StatelessWidget {
                 if (d.edition != null)
                   Padding(
                     padding: const EdgeInsets.only(top: 4),
-                    child: Text(
+                    child: Tx(
                       owned && game.luxSerial[d.id] != null
                           ? '🔢 Senin seri no: #${game.luxSerial[d.id]}/${d.edition}'
                           : game.luxSoldOut(d)

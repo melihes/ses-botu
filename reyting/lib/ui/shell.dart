@@ -286,14 +286,14 @@ class _ShellState extends State<Shell> {
         context: context,
         barrierDismissible: false,
         builder: (d) => AlertDialog(
-          title: const Text('☁️ Bulutta kaydın var'),
-          content: Text(
+          title: const Tx('☁️ Bulutta kaydın var'),
+          content: Tx(
             'Bu hesapta daha ileri bir kariyer var (Gün ${c.cloudDay ?? '?'}). '
             'Telefondaki oyun: Gün ${game.day}. Hangisiyle devam edelim?',
           ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(d, false), child: const Text('Telefondakiyle devam')),
-            FilledButton(onPressed: () => Navigator.pop(d, true), child: const Text('Buluttakini yükle')),
+            TextButton(onPressed: () => Navigator.pop(d, false), child: const Tx('Telefondakiyle devam')),
+            FilledButton(onPressed: () => Navigator.pop(d, true), child: const Tx('Buluttakini yükle')),
           ],
         ),
       );
@@ -530,7 +530,7 @@ class _Sidebar extends StatelessWidget {
                     children: [
                       CompanyLogoView(logo: game.logo, size: 38),
                       const SizedBox(height: 3),
-                      Text(
+                      Tx(
                         game.companyFullName,
                         textAlign: TextAlign.center,
                         maxLines: 2,
@@ -598,7 +598,7 @@ class _SideButton extends StatelessWidget {
           children: [
             Icon(icon, color: color, size: 28),
             const SizedBox(height: 3),
-            Text(
+            Tx(
               label,
               textAlign: TextAlign.center,
               style: TextStyle(
@@ -648,7 +648,7 @@ class _SubTabs extends StatelessWidget {
                       child: Row(mainAxisSize: MainAxisSize.min, children: [
                         Icon(n.icon, size: 17, color: on ? AppColors.accent : AppColors.textDim),
                         const SizedBox(width: 6),
-                        Text(n.label,
+                        Tx(n.label,
                             style: TextStyle(
                                 fontSize: 13,
                                 fontWeight: on ? FontWeight.w800 : FontWeight.w600,
@@ -688,7 +688,7 @@ class _TopBar extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     SectionLabel(section),
-                    Text(
+                    Tx(
                       title,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -706,7 +706,7 @@ class _TopBar extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
                   const SectionLabel('Kasa', color: AppColors.textDim),
-                  Text(
+                  Tx(
                     narrow ? fmtShort(game.cash) : fmtFull(game.cash),
                     style: TextStyle(
                       fontSize: 18,
@@ -725,7 +725,7 @@ class _TopBar extends StatelessWidget {
                     (m) => m.done && !m.claimed,
                   ),
                   backgroundColor: AppColors.green,
-                  label: const Text('!'),
+                  label: const Tx('!'),
                   child: _Chip(
                     icon: Icons.flag_rounded,
                     color: AppColors.accent,
@@ -791,7 +791,7 @@ class _Chip extends StatelessWidget {
   });
   @override
   Widget build(BuildContext context) => Tooltip(
-    message: tooltip,
+    message: tr(tooltip),
     child: Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
       decoration: BoxDecoration(
@@ -804,7 +804,7 @@ class _Chip extends StatelessWidget {
         children: [
           Icon(icon, size: 16, color: color),
           const SizedBox(width: 4),
-          Text(
+          Tx(
             text,
             style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13),
           ),
@@ -845,7 +845,7 @@ class _DayChip extends StatelessWidget {
               color: AppColors.cyan,
             ),
             const SizedBox(width: 5),
-            Text(
+            Tx(
               '${act.isNotEmpty ? '${act.first.$1.emoji} ' : ''}'
               '${narrow ? 'Gün $day' : 'Gün $day · ${dateLabel(day)}'}',
               style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13),
@@ -928,7 +928,7 @@ class _ToastHostState extends State<_ToastHost> {
                   BoxShadow(color: Colors.black54, blurRadius: 16),
                 ],
               ),
-              child: Text(
+              child: Tx(
                 _msg ?? '',
                 style: const TextStyle(
                   fontSize: 14,

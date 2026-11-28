@@ -46,12 +46,12 @@ class _OfflineBody extends StatelessWidget {
       children: [
         const SectionLabel('Sen yokken', color: AppColors.green),
         const SizedBox(height: 4),
-        Text(
+        Tx(
           '${s.days} gün geçti',
           style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900),
         ),
         const SizedBox(height: 4),
-        Text(
+        Tx(
           '${fmtDec(s.minutesAway, 0)} dk uzaktaydın'
           '${capped ? ' · en fazla ${fmtDec(game.offlineCapMinutes / 60, 0)} saat işlenir' : ''}'
           ' · kanal ${game.vip ? 'tam' : 'yarı'} hızda çalıştı',
@@ -65,7 +65,7 @@ class _OfflineBody extends StatelessWidget {
             children: [
               const SectionLabel('Kasa değişimi', color: AppColors.textDim),
               const SizedBox(height: 4),
-              Text(
+              Tx(
                 fmtSigned(delta),
                 style: TextStyle(
                   fontSize: 28,
@@ -73,7 +73,7 @@ class _OfflineBody extends StatelessWidget {
                   color: delta >= 0 ? AppColors.green : AppColors.red,
                 ),
               ),
-              Text(
+              Tx(
                 '${fmtShort(s.cashBefore)} → ${fmtShort(s.cashAfter)}',
                 style: const TextStyle(fontWeight: FontWeight.w700),
               ),
@@ -82,14 +82,14 @@ class _OfflineBody extends StatelessWidget {
         ),
         if (s.cashAfter < 0) ...[
           const SizedBox(height: 8),
-          const Text(
+          const Tx(
             '💡 Kasa eksiye düştü. Yayına program koy, gereksiz kadroyu çıkar ya da Banka\'dan kredi çek.',
             style: TextStyle(color: AppColors.orange, fontSize: 12),
           ),
         ],
         if (capped) ...[
           const SizedBox(height: 8),
-          const Text(
+          const Tx(
             'VIP paketle (Mağaza) 16 saate kadar, tam hızda işlenir.',
             style: TextStyle(color: AppColors.yellow, fontSize: 12),
           ),
@@ -156,12 +156,12 @@ class _OfflineBody extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
+          Tx(
             label,
             style: const TextStyle(color: AppColors.textDim, fontSize: 12),
           ),
           const SizedBox(height: 2),
-          Text(
+          Tx(
             value,
             style: TextStyle(
               fontSize: 18,

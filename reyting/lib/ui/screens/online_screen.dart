@@ -70,7 +70,7 @@ class OnlineScreen extends StatelessWidget {
                           Row(
                             children: [
                               Expanded(
-                                child: Text(
+                                child: Tx(
                                   it.$3,
                                   style: const TextStyle(
                                     fontWeight: FontWeight.w800,
@@ -82,7 +82,7 @@ class OnlineScreen extends StatelessWidget {
                             ],
                           ),
                           const SizedBox(height: 4),
-                          Text(
+                          Tx(
                             it.$4,
                             style: const TextStyle(
                               color: AppColors.textDim,
@@ -116,7 +116,7 @@ class _OnlinePanel extends StatelessWidget {
         final c = Cloud.instance;
         if (!c.ready) {
           return const Panel(
-            child: Text('Online sisteme şu an bağlanılamıyor. Oyun çevrimdışı oynanmaya devam eder.',
+            child: Tx('Online sisteme şu an bağlanılamıyor. Oyun çevrimdışı oynanmaya devam eder.',
                 style: TextStyle(color: AppColors.textDim)),
           );
         }
@@ -128,9 +128,9 @@ class _OnlinePanel extends StatelessWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  const Text('Gerçek oyuncularla yarış',
+                  const Tx('Gerçek oyuncularla yarış',
                       style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18)),
-                  const Text(
+                  const Tx(
                       'Google ile giriş yap: ilerlemen buluta kaydedilsin (telefon değişse de kaybolmaz) '
                       've zenginler listesinde gerçek oyuncularla yarış.',
                       style: TextStyle(color: AppColors.textDim, fontSize: 12)),
@@ -157,7 +157,7 @@ class _OnlinePanel extends StatelessWidget {
                 const Icon(Icons.cloud_download_rounded, color: AppColors.yellow, size: 36),
                 const SizedBox(width: 10),
                 Expanded(
-                  child: Text(
+                  child: Tx(
                       'Bulutta bir kaydın var (Gün ${c.cloudDay ?? '?'}). Telefondaki oyun: Gün ${game.day}. '
                       'Hangisiyle devam edelim?',
                       style: const TextStyle(fontWeight: FontWeight.w700)),
@@ -183,7 +183,7 @@ class _OnlinePanel extends StatelessWidget {
                 const Icon(Icons.gpp_maybe_rounded, color: AppColors.orange, size: 36),
                 const SizedBox(width: 10),
                 Expanded(
-                  child: Text(
+                  child: Tx(
                       '${c.unverifiedReason ?? 'Bu kariyerde test modu kullanıldı.'} '
                       'İlerlemen buluta yedekleniyor ama zenginler listesine giremezsin.',
                       style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
@@ -207,7 +207,7 @@ class _OnlinePanel extends StatelessWidget {
                 const SizedBox(width: 10),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    const Text(
+                    const Tx(
                         'Misafir olarak oynuyorsun. Telefonu değiştirir ya da oyunu silersen ilerlemen kaybolabilir. '
                         'Google hesabına bağla, ilerlemen hep korunsun.',
                         style: TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
@@ -244,8 +244,8 @@ class _OnlinePanel extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(c.displayName, style: const TextStyle(fontWeight: FontWeight.w900)),
-                  Text(
+                  Tx(c.displayName, style: const TextStyle(fontWeight: FontWeight.w900)),
+                  Tx(
                       '${c.lastSyncNote ?? 'Henüz buluta kaydedilmedi.'}'
                       '${c.myRank != null ? ' · Gerçek sıran: #${c.myRank} / ${c.totalPlayers}' : ''}',
                       style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
@@ -269,7 +269,7 @@ class _OnlinePanel extends StatelessWidget {
               '${c.topUpdated != null ? ' · ${c.topUpdated!.hour.toString().padLeft(2, '0')}:${c.topUpdated!.minute.toString().padLeft(2, '0')} güncel' : ''}'),
           const SizedBox(height: 6),
           if (c.top.isEmpty)
-            const Text('Liste her 10 dakikada bir hazırlanır. Biraz sonra "Yenile"ye bas.',
+            const Tx('Liste her 10 dakikada bir hazırlanır. Biraz sonra "Yenile"ye bas.',
                 style: TextStyle(color: AppColors.textDim, fontSize: 12))
           else
             Panel(
@@ -282,7 +282,7 @@ class _OnlinePanel extends StatelessWidget {
                     child: Row(children: [
                       SizedBox(
                         width: 40,
-                        child: Text('#${r.rank}',
+                        child: Tx('#${r.rank}',
                             style: TextStyle(
                                 fontWeight: FontWeight.w900,
                                 color: r.rank <= 3 ? AppColors.yellow : AppColors.textDim)),
@@ -293,15 +293,15 @@ class _OnlinePanel extends StatelessWidget {
                         child: ColoredBox(
                           color: AppColors.panelHi,
                           child: Center(
-                            child: Text(r.name.isEmpty ? '?' : r.name.characters.first.toUpperCase(),
+                            child: Tx(r.name.isEmpty ? '?' : r.name.characters.first.toUpperCase(),
                                 style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 11)),
                           ),
                         ),
                       ),
                       const SizedBox(width: 8),
-                      Expanded(child: Text(r.name, style: const TextStyle(fontWeight: FontWeight.w700))),
-                      Text('Sv ${r.level + 1}  ', style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
-                      Text(fmtShort(r.worth), style: const TextStyle(fontWeight: FontWeight.w900, color: AppColors.green)),
+                      Expanded(child: Tx(r.name, style: const TextStyle(fontWeight: FontWeight.w700))),
+                      Tx('Sv ${r.level + 1}  ', style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
+                      Tx(fmtShort(r.worth), style: const TextStyle(fontWeight: FontWeight.w900, color: AppColors.green)),
                     ]),
                   ),
               ]),
@@ -345,7 +345,7 @@ class _TransferBodyState extends State<_TransferBody> {
           child: SingleChildScrollView(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
               Row(children: [
-                const Text('Hesabı başka cihaza taşı',
+                const Tx('Hesabı başka cihaza taşı',
                     style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
                 const Spacer(),
                 IconButton(onPressed: () => Navigator.pop(context), icon: const Icon(Icons.close_rounded)),
@@ -353,7 +353,7 @@ class _TransferBodyState extends State<_TransferBody> {
               const SizedBox(height: 6),
               const SectionLabel('1 · Eski cihazda'),
               const SizedBox(height: 4),
-              const Text('Kod al; kod 24 saat geçerli. Kodu kimseyle paylaşma.',
+              const Tx('Kod al; kod 24 saat geçerli. Kodu kimseyle paylaşma.',
                   style: TextStyle(color: AppColors.textDim, fontSize: 12)),
               const SizedBox(height: 6),
               Row(children: [
@@ -376,7 +376,7 @@ class _TransferBodyState extends State<_TransferBody> {
               const SizedBox(height: 14),
               const SectionLabel('2 · Yeni cihazda'),
               const SizedBox(height: 4),
-              const Text('Eski cihazdaki kodu yaz. Bu cihazdaki ilerleme, taşınan hesapla değişir.',
+              const Tx('Eski cihazdaki kodu yaz. Bu cihazdaki ilerleme, taşınan hesapla değişir.',
                   style: TextStyle(color: AppColors.textDim, fontSize: 12)),
               const SizedBox(height: 6),
               Row(children: [
@@ -404,7 +404,7 @@ class _TransferBodyState extends State<_TransferBody> {
               if (_msg != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 10),
-                  child: Text(_msg!,
+                  child: Tx(_msg!,
                       style: TextStyle(
                           color: _msg!.startsWith('✅') ? AppColors.green : AppColors.red,
                           fontWeight: FontWeight.w700)),

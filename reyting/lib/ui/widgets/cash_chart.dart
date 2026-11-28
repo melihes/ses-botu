@@ -133,7 +133,7 @@ class _CashChartState extends State<CashChart> {
                             : AppColors.border,
                       ),
                     ),
-                    child: Text(
+                    child: Tx(
                       const ['Bugün', '7 gün', '30 gün', 'Tümü'][i],
                       style: TextStyle(
                         fontSize: 11,
@@ -147,7 +147,7 @@ class _CashChartState extends State<CashChart> {
             const Spacer(),
             if (_range > 0)
               Flexible(
-                child: Text(
+                child: Tx(
                 'Net ${fmtSigned(periodIncome - periodExpense)}',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
@@ -191,7 +191,7 @@ class _CashChartState extends State<CashChart> {
                       ),
                     if (pts.length < 2)
                       const Center(
-                        child: Text(
+                        child: Tx(
                           'Grafik için birkaç gün oyna',
                           style: TextStyle(
                             color: AppColors.textFaint,
@@ -226,7 +226,7 @@ class _Tip extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(
+        Tx(
           p.label,
           style: const TextStyle(
             fontSize: 11,
@@ -234,20 +234,20 @@ class _Tip extends StatelessWidget {
             color: AppColors.cyan,
           ),
         ),
-        Text(
+        Tx(
           'Kasa ${fmtShort(p.cash)}',
           style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800),
         ),
         if (!p.intraday) ...[
-          Text(
+          Tx(
             'Gelir ${fmtSigned(p.income)}',
             style: const TextStyle(fontSize: 11, color: AppColors.green),
           ),
-          Text(
+          Tx(
             'Gider ${fmtSigned(-p.expense)}',
             style: const TextStyle(fontSize: 11, color: AppColors.orange),
           ),
-          Text(
+          Tx(
             'Net ${fmtSigned(p.net)}',
             style: TextStyle(
               fontSize: 11,

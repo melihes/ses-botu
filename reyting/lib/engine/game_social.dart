@@ -137,7 +137,7 @@ extension GameSocial on Game {
       'extra': extra ?? '',
       'slot': show?.slot == null ? 'akşam' : slotDefs[show!.slot]!.label,
     };
-    var body = bodies[bi].replaceAllMapped(RegExp(r'\{(\w+)(?::(\w+))?\}'), (m) {
+    var body = tr(bodies[bi]).replaceAllMapped(RegExp(r'\{(\w+)(?::(\w+))?\}'), (m) {
       final v = values[m.group(1)] ?? '';
       return m.group(2) == null ? v : trEk(v, m.group(2)!);
     });
@@ -148,11 +148,11 @@ extension GameSocial on Game {
           SocialTopic.average || SocialTopic.random || SocialTopic.drama || SocialTopic.film => 0,
           _ => 1,
         };
-    final opener = _pickS(socialOpeners);
+    final opener = tr(_pickS(socialOpeners));
     if (opener.isNotEmpty) {
       body = '$opener $body';
     }
-    final closer = _pickS(socialClosers);
+    final closer = tr(_pickS(socialClosers));
     // kapanış cümlesi gelecekse gövde noktayla bitsin
     if (closer.isNotEmpty && !RegExp(r'[.!?…]$').hasMatch(body)) body = '$body${_rng.nextBool() ? '.' : '!'}';
     final emojis = moodV > 0
@@ -163,7 +163,7 @@ extension GameSocial on Game {
     final tags = <String>[
       if (show != null) values['tag']!,
       if (show == null && extra != null && extra.isNotEmpty) tagOf(extra),
-      if (_rng.nextDouble() < 0.45) _pickS(socialExtraTags[topic]!),
+      if (_rng.nextDouble() < 0.45) tr(_pickS(socialExtraTags[topic]!)),
     ];
     final text = [
       body[0].toUpperCase() + body.substring(1),

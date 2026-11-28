@@ -56,7 +56,7 @@ Future<void> showDecisionDialog(BuildContext context, Game game, Decision d) {
                   children: [
                     const SectionLabel('Karar zamanı', color: AppColors.accent),
                     const SizedBox(height: 4),
-                    Text(
+                    Tx(
                       d.title,
                       style: const TextStyle(
                         fontSize: 19,
@@ -64,7 +64,7 @@ Future<void> showDecisionDialog(BuildContext context, Game game, Decision d) {
                       ),
                     ),
                     const SizedBox(height: 6),
-                    Text(
+                    Tx(
                       d.body,
                       style: const TextStyle(
                         color: AppColors.textDim,
@@ -94,13 +94,13 @@ Future<void> showDecisionDialog(BuildContext context, Game game, Decision d) {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    Text(
+                                    Tx(
                                       d.options[i],
                                       style: const TextStyle(
                                         fontWeight: FontWeight.w800,
                                       ),
                                     ),
-                                    Text(
+                                    Tx(
                                       d.hints[i],
                                       style: const TextStyle(
                                         color: AppColors.textDim,
@@ -166,14 +166,14 @@ Future<void> showAwardsDialog(
                       'Altın Anten Ödülleri',
                       color: AppColors.yellow,
                     ),
-                    Text(
+                    Tx(
                       won > 0 ? '$won ödül kazandın! 🏆' : 'Bu sefer olmadı…',
                       style: const TextStyle(
                         fontSize: 21,
                         fontWeight: FontWeight.w900,
                       ),
                     ),
-                    Text(
+                    Tx(
                       won > 0 ? 'Her ödül: +15 prestij, +3 💎' : 'Reytinglerini yükselt, 30 gün sonra yeni tören var.',
                       style: const TextStyle(
                         color: AppColors.textDim,
@@ -204,14 +204,14 @@ Future<void> showAwardsDialog(
                                       crossAxisAlignment:
                                           CrossAxisAlignment.start,
                                       children: [
-                                        Text(
+                                        Tx(
                                           r.category,
                                           style: const TextStyle(
                                             fontWeight: FontWeight.w800,
                                             fontSize: 13,
                                           ),
                                         ),
-                                        Text(
+                                        Tx(
                                           'Aday: ${r.nominee}',
                                           style: const TextStyle(
                                             color: AppColors.textDim,
@@ -279,7 +279,7 @@ class _DecisionCardState extends State<DecisionCard> {
             border: Border.all(color: AppColors.yellow),
             boxShadow: const [BoxShadow(color: Colors.black54, blurRadius: 8)],
           ),
-          child: Text(
+          child: Tx(
             '🔔 ${d.title}',
             style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
           ),
@@ -302,7 +302,7 @@ class _DecisionCardState extends State<DecisionCard> {
           Row(
             children: [
               Expanded(
-                child: Text(
+                child: Tx(
                   d.title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -312,7 +312,7 @@ class _DecisionCardState extends State<DecisionCard> {
                   ),
                 ),
               ),
-              Text(
+              Tx(
                 '${(left * 60).ceil()} sn',
                 style: const TextStyle(color: AppColors.textDim, fontSize: 11),
               ),
@@ -328,7 +328,7 @@ class _DecisionCardState extends State<DecisionCard> {
               ),
             ],
           ),
-          Text(
+          Tx(
             d.body,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
@@ -359,7 +359,7 @@ class _DecisionCardState extends State<DecisionCard> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
+                                Tx(
                                   d.options[i],
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
@@ -384,7 +384,7 @@ class _DecisionCardState extends State<DecisionCard> {
                                         ),
                                       ),
                                       const SizedBox(width: 4),
-                                      Text(
+                                      Tx(
                                         '%${d.chances![i]}',
                                         style: const TextStyle(
                                           fontSize: 11,
@@ -395,7 +395,7 @@ class _DecisionCardState extends State<DecisionCard> {
                                   ),
                                   const SizedBox(height: 2),
                                 ],
-                                Text(
+                                Tx(
                                   d.hints[i],
                                   maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
@@ -417,7 +417,7 @@ class _DecisionCardState extends State<DecisionCard> {
           const SizedBox(height: 6),
           Bar(left, color: AppColors.yellow, height: 3),
           const SizedBox(height: 2),
-          Text(
+          Tx(
             'Seçmezsen "${d.options[d.defaultOption]}" otomatik seçilir.',
             style: const TextStyle(color: AppColors.textFaint, fontSize: 10),
           ),

@@ -45,7 +45,7 @@ class _ShopBody extends StatelessWidget {
               Row(children: [
                 const Icon(Icons.storefront_rounded, color: AppColors.accent),
                 const SizedBox(width: 8),
-                const Text('Mağaza', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900)),
+                const Tx('Mağaza', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900)),
                 const Spacer(),
                 Tag('💎 ${game.diamonds}', color: AppColors.cyan),
                 IconButton(onPressed: () => Navigator.pop(context), icon: const Icon(Icons.close_rounded)),
@@ -53,12 +53,12 @@ class _ShopBody extends StatelessWidget {
               if (shop.message != null)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 6),
-                  child: Text(shop.message!, style: const TextStyle(color: AppColors.yellow, fontSize: 12)),
+                  child: Tx(shop.message!, style: const TextStyle(color: AppColors.yellow, fontSize: 12)),
                 ),
               if (!shop.loading && (!shop.available || shop.products.isEmpty))
                 const Padding(
                   padding: EdgeInsets.only(bottom: 6),
-                  child: Text(
+                  child: Tx(
                       'Ücretli ürünler Google Play üzerinden yüklenen sürümde açılır.',
                       style: TextStyle(color: AppColors.textDim, fontSize: 12)),
                 ),
@@ -175,8 +175,8 @@ class _Row extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(title, style: const TextStyle(fontWeight: FontWeight.w900)),
-                Text(sub, style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
+                Tx(title, style: const TextStyle(fontWeight: FontWeight.w900)),
+                Tx(sub, style: const TextStyle(color: AppColors.textDim, fontSize: 11)),
               ]),
             ),
             const SizedBox(width: 8),
@@ -213,13 +213,13 @@ class RewardOfferCard extends StatelessWidget {
               boxShadow: const [BoxShadow(color: Colors.black54, blurRadius: 12)],
             ),
             child: Row(children: [
-              const Text('🎁', style: TextStyle(fontSize: 26)),
+              const Tx('🎁', style: TextStyle(fontSize: 26)),
               const SizedBox(width: 8),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-                  Text('+${fmtShort(amount)}',
+                  Tx('+${fmtShort(amount)}',
                       style: const TextStyle(fontWeight: FontWeight.w900, color: AppColors.green, fontSize: 16)),
-                  const Text('Kısa bir reklam izle, kasana eklensin',
+                  const Tx('Kısa bir reklam izle, kasana eklensin',
                       style: TextStyle(color: AppColors.textDim, fontSize: 11)),
                 ]),
               ),

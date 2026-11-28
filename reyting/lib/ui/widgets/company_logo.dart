@@ -1,3 +1,4 @@
+import '../../core/i18n.dart';
 import '../../core/format.dart';
 import 'dart:math';
 
@@ -801,7 +802,7 @@ class CompanyBadge extends StatelessWidget {
         CompanyLogoView(logo: logo, size: size),
         SizedBox(width: size * 0.2),
         Flexible(
-          child: Text(
+          child: Tx(
             trUpper(name),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,

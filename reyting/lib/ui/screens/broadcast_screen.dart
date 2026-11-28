@@ -41,7 +41,7 @@ class _BroadcastScreenState extends State<BroadcastScreen> {
               onChanged: (i) => setState(() => _tab = i),
             ),
             Tooltip(
-              message: 'Rakip kanallar zamanla güçlenir ve seyirci çalar.',
+              message: tr('Rakip kanallar zamanla güçlenir ve seyirci çalar.'),
               child: Tag(
                 'Rakip baskısı -${fmtPct((1 - game.rivalPressure) * 100, 0)}',
                 color: AppColors.orange,
@@ -88,7 +88,7 @@ class _Report extends StatelessWidget {
     final game = GameScope.of(context);
     if (game.lastReport.isEmpty) {
       return const Panel(
-        child: Text(
+        child: Tx(
           'İlk rapor yarın sabah gelecek. Programlarını yayına koy!',
           style: TextStyle(color: AppColors.textDim),
         ),
@@ -107,7 +107,7 @@ class _Report extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      Text(
+                      Tx(
                         slotDefs[slot]!.label,
                         style: const TextStyle(
                           fontWeight: FontWeight.w900,
@@ -115,7 +115,7 @@ class _Report extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: 6),
-                      Text(
+                      Tx(
                         slotDefs[slot]!.hours,
                         style: const TextStyle(
                           color: AppColors.textDim,
@@ -158,7 +158,7 @@ class _Report extends StatelessWidget {
             children: [
               SizedBox(
                 width: 20,
-                child: Text(
+                child: Tx(
                   '${i + 1}',
                   style: TextStyle(
                     fontWeight: FontWeight.w900,
@@ -179,7 +179,7 @@ class _Report extends StatelessWidget {
               ),
               SizedBox(
                 width: 92,
-                child: Text(
+                child: Tx(
                   rows[i].channel,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -192,7 +192,7 @@ class _Report extends StatelessWidget {
                 ),
               ),
               Expanded(
-                child: Text(
+                child: Tx(
                   rows[i].program,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -213,7 +213,7 @@ class _Report extends StatelessWidget {
               const SizedBox(width: 6),
               SizedBox(
                 width: 44,
-                child: Text(
+                child: Tx(
                   fmtPct(rows[i].rating, 2),
                   textAlign: TextAlign.right,
                   style: const TextStyle(
@@ -249,18 +249,18 @@ class _SlotCard extends StatelessWidget {
           size: 18,
         ),
         const SizedBox(width: 6),
-        Text(
+        Tx(
           def.label,
           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900),
         ),
         const SizedBox(width: 8),
-        Text(
+        Tx(
           def.hours,
           style: const TextStyle(color: AppColors.textDim, fontSize: 12),
         ),
         const SizedBox(width: 8),
         Expanded(
-          child: Text(
+          child: Tx(
             '${fmtDec(def.poolMillions * game.reach, 1)} M potansiyel · '
             'reklam ×${fmtDec(def.adValue, 1)}',
             textAlign: TextAlign.right,
@@ -277,7 +277,7 @@ class _SlotCard extends StatelessWidget {
       body = Padding(
         padding: const EdgeInsets.symmetric(vertical: 24),
         child: Center(
-          child: Text(
+          child: Tx(
             'Stüdyo seviyesi ${def.unlockLevel} ile açılır',
             style: const TextStyle(color: AppColors.textDim),
           ),
@@ -291,13 +291,13 @@ class _SlotCard extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 14),
         child: Column(
           children: [
-            const Text(
+            const Tx(
               'Bu kuşak boş — ekranda test kartı dönüyor 📺',
               style: TextStyle(color: AppColors.textDim),
             ),
             const SizedBox(height: 10),
             if (ready.isEmpty)
-              const Text(
+              const Tx(
                 'Hazır programın yok. Yapım\'dan yeni program çek.',
                 style: TextStyle(color: AppColors.textFaint, fontSize: 12),
               )
@@ -376,7 +376,7 @@ class _OnAir extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(
+                        child: Tx(
                           s.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
@@ -394,7 +394,7 @@ class _OnAir extends StatelessWidget {
                     ],
                   ),
                   if (game.saturationFor(s.genre) < 1)
-                    Text(
+                    Tx(
                       '⚠️ Aynı türden çok program: reyting -${fmtPct((1 - game.saturationFor(s.genre)) * 100, 0)}',
                       style: const TextStyle(
                         color: AppColors.orange,
@@ -403,7 +403,7 @@ class _OnAir extends StatelessWidget {
                       ),
                     ),
                   if (s.sponsorDays > 0)
-                    Text(
+                    Tx(
                       '🤝 ${s.sponsor} · +${fmtShort(s.sponsorPerDay * kIncome)}/gün · ${s.sponsorDays}g',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -413,7 +413,7 @@ class _OnAir extends StatelessWidget {
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                  Text(
+                  Tx(
                     '${s.def.label} · Bölüm ${s.episodesAired}/${s.seasonDays}',
                     style: TextStyle(color: s.def.color, fontSize: 12),
                   ),
@@ -426,7 +426,7 @@ class _OnAir extends StatelessWidget {
             Column(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
-                Text(
+                Tx(
                   fmtPct(game.currentRating(s), 2),
                   style: const TextStyle(
                     fontSize: 24,
@@ -434,7 +434,7 @@ class _OnAir extends StatelessWidget {
                     color: AppColors.cyan,
                   ),
                 ),
-                Text(
+                Tx(
                   '${fmtShort(game.viewers(s)).replaceAll(' ₺', '')} izleyici',
                   style: const TextStyle(
                     color: AppColors.textDim,
@@ -461,12 +461,12 @@ class _OnAir extends StatelessWidget {
               color: AppColors.accent,
             ),
             const SizedBox(width: 6),
-            Text(
+            Tx(
               'Reklam: ${fmtDec(m, 0)} dk/saat',
               style: const TextStyle(fontWeight: FontWeight.w800),
             ),
             const Spacer(),
-            Text(
+            Tx(
               'İzleyici kaybı ${fmtPct(lost * 100, 0)}',
               style: TextStyle(
                 color: retColor,
@@ -503,13 +503,13 @@ class _OnAir extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text('${o.$1} · ${fmtDec(o.$2, 0)} dk',
+                            Tx('${o.$1} · ${fmtDec(o.$2, 0)} dk',
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 11)),
-                            Text('+${fmtShort(game.revenueWithAds(s, o.$2))}/gün',
+                            Tx('+${fmtShort(game.revenueWithAds(s, o.$2))}/gün',
                                 style: const TextStyle(color: AppColors.green, fontSize: 10, fontWeight: FontWeight.w800)),
-                            Text(o.$3, style: const TextStyle(color: AppColors.textDim, fontSize: 9)),
+                            Tx(o.$3, style: const TextStyle(color: AppColors.textDim, fontSize: 9)),
                           ],
                         ),
                       ),
@@ -527,7 +527,7 @@ class _OnAir extends StatelessWidget {
           },
         ),
         const SizedBox(height: 4),
-        Text(
+        Tx(
           'Sadakat +%${(s.loyalty * 100).round()} · reklam talebi bugün ×${fmtDec(game.adDemand, 2)}',
           style: const TextStyle(color: AppColors.textDim, fontSize: 11),
         ),
@@ -584,14 +584,14 @@ Future<void> showMoveDialog(BuildContext context, Show s) => showDialog(
       return const SizedBox.shrink();
     }
     return AlertDialog(
-      title: Text('"${s.name}" hangi kuşağa geçsin?'),
+      title: Tx('"${s.name}" hangi kuşağa geçsin?'),
       content: SizedBox(
         width: 520,
         child: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const Text(
+              const Tx(
                 'Sezon kesilmez. Hedef kuşak doluysa iki program yer değiştirir.',
                 style: TextStyle(color: AppColors.textDim, fontSize: 12),
               ),
@@ -631,13 +631,13 @@ Future<void> showMoveDialog(BuildContext context, Show s) => showDialog(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.start,
                                     children: [
-                                      Text(
+                                      Tx(
                                         '${def.label} · ${def.hours}',
                                         style: const TextStyle(
                                           fontWeight: FontWeight.w800,
                                         ),
                                       ),
-                                      Text(
+                                      Tx(
                                         !unlocked
                                             ? 'Stüdyo seviyesi ${def.unlockLevel} gerekli'
                                             : other == null
@@ -660,7 +660,7 @@ Future<void> showMoveDialog(BuildContext context, Show s) => showDialog(
                                   ),
                                 const SizedBox(width: 6),
                                 if (unlocked)
-                                  Text(
+                                  Tx(
                                     '~${fmtPct(game.previewRating(s, id), 1)}',
                                     style: const TextStyle(
                                       fontWeight: FontWeight.w900,
@@ -681,7 +681,7 @@ Future<void> showMoveDialog(BuildContext context, Show s) => showDialog(
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(c),
-          child: const Text('Kapat'),
+          child: const Tx('Kapat'),
         ),
       ],
     );
@@ -700,6 +700,6 @@ Widget _adStep(String label, VoidCallback onTap) => GestureDetector(
       borderRadius: BorderRadius.circular(8),
       border: Border.all(color: AppColors.border),
     ),
-    child: Text(label, style: const TextStyle(fontWeight: FontWeight.w900)),
+    child: Tx(label, style: const TextStyle(fontWeight: FontWeight.w900)),
   ),
 );

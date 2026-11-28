@@ -41,14 +41,14 @@ class _DigitalScreenState extends State<DigitalScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    Tx(
                       '${game.channelName} · $videoPlatformName kanalı',
                       style: const TextStyle(
                         fontWeight: FontWeight.w900,
                         fontSize: 15,
                       ),
                     ),
-                    const Text(
+                    const Tx(
                       'YouTuber\'lar senin için video çeker, takipçileri büyüdükçe gelir artar.',
                       style: TextStyle(color: AppColors.textDim, fontSize: 12),
                     ),
@@ -104,7 +104,7 @@ class _DigitalScreenState extends State<DigitalScreen> {
         ),
         if (list.isEmpty)
           Panel(
-            child: Text(
+            child: Tx(
               _tab == 0
                   ? 'Henüz YouTuber\'ın yok. "Keşfet" sekmesinden transfer et!'
                   : 'Şu an aday yok.',
@@ -151,18 +151,18 @@ class _CreatorCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    Tx(
                       c.handle,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(fontWeight: FontWeight.w900),
                     ),
                     if (Game.isStarCreator(c))
-                      const Text(
+                      const Tx(
                         '⭐ EFSANE İÇERİK ÜRETİCİSİ',
                         style: TextStyle(color: AppColors.yellow, fontSize: 10, fontWeight: FontWeight.w900),
                       ),
-                    Text(
+                    Tx(
                       '${c.name} · ${c.niche.label}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -200,7 +200,7 @@ class _CreatorCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 4),
-          Text(
+          Tx(
             'Gelir ${fmtShort(c.revenuePerDay)}/gün · maaş ${fmtShort(c.salary)}/gün',
             style: const TextStyle(color: AppColors.textDim, fontSize: 12),
           ),

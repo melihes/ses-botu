@@ -159,11 +159,11 @@ class _LiveViewState extends State<LiveView> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(s.name,
+                    Tx(s.name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 15)),
-                    Text(
+                    Tx(
                         '${game.channelName} · ${fmt.name}${slot != null ? ' · ${slot.label} ${slot.hours}' : ''}',
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -236,7 +236,7 @@ class _LiveViewState extends State<LiveView> {
                         opacity: max(0.35, 1 - i * 0.08),
                         child: Padding(
                           padding: const EdgeInsets.only(bottom: 6),
-                          child: Text.rich(
+                          child: Tx.rich(
                             TextSpan(children: [
                               TextSpan(
                                   text: '${b.who}: ',
@@ -259,7 +259,7 @@ class _LiveViewState extends State<LiveView> {
                 if (s.status == ShowStatus.onAir)
                   Padding(
                     padding: const EdgeInsets.all(8),
-                    child: Text('Gelir ${fmtShort(game.revenuePerDay(s))}/gün',
+                    child: Tx('Gelir ${fmtShort(game.revenuePerDay(s))}/gün',
                         style: const TextStyle(
                             color: AppColors.green, fontWeight: FontWeight.w800, fontSize: 12)),
                   ),
@@ -299,7 +299,7 @@ class _LivePillState extends State<_LivePill> with SingleTickerProviderStateMixi
                 .withValues(alpha: 0.6 + 0.4 * _c.value),
             borderRadius: BorderRadius.circular(6),
           ),
-          child: Text(widget.label,
+          child: Tx(widget.label,
               style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 11)),
         ),
       );
@@ -314,11 +314,11 @@ class _Stat extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.end,
         children: [
-          Text(label,
+          Tx(label,
               style: const TextStyle(fontSize: 9, color: AppColors.textDim, fontWeight: FontWeight.w800)),
           AnimatedSwitcher(
             duration: const Duration(milliseconds: 300),
-            child: Text(value,
+            child: Tx(value,
                 key: ValueKey(value),
                 style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: color)),
           ),
@@ -343,12 +343,12 @@ class _Scoreboard extends StatelessWidget {
             _team(board.leftName, board.left, AppColors.blue),
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 6),
-              child: Text('–', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18)),
+              child: Tx('–', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 18)),
             ),
             _team(board.rightName, board.right, AppColors.red),
           ]),
           if (board.extra != null)
-            Text(board.extra!,
+            Tx(board.extra!,
                 style: const TextStyle(color: AppColors.yellow, fontSize: 10, fontWeight: FontWeight.w800)),
         ]),
       );
@@ -356,12 +356,12 @@ class _Scoreboard extends StatelessWidget {
   Widget _team(String name, int v, Color c) => Row(mainAxisSize: MainAxisSize.min, children: [
         Container(width: 6, height: 22, color: c),
         const SizedBox(width: 4),
-        Text(name, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w900)),
+        Tx(name, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w900)),
         const SizedBox(width: 6),
         AnimatedSwitcher(
           duration: const Duration(milliseconds: 400),
           transitionBuilder: (w, a) => ScaleTransition(scale: a, child: w),
-          child: Text(fmtInt(v),
+          child: Tx(fmtInt(v),
               key: ValueKey('$name$v'),
               style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900)),
         ),
@@ -388,7 +388,7 @@ class WatchTap extends StatelessWidget {
                 color: AppColors.red.withValues(alpha: 0.9),
                 borderRadius: BorderRadius.circular(8),
               ),
-              child: const Text('▶ İzle',
+              child: const Tx('▶ İzle',
                   style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900)),
             ),
           ),
