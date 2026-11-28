@@ -730,7 +730,7 @@ class _HomeTicker extends StatelessWidget {
             ? '📅 ${dateLabel(g.day)} · yakında özel gün yok'
             : (left <= 0
                 ? '${d.emoji} ${d.name} sürüyor!'
-                : '${d.emoji} ${d.name} · $left gün${left <= 10 ? ' · özel bölüm hazırla' : ''}'),
+                : '${d.emoji} ${tr(d.name)} · $left gün${left <= 10 ? ' · özel bölüm hazırla' : ''}'),
         d != null && left <= 10 ? AppColors.yellow : AppColors.textDim,
         PageId.calendar,
       ),
