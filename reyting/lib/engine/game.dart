@@ -2785,9 +2785,8 @@ class Game extends ChangeNotifier {
     final up = _rng.nextBool();
     final pct = 0.06 + _rng.nextDouble() * 0.12;
     stockPrices[d.ticker] = stockPrices[d.ticker]! * (up ? 1 + pct : 1 - pct);
-    final msg = '${d.name} ${(up ? _goodNews : _badNews)[_rng.nextInt(4)]}';
-    lastStockNews =
-        '📰 ${d.ticker}: $msg (${up ? '+' : '-'}%${(pct * 100).round()})';
+    final msg = '${d.name} ${tr((up ? _goodNews : _badNews)[_rng.nextInt(4)])}';
+    lastStockNews = '📰 ${d.ticker}: $msg (${up ? '+' : '-'}${fmtPct(pct * 100, 0)})';
     if (holdings.containsKey(d.ticker)) _notify(lastStockNews!);
   }
 

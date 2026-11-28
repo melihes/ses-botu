@@ -6,6 +6,8 @@ import 'lang.dart';
 // sonra " · " ile ayrılmış parçalar tek tek.
 // ---------------------------------------------------------------------------
 
+final _affix = RegExp(r'^([^A-Za-zçğıöşüÇĞİÖŞÜ"“(]*)(.+?)((?:\s*\(\d+\))?[\s›✓✔️!.:…]*)$', dotAll: true);
+
 final Map<String, String> _cache = _initCache();
 Map<String, String> _initCache() {
   Lang.onChange = () => _cache.clear();
@@ -27,12 +29,12 @@ void _buildTemplates() {
   final all = <_Tpl>[];
   final byHead = <String, List<_Tpl>>{};
   final headless = <_Tpl>[];
-  enTemplates.forEach((k, v) {
+  void add(String k, String v) {
     final parts = k.split('{}');
     final pattern = StringBuffer('^');
     for (int i = 0; i < parts.length; i++) {
       pattern.write(RegExp.escape(parts[i]));
-      if (i < parts.length - 1) pattern.write('(.+?)');
+      if (i < parts.length - 1) pattern.write('(.*?)');
     }
     pattern.write(r'$');
     var longest = '';
@@ -46,6 +48,12 @@ void _buildTemplates() {
     } else {
       headless.add(t);
     }
+  }
+
+  enTemplates.forEach((k, v) {
+    add(k, v);
+    // İngilizcede yüzde sayıdan sonra gelir ("%12" → "12%"): iki yazımı da tanı
+    if (k.contains('%{}')) add(k.replaceAll('%{}', '{}%'), v);
   });
   // uzun (daha özel) şablonlar önce denensin
   int cmp(_Tpl a, _Tpl b) => b.longest.length.compareTo(a.longest.length);
@@ -59,13 +67,17 @@ void _buildTemplates() {
 }
 
 String? _matchTemplate(String s, int depth) {
+  // iç içe (yakalanan parçalarda) yalnız belirgin şablonlar: isimler yanlışlıkla çevrilmesin
   if (_tpls == null) _buildTemplates();
   final cands = <_Tpl>[
     if (s.length >= 2) ...?_byHead![s.substring(0, 2)],
     ..._headless!,
-  ];
+  ]..sort((a, b) => b.longest.length.compareTo(a.longest.length));
+  // "Gece Yarısı" gibi büyük harfli isimler kısa şablonlarla ("Gece {}") çevrilmesin
+  final nameLike = depth > 0 && RegExp(r'^\p{Lu}[^\s]*( \p{Lu}[^\s]*)+$', unicode: true).hasMatch(s);
   for (final t in cands) {
     if (t.longest.isNotEmpty && !s.contains(t.longest)) continue;
+    if (nameLike && t.longest.trim().length < 6) continue;
     final m = t.re.firstMatch(s);
     if (m == null) continue;
     var i = 0;
@@ -93,8 +105,15 @@ String _tr(String s, int depth) {
   }
   final t = _matchTemplate(s, depth);
   if (t != null) return t;
+  // baştaki emoji / madde işareti / sayı ve sondaki işaretler ayrı: "🎒 Okul açılışı", "1 Yönetmen"
+  final pm = _affix.firstMatch(s);
+  if (pm != null && (pm.group(1)!.isNotEmpty || pm.group(3)!.isNotEmpty)) {
+    final mid = pm.group(2)!;
+    final inner = _tr(mid, depth);
+    if (inner != mid) return '${pm.group(1)}$inner${pm.group(3)}';
+  }
   // birleşik metinler: parça parça
-  for (final sep in const ['\n', ' · ', ' — ', ': ']) {
+  for (final sep in const ['\n', ' · ', ' — ', ': ', ', ']) {
     if (s.contains(sep)) {
       final parts = s.split(sep);
       final out = parts.map((p) => _tr(p, depth)).toList();

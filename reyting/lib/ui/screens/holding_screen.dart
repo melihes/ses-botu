@@ -72,7 +72,7 @@ class _BizCard extends StatelessWidget {
       BizEffect.marketSkill || BizEffect.prestige => fmtInt(v),
       _ => fmtPct(v * 100, 0),
     };
-    return b.effectText.replaceAll('{v}', txt);
+    return tr(b.effectText).replaceAll('{v}', txt);
   }
 
   @override

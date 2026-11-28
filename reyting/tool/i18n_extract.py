@@ -102,7 +102,9 @@ def wanted(s):
     t = s.strip()
     if len(t) < 2 or not re.search(r'[A-Za-zçğıöşüÇĞİÖŞÜ]{2}', t):
         return False
-    if t.startswith(('package:', 'dart:', 'http', 'assets/', '<svg', '<g', '#', '@', 'ca-app-pub')):
+    if t.startswith(('package:', 'dart:', 'http', 'assets/', '<svg', '<g', '@', 'ca-app-pub')):
+        return False
+    if re.fullmatch(r'#[0-9a-fA-F]{3,8}', t):
         return False
     if re.fullmatch(r'[a-z_][A-Za-z0-9_]*', t):  # anahtar/kimlik: cash, studioLevel
         return False
@@ -112,8 +114,8 @@ def wanted(s):
         return False
     if TR_CHARS.search(t):
         return True
-    # boşluklu ya da büyük harfle başlayan (Dizi, Haber, Sabah kuşağı…)
-    return ' ' in t or t[0].isupper()
+    # boşluklu ya da büyük harfle başlayan (Dizi, Haber, Sabah kuşağı…), etiketler (#reyting)
+    return ' ' in t or t[0].isupper() or t.startswith('#')
 
 
 def main():

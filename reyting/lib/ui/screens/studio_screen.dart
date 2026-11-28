@@ -183,8 +183,8 @@ class _EquipCard extends StatelessWidget {
     ];
     final effects = <String>[
       if (e.qualityBonus > 0)
-        'Kalite +${fmtPct(e.qualityBonus * 100, 0)}'
-            '${e.boosts.isEmpty ? ' (tüm türler)' : ' (${e.boosts.map((g) => genreDefs[g]!.label).join(', ')})'}',
+        '${tr('Kalite +{}').replaceAll('{}', fmtPct(e.qualityBonus * 100, 0))}'
+            ' (${e.boosts.isEmpty ? tr('tüm türler') : e.boosts.map((g) => tr(genreDefs[g]!.label)).join(', ')})',
       if (e.prodSpeed < 1)
         'Çekim süresi -${fmtPct((1 - e.prodSpeed) * 100, 0)}',
       if (e.reachBonus > 0) 'Erişim +${fmtPct(e.reachBonus * 100, 0)}',

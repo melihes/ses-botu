@@ -211,6 +211,7 @@ class _PostCardState extends State<_PostCard> with SingleTickerProviderStateMixi
         ),
       ));
     }
-    return Tx.rich(TextSpan(children: spans), style: const TextStyle(fontSize: 13, height: 1.3));
+    // gönderi yazıldığı anda seçili dile çevrildi: yeniden çevrilmez
+    return Text.rich(TextSpan(children: spans), style: const TextStyle(fontSize: 13, height: 1.3));
   }
 }

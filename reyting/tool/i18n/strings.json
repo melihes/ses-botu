@@ -430,6 +430,11 @@
 "f": "lib/core/telemetry.dart"
 },
 {
+"k": "^([^A-Za-zçğıöşüÇĞİÖŞÜ\"“(]*)(.+?)([\\s›✓✔️!.:…]*)$",
+"t": 0,
+"f": "lib/core/translate.dart"
+},
+{
 "k": "[A-Za-zçğıöşüÇĞİÖŞÜ]{2}",
 "t": 0,
 "f": "lib/core/translate.dart"
@@ -8400,6 +8405,176 @@
 "f": "lib/data/social_text.dart"
 },
 {
+"k": "#reyting",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#akşamkeyfi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#ekranbaşı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#favori",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#sıkıcı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#kanaldeğiştir",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#reytingyok",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#ehişte",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#bakalım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#yenisezon",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#ilkbölüm",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#prömiyer",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#sezonfinali",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#elveda",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#özelbölüm",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#bayram",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#özelgün",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#canlıyayın",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#doğaçlama",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#efsaneAn",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#canlıyayınkazası",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#rezalet",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#kulis",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#magazin",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#dedikodu",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#tatil",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#vizyonda",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#sinema",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#viral",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#gündem",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#ödül",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#yılınprogramı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#televizyon",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "#akşam",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
 "k": "İlk yayın",
 "t": 0,
 "f": "lib/engine/achievements.dart"
@@ -12670,6 +12845,21 @@
 "f": "lib/ui/dialogs/settings_dialog.dart"
 },
 {
+"k": "🌐 Dil / Language",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "🇹🇷 Türkçe",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
+"k": "🇬🇧 English",
+"t": 0,
+"f": "lib/ui/dialogs/settings_dialog.dart"
+},
+{
 "k": "🎭 Kulis dramaları",
 "t": 0,
 "f": "lib/ui/dialogs/settings_dialog.dart"
@@ -14361,6 +14551,11 @@
 },
 {
 "k": "{} {}/gün",
+"t": 1,
+"f": "lib/ui/screens/home_screen.dart"
+},
+{
+"k": "#{} değer",
 "t": 1,
 "f": "lib/ui/screens/home_screen.dart"
 },

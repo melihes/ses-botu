@@ -7,6 +7,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:reyting/core/i18n.dart';
 import 'package:reyting/core/sfx.dart';
 import 'package:reyting/core/theme.dart';
 import 'package:reyting/data/content.dart';
@@ -122,7 +123,11 @@ Future<void> loadFonts() async {
 
 Future<void> main() async {
   Sfx.enabled = false;
-  setUpAll(loadFonts);
+  setUpAll(() async {
+    await loadFonts();
+    // MONKEY_EN=1: İngilizce metinlerle (uzunluk taşmaları)
+    if (Platform.environment['MONKEY_EN'] == '1') Lang.code.value = 'en';
+  });
   final problems = <String>[];
 
   Future<void> runPage(

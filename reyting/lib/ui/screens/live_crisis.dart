@@ -232,7 +232,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
         SizedBox(height: small ? 4 : 8),
         Opacity(
           opacity: ((p - 0.45) / 0.3).clamp(0.0, 1.0),
-          child: Tx(c.title,
+          child: Text(c.title,
               textAlign: TextAlign.center,
               style: TextStyle(
                   fontSize: small ? 20 : 26,
@@ -259,11 +259,11 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           const SizedBox(width: 8),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Tx(c.title,
+              Text(c.title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontWeight: FontWeight.w900, fontSize: small ? 15 : 19, color: Colors.white)),
-              Tx(chars.take(typed).toString(),
+              Text(chars.take(typed).toString(),
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontSize: small ? 11 : 13, color: Colors.white70)),
@@ -424,7 +424,7 @@ class _CrisisLayerState extends State<CrisisLayer> with SingleTickerProviderStat
           SizedBox(height: small ? 8 : 14),
           Opacity(
             opacity: ((p - 0.3) / 0.4).clamp(0.0, 1.0),
-            child: Tx(out.text,
+            child: Text(out.text,
                 textAlign: TextAlign.center,
                 maxLines: 3,
                 style: TextStyle(

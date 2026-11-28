@@ -1,4 +1,5 @@
 import 'lang.dart';
+import 'translate.dart';
 
 /// Türkçe sayı/para biçimlendirme yardımcıları.
 String _group(String digits) {
@@ -125,4 +126,4 @@ String trEk(String w, String kind) {
 }
 
 /// Türkçe büyük harf: "dizi" → "DİZİ" (Dart'ın toUpperCase'i "DIZI" yapar)
-String trUpper(String s) => Lang.en ? s.toUpperCase() : s.replaceAll('i', 'İ').toUpperCase();
+String trUpper(String s) => Lang.en ? tr(s).toUpperCase() : s.replaceAll('i', 'İ').toUpperCase();
