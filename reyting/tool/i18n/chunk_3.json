@@ -1,0 +1,2292 @@
+[
+{
+"k": "Heyecana dayanamayan yarışmacı sahnede yığıldı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sağlık ekibini çağır",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yarışmacı kendine geldi, ayakta alkışlandı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ekip geç geldi, panik yayıldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Su ver, sakinleştir",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host:gen} sakinliği herkesi rahatlattı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Durum ciddileşti, yayın kesildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklam arasında her şey yoluna girdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "\"Duyarsız\" eleştirisi aldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ödül yanlış çıktı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ekranda büyük ödül yazıyor ama yarışmacı aslında kaybetti!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ödülü yine de ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kanalın cömertliği gündem oldu, herkes konuşuyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bütçe zorlandı, yönetim kızgın.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hatayı açıkla",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Dürüstlük takdir edildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yarışmacı sahnede ağladı, tepki büyük.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bonus soru sor",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bonus soruyu bildi, mutlu son!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bonus soruyu da bilemedi, hayal kırıklığı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Dekorda yangın!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Mumlu sahnede perde tutuştu, oyuncular panikte!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Söndür ve devam",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hızlı müdahale, sahne gerçekçiliği arttı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Duman yüzünden sahne çöpe gitti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sahneye dahil et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{actor} doğaçlamayla yangını hikâyeye kattı, izleyici büyülendi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Senaryo saçmaladı, alay edildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sahneyi baştan al",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tekrar çekim kusursuz oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bölüm gecikti, izleyici sabırsızlandı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Replik unutuldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{actor} en dramatik sahnede repliğini unuttu, sessizlik!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Doğaçla devam",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{actor:gen} doğaçlaması senaryodan iyi çıktı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sahne anlamsızlaştı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Müzikle kurtar",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Duygusal müzik sessizliği anlamlı kıldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Müzik sahneyi komikleştirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kurguda kes",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kurgu ekibi fark ettirmedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kesik belli oldu, hata kesiti yayıldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Final sızdırıldı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bölümün sonu sosyal medyaya sızdı, herkes konuşuyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sonu değiştir",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sürpriz son sızıntıyı yalanladı, herkes şok!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yeni son mantıksız bulundu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sahte sızıntı de",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Herkes kafası karışık izledi, merak zirvede.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yalan ortaya çıktı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Görmezden gel",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sızıntı unutuldu, bölüm normal izlendi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Merak kalmadı, izleyici düştü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yanlış haber okundu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Spiker, doğrulanmamış bir haberi canlı yayında okudu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Anında düzelt",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hızlı düzeltme güven kazandırdı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Düzeltme de karışık oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Muhabire bağlan",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Muhabir doğru bilgiyi verdi, haber derinleşti!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bağlantı koptu, kafa karışıklığı arttı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sessizce geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kimse fark etmedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hata gündem oldu, Yayın Kurulu inceleme başlattı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Canlı bağlantı koptu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Muhabirle bağlantı tam en kritik anda kesildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Telefonla bağlan",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Telefon bağlantısı haberi kurtardı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ses cızırtılıydı, anlaşılmadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Stüdyoda haritayla anlat",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} haritayla ustaca anlattı, takdir topladı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Harita yanlıştı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Diğer habere geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Akış sorunsuz devam etti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici asıl haberi merak etti, rakibe geçti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sahaya taraftar girdi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Maçın en heyecanlı anında sahaya bir taraftar daldı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Esprili anlatım yap",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Spikerin esprili anlatımı maçtan çok konuşuldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Espri yersiz bulundu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tekrar görüntüleri ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Gol tekrarları akışı kurtardı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tekrarlar bitti, sahne hâlâ karışık.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İstatistiklere geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Analiz sevenler mutlu oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici sıkıldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tartışmalı pozisyon!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Son dakikada tartışmalı penaltı: stüdyo ikiye bölündü!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Uzmana analiz yaptır",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Analiz netti, programın güvenilirliği arttı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Uzman da emin olamadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici oylaması",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Milyonlar oy verdi, etkileşim rekoru!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Oylama sistemi çöktü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tartışmayı alevlendir",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Atışma reyting rekoru kırdı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kavga çıktı, ceza geldi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Minik konuk ağlıyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Programdaki çocuk annesini istiyor, hıçkırıklara boğuldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Oyuncakla oyala",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kocaman sarılma, gülümseme: tüm aileler eridi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Oyuncak da işe yaramadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hep birlikte şarkı",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bütün stüdyo şarkı söyledi, an unutulmaz oldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şarkı ağlamayı artırdı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Annesini çağır",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Anne-çocuk kavuşması çok tatlıydı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yayın uzun süre durdu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Maskotun kafası düştü!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ayıcık maskotunun kafası çocukların önünde yere düştü!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "\"Sihir!\" de",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çocuklar sihire inandı, kahkahalar yükseldi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çocuklar korktu, ağlama sesleri.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hızla tak",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kimse ne olduğunu anlamadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kafa ters takıldı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çizgi film ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çizgi film araya girdi, sorun çözüldü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çocuklar programı istedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hayvan kaçtı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Stüdyodaki yılan kafesinden çıktı ve kayboldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Uzmanla canlı ara",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Arama anı gerilim filmi gibiydi, yılan bulundu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Panik çıktı, yayın kesildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Stüdyoyu boşalt",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Güvenli tahliye takdir edildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tahliye karışık oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yılanı anlat",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} yılan hakkında bilgiler verdi, izleyici bir şey öğrendi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kimse dinlemedi, herkes yılanı aradı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "martı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "fıstık",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Arkadaşlar",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Yemin ederim",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Ciddi soruyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Şu an",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Evdekiler uyurken ben",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Annemle izliyoruz ve",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "İşten geldim,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu akşam",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Az önce",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Sabah sabah",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kimse konuşmuyor ama",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Söylemem lazım:",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Dürüst olayım,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kanalı değiştirirken denk geldim,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Babam kumandayı vermiyor çünkü",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kardeşim zorla izletti,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Otobüste telefondan izliyorum,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Gece 2 oldu,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Mutfaktan koşarak geldim,",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Tatildeyim ama",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu kadar.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Başka söze gerek yok.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Not alın.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Ben söylemiş olayım.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Haftaya görüşürüz.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kimse beni ikna edemez.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Yorumlar sizin.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Katılan RT.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Hadi bakalım.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "İyi geceler.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Sabah işe nasıl gideceğim bilmiyorum.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Çayımı demledim, hazırım.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kalbim dayanmıyor.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Ekran görüntüsü aldım.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Grubumuza attım bile.",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bu hafta da çok iyiydi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ekrana gelince sokaklar boşalıyor resmen",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} sunuculuğun dersini veriyor, {show} başka seviye",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} izlemeden uyuyamıyorum artık",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{actor} bu sahnede herkesi ağlattı, {show} efsane",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} gibi bir program yıllardır yoktu",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel} bu sefer şov yaptı, {show} herkesin dilinde",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} için yemek saatimizi değiştirdik",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "İş yerinde herkes {show} konuşuyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} müziği hâlâ kulağımda",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bitince ne yapacağım bilmiyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{actor} ile {host} aynı karede, daha ne olsun",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} reytingleri uçuruyor, hakkını veriyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Haftanın en iyi saati {show} saati",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} son bölümünü üç kere izledim",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Annem bile {show} hakkında teori kuruyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} yapımcılarının elinden öpüyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} başlayınca telefonları bırakıyoruz evde",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu sezonun açık ara en iyisi {show}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:loc} {guest} gelince stüdyo yıkıldı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} sayesinde {slot} kuşağı artık bizim saatimiz",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{actor} bu rolü oynamak için doğmuş",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} her hafta çıtayı biraz daha yükseltiyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kim ne derse desin {show} bu işi biliyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} için yorum yazmaya kelime yetmiyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} gittikçe sıkıcı olmaya başladı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} izlerken uyuyakaldım, yine",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu {show} neden hâlâ yayında anlamıyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} biraz daha enerjik olsa {show} kurtulur belki",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bu hafta hiç olmamış",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel} {show} yerine başka bir şey koysun artık",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} senaryosu ilk haftadan beri aynı yerde dönüyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} başladı, kanal değiştirdim",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Reklamlar {show:abl} daha eğlenceliydi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} için verilen emeğe yazık, tutmadı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{actor} iyi ama {show} onu taşıyamıyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} formatı eskidi bence",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} yerine eski bölümleri izlesek daha iyi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu kadar reklamla {show} izlenmez ki",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} geçen sezonun gölgesinde kaldı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} izleyip zaman kaybetmeyin",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Babam bile {show:dat} söylendi, durum ciddi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bu kuşağa hiç uymamış",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} fena değil ama bir şey eksik",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} arka planda açık, yarım yarım izliyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bu hafta idare ederdi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} güzel sunuyor, konular biraz zayıf",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:acc} sevdim ama hâlâ ısınamadım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} biraz daha cesur olabilir",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:loc} {actor} tek başına çekiyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} başı iyiydi, sonu dağıldı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Akşam yemeğinde {show} vardı, eh işte",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} için karar veremedim, haftaya bakacağım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ortalama ama yine de izliyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} potansiyeli var, değerlendirilmiyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bu akşam başladı, ilk bölüm umut verici",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel:gen} yeni programı {show} ekranda, bakalım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} fragmanı izledim, beklentim yüksek",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Yeni başlayan {show:dat} bir şans verdim",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ilk bölümden iddialı geldi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host:acc} yeni programı {show:loc} görmek güzel",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} {slot} kuşağına iddialı bir giriş yaptı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} başlarken çok konuşuluyordu, ilk izlenim iyi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Herkes {show:acc} soruyor, ilk bölüm tamam",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{actor} yeni projesi {show} ile döndü",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} sezonu bitti, şimdi ne izleyeceğiz",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} finali tam bir duygu seli",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Elveda {show}, iyi ki vardın",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} finali herkesi şaşırttı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} yeni sezonla dönsün lütfen {channel}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} biterken {actor:gen} son sözleri...",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} sezon finali beklediğim gibi çıkmadı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} bitti, akşamlar boş kaldı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} {extra} bölümü harikaydı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} için {show} ne güzel düşünmüş",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} {extra} hazırlığı çok emek kokuyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bayram havasını {show} getirdi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} denince akla artık {show} geliyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Ailece {show} {extra} izledik",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} {extra} bölümünü kaçıran yandı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} sofrasında konu {show:cop}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel} {extra} için {show} ile fark yarattı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:loc} canlı yayın kazası oldu ama {host} öyle güzel toparladı ki",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} doğaçlamanın kralı, {show:lockI} o anı izlediniz mi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Canlı yayında {extra}, {show} ekibi panik yapmadan çözdü",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:lockI} o an için {host:dat} heykel dikilsin",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} anı {show:gen} en iyi sahnesi oldu",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kriz anı falan değil, şov anıydı resmen {show}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} canlı yayın anı şimdiden efsane",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} soğukkanlılığıyla {show:acc} kurtardı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:loc} canlı yayın rezaletiydi resmen",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} anında {host} dondu kaldı, izlerken utandım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ekibi o krizi hiç yönetemedi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Canlı yayında {extra}, {show} bunu nasıl toparlayamaz",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:lockI} o an capsi oldu bile",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel} reji ne yapıyordu o sırada {show}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} canlı yayın kazası herkesin ağzında, kötü anlamda",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra}, {show} kulisi karışık",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Duyduk duymadık demeyin: {extra}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} setinden sızan haber: {extra}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra}. {show} hayranları ikiye bölündü",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Magazin programları {extra} haberiyle çalkalanıyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} olayı {show:acc} gündeme taşıdı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Ben zaten biliyordum, {extra}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra}? {show} izleyicisi şokta",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} geldi, televizyonda ne var bakalım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} programı yapmayan kanal kaldı mı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} kutlu olsun herkese",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} için ekran başındayız",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} tatilinde bütün gün dizi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} havası başka, {channel} da unutmamış",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} filmine gittik, salon tıklım tıklımdı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} vizyonda, yorum yapmadan önce izleyin",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra:gen} sonu beni mahvetti",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} filmi için iki kere bilet aldım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} afişi her yerde, gitmek lazım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} sinemada izlenecek bir film, televizyonu beklemeyin",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{extra} biraz uzun ama değdi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:lockI} o sahne milyonlarca izlendi",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} kesiti her yerde dönüyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Herkes {show:lockI} o anı paylaşıyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show:gen} o sahnesi caps oldu bile",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Dünkü {show} kesitini izlemeyen kalmadı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} gündemin bir numarası",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ödülü fazlasıyla hak etti",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ödül aldı, tebrikler {channel}",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Yılın programı {show}, tartışmaya gerek yok",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{show} ekibi kürsüde, gurur duydum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{host} ödül konuşmasında ağlattı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Akşam ne izlesem diye bakıyorum, öneri?",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Kumanda yine kayıp, kanal değiştiremiyorum",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Televizyonda reklam süresi uzadı mı yoksa bana mı öyle geliyor",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Pazar akşamı + çay + {channel} = huzur",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Eskiden bütün aile aynı programı izlerdi, özledim",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "{channel} yayın akışını kim hazırlıyor, tebrikler",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bugün yağmur var, evde kanepe günü",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu akşam {slot} kuşağı çok dolu",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Hangi dizi bitti de bu kadar boş kaldım",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "Bu akşam maç mı izleyelim dizi mi, ev karıştı",
+"t": 0,
+"f": "lib/data/social_text.dart"
+},
+{
+"k": "İlk yayın",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir programı yayına koy.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Reyting %5",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir programın %5 reytinge ulaşsın.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Çift hane",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir programın %10 reytinge ulaşsın.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Prime time lideri",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Reyting raporunda prime time birincisi ol.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Prime time kralı",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Prime time'da 7 kez birinci ol.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Yönetmen koltuğu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "İlk filmini çek.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Başyapıt",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "8 puan üstü bir film çek.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Hak sahibi",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir filmi 3 kez platformlara lisansla.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Milyonluk YouTuber",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir YouTuber'ın 1 milyon takipçiye ulaşsın.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Marka dostu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir programa sponsor bul.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Kriz yöneticisi",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "5 kriz kararı ver.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Devletin yapımcısı",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "İlk devlet ihaleni kazan ve teslim et.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Milli gurur",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "10 devlet projesi teslim et.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Denizlerin hâkimi",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir yat satın al.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Ada sahibi",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir ada satın al.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Kanal patronu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir rakip kanalı satın al.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Dijital dev",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir dijital platform satın al.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "5 farklı işletme kur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "İlk milyar",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Kasanda 1 milyar ₺ olsun.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Altın Anten",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir Altın Anten ödülü kazan.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Medya imparatoru",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Stüdyoyu 6. seviyeye çıkar.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Dünya sahnesi",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Uluslararası genişlemeye başla (7. seviye).",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Efsanevi patron",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Stüdyonun son seviyesine ulaş.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Borsacı",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Borsada toplam 1 milyar ₺ kâr et.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "İlk 100",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Zenginler listesinde ilk 100'e gir.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "İlk 10",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Zenginler listesinde ilk 10'a gir.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Bir numara",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Zenginler listesinin zirvesine otur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Marka doğdu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Şirketinin adını ve logosunu tasarla.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Büyük prodüksiyon",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Premium ya da daha yüksek bütçeli bir program çek.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Süperstar konuk",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Programına süperstar ya da dünya yıldızı getir.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Sahaya in",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Haritada ilk setini kur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Yurt dışında bir set kur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Türkiye turu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Türkiye'deki tüm lokasyonlarda set kur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Organizatör",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "5 etkinlik (gala, podyum, festival) düzenle.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Yetenek avcısı",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Yetenek ajansını kur.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Altın çocuk",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Akademinden 80+ yetenekli bir yıldız yetiştir.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Menajer",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "5 oyuncu sat.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Yönetim kurulu",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "4 koltuğa yönetici ata.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Uzman kadro",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "85+ yetenekli bir yönetici işe al.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Senarist patron",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "10 senaryo kararı ver.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Şöhret",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Kadronda 80 şöhretli biri olsun.",
+"t": 0,
+"f": "lib/engine/achievements.dart"
+},
+{
+"k": "Kanal 9",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kayıt okunamadı, yeni oyun: {}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Çevrimdışı süre hesaplanamadı: {}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kanal kuruldu",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} yayın hayatına başladı. Bol reytingler!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Genel Müdür zaten görevde.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İmza ücreti için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kemal Ardıç",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🤵 Genel Müdür göreve başladı! Biten sezonları artık o yenileyecek.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎬 \"{}\" hazır! Yayın akışına koyabilirsin.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎞️ \"{}\" tamamlandı! İzleyici puanı {}. Vizyona sok ya da platformlara sat.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏦 Bir kredi tamamen ödendi.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🤝 {} sponsorluğu \"{}\" için sona erdi.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🍿 \"{}\" vizyondan kalktı. Gişe: {}. Artık platformlara lisanslayabilirsin.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🤵 Genel Müdür: \"{}\" {}. sezon çekimlerine başladı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏁 \"{}\" {}. sezon finali yaptı! Yeni sezon çekebilirsin.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📈 Viral oldu!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" sosyal medyada gündem oldu. 2 gün reyting +%20.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "😤 Sette kriz",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" başrolü sete geç geldi. 1 gün reyting -%8.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "⚡ Verici arızası",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Fırtına vericiyi vurdu. Onarım: {}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "⚖️ Yayın Kurulu cezası",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" için {} idari para cezası.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏆 Ödül töreni",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" yılın programı seçildi! +15 prestij, 4 gün reyting +%15.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🤝 Sponsor anlaşması",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bir içecek markası sponsor oldu: +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📰 Skandal manşette",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" kulis dedikodusuyla gazetelerde. Reyting +%12 ama -3 prestij.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📺 Rakip hamlesi",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Rakip kanal aynı saate dev yapım koydu. \"{}\" 2 gün -%7.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎖️ Festival ödülü",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" uluslararası festivalde ödül aldı! Puan +0,5, +10 prestij.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "💎 Sadık izleyici",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İzleyici kulübü sana 2 elmas hediye etti.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yeterli elmasın yok (1 💎 gerekli).",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yeterli elmasın yok (3 💎 gerekli).",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu aday artık ilanda değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kadro dolu ({}). Stüdyoyu büyüt.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İmza ücreti için kasada para yok.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "✍️ {} kadroya katıldı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu kişi bir programda çalışıyor.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} ile yollar ayrıldı (tazminat {}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Ekipten biri artık müsait değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} için stüdyo seviyesi {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} {} seçmelisin.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kasada yeterli para yok ({}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎥 \"{}\" çekimleri başladı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "kadrodan ayrıldı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "başka bir proje",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" programında",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu program artık yok.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu programın sezonu henüz bitmedi.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Seçilen kişi kadroda değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} başka bir programda.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} iki kez seçilmiş.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} bu rol için uygun değil.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Ekipten biri artık kadroda değil: yerine birini seç.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} başka bir programda: yerine birini seç ya da bekle.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Eksik ekip: {} {}. Boş role birini seç.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" kadrosu değişti, izleyici tepkili",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎉 {} \"{}\" kadrosuna geri döndü! İzleyici sevinçli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎥 \"{}\" {}. sezon çekimleri başladı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu yapım zaten hazır.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yeterli elmas yok ({} 💎).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Program yayına hazır değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu kuşak henüz açık değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu kuşak dolu.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📡 \"{}\" {} kuşağında yayında!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Program yayında değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+}
+]

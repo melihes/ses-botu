@@ -1,0 +1,2292 @@
+[
+{
+"k": "🔀 \"{}\" {} kuşağına taşındı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🔀 \"{}\" ile \"{}\" yer değiştirdi.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Zaten en üst seviye!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kasada yeterli para yok.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Stüdyo büyüdü",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} artık bir {}!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏗️ Tebrikler! Artık bir {}sın!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Zaten sahipsin.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Stüdyo seviyesi {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🛠️ {} satın alındı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "En fazla 3 açık kredin olabilir.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏦 {} kredi hesabına yattı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏦 Kredi erken kapatıldı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Fabrikada kalmadı. İkinci el pazara bak.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "✨ {} artık senin! +{} prestij",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} satıldı: +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Anlaştık! Elini sıkıyorum.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Pazarlıkta ustasın, hayırlı olsun!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Tamam tamam, senin olsun.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yaklaştın ama olmaz. Şuna ne dersin?",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu fiyata veremem, ortada buluşalım.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Eşim beni evden atar! Son sözüm şu:",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Şaka yapıyorsun herhalde!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu teklif hakaret gibi.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu fiyata sana ancak maketini veririm.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Satıcı seninle konuşmak istemiyor. {} gün bekle.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Önce kasanı doldur, sonra konuşalım.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yeter! Satıcı masadan kalktı. 3 gün sonra tekrar dene.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Platform satın alındı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} artık {} ailesinde!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📲 {} artık senin! {} M abone, günlük +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kanal satın alındı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📺 {} artık senin! Günlük +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu lokasyonda setin yok.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎬 \"{}\" filminin çekimleri başladı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu film zaten hazır.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Film vizyona hazır değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🍿 \"{}\" bugün vizyonda! {} gün salonlarda.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu filmin hakları artık sende değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Film vizyondayken platforma verilemez.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} zaten senin. \"Kendi platformunda yayınla\"yı kullan.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} ile lisans zaten sürüyor.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} en az {} puanlı filmleri alır.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📲 \"{}\" {} günlüğüne {}'a satıldı: +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Önce bir dijital platform satın al.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Film vizyondayken platforma konamaz.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Haklar zaten satıldı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Vizyon bitmeden haklar satılamaz.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "💼 \"{}\" filminin tüm hakları satıldı: +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "A1rr",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Angel",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Krystal",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu yayıncı artık listede değil.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "En fazla {} içerik üreticin olabilir. Stüdyoyu büyüt.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📱 {} artık {} ailesinde! {} takipçi",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} ile sözleşme bitti.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kampanya {} gün sonra tekrar yapılabilir.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🚀 {} reklam kampanyası: takipçiler +%15!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📊 Dünün reytingleri: Prime Time'da {}. oldun ({}){}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📰 Skandal manşetlerde!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" kulis dedikodusuyla gazetelerde. Ne yapacaksın?",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Özür dile",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Sessiz kal",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Avukat tut",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "+5 prestij, 1 gün -%5",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Şans: +%15 ya da -%10",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{}, risk yok",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "😤 Sette kriz!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" başrolü sete gelmedi, menajeri \"şartlarımız var\" diyor.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Prim öde",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Senaryoyu değiştir",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bekle",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{}, sorun biter",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "2 gün -%8",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Şans: sorun yok ya da 1 gün -%10",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "⚖️ Yayın Kurulu uyarısı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" için şikâyet geldi. Ceza {} olabilir.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Cezayı öde",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Programı düzenle",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İtiraz et",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} + 1 gün -%5",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "%70 ceza yok, %30 ceza ×1,3",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "⭐ {} zam istiyor",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} {} (yetenek {}) maaşına %20 zam istiyor.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Zammı ver",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Pazarlık et (%10)",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Reddet",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Maaş {}/gün",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "%75 kabul eder",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "%25 istifa eder",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📞 {} transfer teklifi",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{}, {} için teklif yaptı. Bonservis olarak {} ödemeye hazırlar.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Teklifi eşle (+%15 maaş)",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Sat gitsin",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Maaş {}/gün, kadroda kalır",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "+{}, yıldızı kaybedersin",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "⏱️ Süre doldu, otomatik seçildi: {}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Özür kabul gördü. +5 prestij.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Merak uyandı! 2 gün reyting +%15.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Tepki büyüdü: -5 prestij, 2 gün reyting -%10.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Avukatlar konuyu kapattı (-{}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Başrol sete döndü (-{}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Senaryo değişti, 2 gün reyting -%8.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Ertesi gün özür dileyip sete geldi. Bedava çözüm!",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Gelmedi! 1 gün reyting -%10.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Ceza ödendi (-{}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Program düzenlendi (-{}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İtiraz kabul edildi, ceza yok! 🎉",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İtiraz reddedildi (-{}).",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} mutlu, kadroda kalıyor.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} %10 zamma razı oldu.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} pazarlığı beğenmedi ve istifa etti!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} söylendi ama kaldı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} istifa etti!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} sende kaldı, maaşı arttı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{}, {}'a transfer oldu: +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} anlaşması imzalandı!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} pes etti: %40 daha fazla ödeyecek!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} teklifini geri çekti.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Teklif reddedildi.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yılın {} Programı",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "En İyi Film",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yılın YouTuber'ı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏆 Altın Anten Ödülleri",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{}/{} ödül kazandın!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎖️ Başarım: {}! +{} 💎",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "yeni dizisiyle rekor kırdı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "yurt dışına büyük satış yaptı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "rekor kâr açıkladı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "dev bir sponsorlukla anlaştı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "zarar açıkladı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "yıldız oyuncusunu kaybetti",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "yayın cezası aldı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "reytinglerde çakıldı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "En az 1 hisse almalısın.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bir şirketin en fazla %25'ine sahip olabilirsin.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Satacak hissen yok.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Eksik ekipman: {}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İhale kapandı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu ihaleye zaten teklif verdin.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} boşta {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Teklif, tahmini bedelin %50-%120 aralığında olmalı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Teminat ve yapım maliyeti için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📨 \"{}\" için {} teklif verildi. Zarflar {}. gün açılacak.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏛️ İhale kazanıldı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" {} ile senin! Çekimler başladı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏆 İhaleyi kazandın: \"{}\"! Çekimler başladı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "📭 \"{}\" ihalesini {} {} ile kazandı.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏛️ Proje teslim edildi",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "\"{}\" teslim edildi: +{}, +{} prestij",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "✅ \"{}\" teslim edildi! +{}, +{} prestij",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} zaten zirvede!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "{} {} gün sonra tekrar eğitilebilir.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Eğitim için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎓 {} eğitimden döndü: yetenek {} (+{})",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kadroya 2 kişi kat",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "2 yeni program ya da sezon başlat",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "2 programı yayına koy",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "1 film çek",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Borsada 3 işlem yap",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "2 kişiyi eğitime gönder",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Reklam süresini 3 kez ayarla",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "1 filmi platforma sat",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "1 YouTuber kampanyası yap",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "1 devlet ihalesine teklif ver",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "1 marka anlaşması imzala",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Akademine 1 genç yetenek al",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Ödül zaten alındı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Görev henüz tamamlanmadı.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "✅ Görev ödülü: +{} 💎, +{}",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Kadro kur",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İş ilanlarından en az 2 kişi işe al.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İlk programını üret",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yapım ekranından bir format seç ve çekime başla.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yayına çık",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Hazır programı bir yayın kuşağına koy.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Reklam ayarı",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Yayın ekranında reklam süresini kaydırıp en iyi noktayı bul.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "YouTuber transfer et",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Dijital ekranından bir içerik üreticisi al.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "İlk filmini çek",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Sinema ekranından bir film çek.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Stüdyoyu büyüt",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Stüdyo ekranından bir üst seviyeye çık.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🎯 Görev tamam: {}! +{} 💎",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Zaten en üst seviye.",
+"t": 0,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏢 {} kuruldu!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "🏢 {} seviye {} oldu!",
+"t": 1,
+"f": "lib/engine/game.dart"
+},
+{
+"k": "Bu özel gün için o ülkede bir çekim lokasyonun olmalı.",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Özel bölüm en erken 10 gün önce hazırlanabilir.",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Bu tür bu özel güne uygun değil.",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Özel bölüm için program yayında ya da çekimde olmalı.",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Bu program için özel bölüm zaten hazır.",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "başka bir özel bölüm",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Bu program \"{}\" için hazırlanıyor.",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Özel bölüm için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} \"{}\" için \"{}\" hazırlanıyor!",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} {} yayında!",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "yurt dışına satıldı",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "sponsorları kaptı",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "\"{}\" {}: +{}, reyting +%{} ({} gün)",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} {} yaklaşıyor",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "7 gün kaldı. {} hazırlayabilirsin.",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} {} 7 gün sonra! Takvimden özel bölüm hazırla.",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} {} başladı",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "🍂 Yeni sezon açıldı",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{}. yayın yılı başladı. İzleyici ekran başında: +%6.",
+"t": 1,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "☀️ Yaz sezonu",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "Tatil başladı: izleyici %12 azalır (spor ve yarışma hariç).",
+"t": 0,
+"f": "lib/engine/game_calendar.dart"
+},
+{
+"k": "{} Canlı yayın anı",
+"t": 1,
+"f": "lib/engine/game_crisis.dart"
+},
+{
+"k": "\"{}\": {} (2 gün +%{})",
+"t": 1,
+"f": "lib/engine/game_crisis.dart"
+},
+{
+"k": "{host} donup kaldı, kimse ne yapacağını bilemedi.",
+"t": 0,
+"f": "lib/engine/game_crisis.dart"
+},
+{
+"k": "{} Canlı yayın kazası",
+"t": 1,
+"f": "lib/engine/game_crisis.dart"
+},
+{
+"k": "\"{}\": {} (1 gün -%{})",
+"t": 1,
+"f": "lib/engine/game_crisis.dart"
+},
+{
+"k": "Aşk",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Küs",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Dost",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Usta-çırak",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Az",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Normal",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Çok",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "❤️ Sette aşk doğuyor",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "\"{}\" setinde {} ile {} birbirlerine çok yakın. Magazin kokusunu aldı!",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Basına açıklayın",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Gizli kalsın",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Ayrı projelere",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "3 gün reyting +%12, ilişki kurulur",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "İlişki kurulur (+%4 birlikteyken)",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Risk yok, ilişki olmaz",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "⚡ Kulis kavgası",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "\"{}\" setinde {} ile {} sahne sırası yüzünden birbirine girdi.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Arabulucu tut",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Ceza kes",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, dost olurlar",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "İkisinin de şöhreti -5, sorun biter",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Küs kalırlar (-%6 birlikteyken)",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "kendine özel bir karavan",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "setinde kişisel aşçı",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "adının afişte en üstte yazmasını",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "her gün taze çiçek",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "özel şoför ve araç",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "set saatlerinin öğleden sonra başlamasını",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "💅 Yıldızın talepleri",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} {} istiyor. \"Yoksa sete gelmem!\" diyor.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Kabul et",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Yarısını ver",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, mutlu olur (şöhret +4)",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "%50 ihtimalle 3 gün -%10",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, %70 ikna olur",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "📨 Rakipten gizli teklif",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, {} için iki katı maaş teklif etti! Menajeri cevap bekliyor.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "%30 zam yap",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Pazarlık et",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Gitsin",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Kalır, maaş +%30",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "%55 +%15 ile kalır, yoksa gider",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Ayrılır, {} bonservis alırsın",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "😒 Kıskançlık krizi",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, \"{}\" afişinde {} kadar yer almadığı için küstü.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Eşit tanıtım yap",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Konuş, ikna et",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Boş ver",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, {} şöhret +8",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "%60 ikna olur, olmazsa küs kalırlar",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Küs kalırlar",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "🎓 Usta-çırak ilişkisi",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, genç {} ile ilgileniyor; ona her gün çalışma veriyor.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Destekle",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Karışma",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} daha hızlı gelişir",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Bir şey olmaz",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "💔 Sette ayrılık",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} ayrıldı! Magazin çalkalanıyor: \"{}\" 2 gün +%8 ama artık küsler.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} ayrıldı",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "😂 Kamera arkası viral",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} sette birbirine şaka yaptı, video milyonlarca izlendi. \"{}\" 2 gün +%6.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} sette kahkaha krizine girdi",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Çift artık kadroda değil.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} aşk yaşıyor",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Aşk ilan edildi! 3 gün reyting +%12, ikisinin şöhreti arttı.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "İlişki gizli kaldı. Birlikte çalıştıkça +%4.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "İkisi farklı projelere yönlendirilecek.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Kavga edenler artık kadroda değil.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Arabulucu için para yetmedi, küs kaldılar.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Arabulucu barıştırdı, artık dostlar! (+%2 birlikteyken)",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Ceza kesildi, sorun kapandı. Şöhretleri -5.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} sette küs",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Küs kaldılar. Aynı programda -%6.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Artık kadroda değil.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Kasada para yok, talep karşılanamadı.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} mutlu, sete şarkı söyleyerek geldi.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} setten kaçtı",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} sete gelmedi! \"{}\" 3 gün -%10.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} söylendi ama sete geldi.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} kaldı, maaşı %30 arttı.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Pazarlık başarılı: {} %15 zamla kaldı.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, {} kanalına geçti. Bonservis: +{}",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Artık kadroda değiller.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} afişte yerini aldı, şöhreti arttı.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ikna oldu, sorun yok.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{} ile {} küs. Aynı programda -%6.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "{}, {} sayesinde daha hızlı gelişecek.",
+"t": 1,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "Kendi hallerine bırakıldılar.",
+"t": 0,
+"f": "lib/engine/game_drama.dart"
+},
+{
+"k": "🗑️ Hesabın yönetici tarafından silindi. Yeni kariyer başladı.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🎁 Yönetici hediyesi: {}",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🛠️ Hesabın yönetici tarafından güncellendi.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "👑 VIP hesabına tanımlandı!",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🛠️ Paket ayarların güncellendi.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🔄 Hesabın yönetici tarafından sıfırlandı. Yeni kariyer başladı.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🎁 Reklam ödülü: +{}",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "Program çekimde değil.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "Bu yapım reklamla en fazla {} kez hızlanır.",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "⏩ \"{}\" çekimi 1 gün hızlandı!",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "Film çekimde değil.",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "Bu film reklamla en fazla {} kez hızlanır.",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "💎 +{} elmas hesabına eklendi. Teşekkürler!",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "💰 +{} kasana eklendi. Teşekkürler!",
+"t": 1,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "🚫 Reklamsız oyun açıldı. Teşekkürler!",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "👑 VIP açıldı: 16 saat tam hızda çevrimdışı kazanç, reklamsız oyun, +300 💎",
+"t": 0,
+"f": "lib/engine/game_shop.dart"
+},
+{
+"k": "[^\\wçğıöşüÇĞİÖŞÜ ]",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "[^a-z0-9_.çğıöşü]",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "akşam",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "📊 Zirvede \"{}\" var",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "Dün akşam {} reytingle {} ekranlarının bir numarası oldu.",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "📺 Ekranlar boş kaldı",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "{} yayın akışında program yok; izleyici rakiplere kaydı.",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "💰 Kasa büyüdü",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "📉 Kasa eridi",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "{} günde {}. Ayrıntılar raporda.",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "🔥 Gündem: {}",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "Sosyal medyada en çok konuşulan konu buydu.",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "{} ({} kez)",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "🔥 Gündem:",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "🔥 Gündemde 1 numara",
+"t": 0,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "{} sosyal medyada en çok konuşulan: \"{}\" 1 gün +%7.",
+"t": 1,
+"f": "lib/engine/game_social.dart"
+},
+{
+"k": "Geçersiz bütçe.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Geçersiz konuk.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} bütçe stüdyo seviyesi {} ile açılır.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} konuk stüdyo seviyesi {} ile açılır.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu lokasyonda setin yok. Önce Harita'dan set kur.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Biten programın bütçesi artırılamaz.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Zaten en yüksek bütçede.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Yükseltme için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "💎 \"{}\" artık {} bütçeli! Dekor ve ışıklar büyüdü.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Program bitti.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Zaten en ünlü konuk var.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} stüdyo seviyesi {} ile açılır.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Konuk ücreti için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🌟 {}, \"{}\" programına katılıyor!",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Başrol",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Yan rol",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "%{}: {} gün +%{} · değilse {}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Program artık yayında değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🎉 Seyirci bayıldı! \"{}\" {} gün reyting +%{}.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "😬 Tutmadı… \"{}\" {} gün reyting -%{}.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Seyirci pek tepki vermedi.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} zaten açık.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🏙️ {} yayın ağına katıldı! Erişim +%{}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Önce {} şehrini aç",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Stüdyo seviyesi {} gerekli",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Burada zaten setin var.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Set kurmak için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "📍 {} · {} setin kuruldu! +{} prestij",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu lokasyonda etkinlik yok.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Önce set kur.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} gün sonra tekrar düzenlenebilir.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Etkinlik için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{}: +{} kâr, +{} prestij",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🎪 {} ({}) büyük ilgi gördü! Net +{}, +{} prestij",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Ajans zirvede!",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Önce stüdyoyu seviye {} yap.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Gerekli: {}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "⭐ Ajans seviye {}: {}!",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Yağız Ada",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Önce ajansı aç.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} 💎 gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🔭 Gözlemcin 3 yeni genç yetenek buldu!",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu genç artık listede değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Akademi dolu ({}). Ajansı büyüt ya da birini kadroya al.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "İmza için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🌱 {} ({}) akademine katıldı!",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu kişi akademide değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🎬 {} kadroya yükseldi! Artık programlarda çalışabilir.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu kişi bir projede çalışıyor.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Akademi dolu.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} zaten çok ünlü.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Kampanya için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "📣 {} için tanıtım kampanyası: şöhret {}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Teklif artık geçerli değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "💸 {}, {} kanalına transfer oldu: +{}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu kişi bir film/ihale çekiminde.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "💸 {} ajanslara satıldı: +{}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu oyuncu artık pazarda değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bonservis için {} gerekli.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "✍️ Yıldız transfer: {} kadroda! (şöhret {})",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu koltuk henüz açılmadı.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🤵 {}, {} olarak göreve başladı!",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🤵 {} gitti, yerine {} geldi.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "{} ile yollar ayrıldı.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "📩 {} seninle çalışmak istiyor: {}",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Teklif bulunamadı.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Program artık uygun değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Film artık çekimde değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Kişi artık kadroda değil.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu türde bir anlaşma zaten sürüyor.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "🤝 {} ile {} anlaşması imzalandı!",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Şu an lisans verilebilecek platform yok.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Bu parçadan zaten var.",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "✨ {} #{} artık senin! ({} sattı)",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "💰 {}, {} tarafından {} karşılığında alındı.",
+"t": 1,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Koleksiyoncu Rıfat",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Galerici Nail",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Kaptan Sinan",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Mücevherci Leyla",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Turizmci Selim",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Holdingci Necla",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Antikacı Zafer",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Pilot Derya",
+"t": 0,
+"f": "lib/engine/game_v12.dart"
+},
+{
+"k": "Burak",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Emre",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Dün markete gittim, kasiyer \"poşet ister misiniz?\" dedi. \"Hayır, tatil istiyorum!\" dedim.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Diyete başladım. İlk gün 2 kilo verdim… sonra buzdolabı beni geri çağırdı.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Annem aradı: \"Yemek yedin mi?\" 34 yaşındayım, hâlâ cevabı bilmiyorum!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Spor salonuna yazıldım. Şimdiye kadar en çok çalışan kartım oldu.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Trafikte o kadar bekledim ki yanımdaki arabayla akraba olduk.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Telefonumu sessize aldım, şimdi o bana küs.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Saat 8'de kalkacaktım, alarm çaldı… ben de onu erteledim, o da beni.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Hava durumu \"parçalı bulutlu\" dedi. Hangi parçası diye sormadım.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Bu sezon seni en çok ne heyecanlandırıyor?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yeni projem! Ama şimdilik sır, söylersem yapımcım beni kovar.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sette başına gelen en komik şey neydi?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Duygusal sahnede kostümüm yırtıldı. Yönetmen \"Kestik!\" diyemedi, gülmekten.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sabahları nasıl uyanıyorsun?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Üç alarm, iki kahve ve bir kedi. Kedi en etkilisi.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Hayranlarına bir mesajın var mı?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Sizi çok seviyorum! Ve lütfen spoiler vermeyin.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Mutfakta aran nasıl?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Su kaynatıyorum. Bazen yakıyorum ama azmim tam.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Tatilde nereye gitmek istersin?",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kapadokya! Balonla güneşin doğuşunu izlemek hayalim.",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Seyirci",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "😂 HA HA HA!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{}, merak ediyorum: {}",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "👏 Alkışlar!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "😂 Kahkahalar!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Şimdi sürpriz! Kulislerden çok özel biri geliyor…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Seyircimizden biri sahneye geliyor, bir alkış alalım!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Reklamdan sonra {} bizim için şarkı söyleyecek!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "😱 Ooooo!",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "MAVİ",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "KIRMIZI",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Dokunulmazlık · ilk 5",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Kırmızı",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Ve dokunulmazlığı {} takım kazanıyor! Sonuç {}-{}!",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "{} takım",
+"t": 1,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yeneceğiz dedik, yendik! 💪",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yeni oyun başlıyor! Yarışmacılar yerlerine…",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+},
+{
+"k": "Yeni oyun",
+"t": 0,
+"f": "lib/engine/live_script.dart"
+}
+]

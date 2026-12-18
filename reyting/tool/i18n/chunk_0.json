@@ -1,0 +1,2292 @@
+[
+{
+"k": "Reklamlar başlatılamadı: {}",
+"t": 1,
+"f": "lib/core/ads.dart"
+},
+{
+"k": "Firebase başlatılamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Online sistem başlatılamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Sessiz giriş olmadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Misafir giriş olmadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Sessiz Google bağlantısı olmadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Online sistem şu an kullanılamıyor.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Giriş yapılamadı ({}) · {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Giriş tamamlanmadı, misafir olarak devam ediyorsun.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Giriş yapılamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Giriş hatası: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "✅ Google hesabınla bağlandın: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Hediye uygulanamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Hediye dinlenemedi: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "☁️ Hesabın bu cihaza taşındı.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Önce internete bağlan.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kod alınamadı.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kod alınamadı, internet bağlantını kontrol et.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Oyun hazır değil.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kayıt gelmedi.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kod kullanılamadı.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kod kullanılamadı, internet bağlantını kontrol et.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Bulut kaydı okunamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Silme kontrolü olmadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Yedeklendi, ama bu kariyer sıralamaya girmiyor.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Az önce kaydedildi.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Buluta kaydedildi.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Kayıt reddedildi: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "silinmiş",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Yeni hesap açılıyor…",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Bağlantı yok, sonra tekrar denenecek.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Senkron hatası: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Sıralama okunamadı: {}",
+"t": 1,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Giriş yapılmamış.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Hesap silinemedi, internet bağlantını kontrol et.",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Misafir oyuncu",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Oyuncu",
+"t": 0,
+"f": "lib/core/cloud.dart"
+},
+{
+"k": "Ktr",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Tn",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Mr",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Pazartesi",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Salı",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Çarşamba",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Perşembe",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Cuma",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Cumartesi",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Pazar",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Monday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Tuesday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Wednesday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Thursday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Friday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Saturday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "Sunday",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "aeıioöuüAEIİOÖUÜ",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "aıouAIOU",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "fstkçşhpFSTKÇŞHP",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "sıfır",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "üç",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "dört",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "beş",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "altı",
+"t": 0,
+"f": "lib/core/format.dart"
+},
+{
+"k": "REAL_ADS",
+"t": 0,
+"f": "lib/core/monetization_config.dart"
+},
+{
+"k": "Oyun bildirimleri",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Çekim bitti, özel gün yaklaşıyor, kanalın seni bekliyor",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Bildirimler başlatılamadı: {}",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Bildirim zamanlanamadı: {}",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "🎬 \"{}\" çekimi bitti!",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Yayına koymak için gel, kuşak seni bekliyor.",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "🍿 \"{}\" filmi hazır!",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Vizyona sokma zamanı.",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "{} {} yarın!",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "\"{}\" hazırlarsan reyting ve sponsor geliri katlanır.",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "📺 Kanalın seni bekliyor",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Sen yokken yaklaşık {} kazandın. Gel, sosyal medyada neler konuşulmuş bak!",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Yayın akışın boş kalmasın; yeni bir program hazırla.",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "🔥 Rakip kanallar reytingini çalıyor!",
+"t": 0,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Yıldızların yeni projeler bekliyor. {} sonrası neler oldu, gel bak.",
+"t": 1,
+"f": "lib/core/notify.dart"
+},
+{
+"k": "Satın alma hatası.",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Mağaza açılamadı: {}",
+"t": 1,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Bu ürün şu an satın alınamıyor.",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Ödeme bekleniyor…",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Satın alma tamamlanamadı.",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Satın alma doğrulanamadı; internet gelince tekrar denenecek.",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Satın alma Google tarafından onaylanmadı.",
+"t": 0,
+"f": "lib/core/shop.dart"
+},
+{
+"k": "Telemetri başlatılamadı: {}",
+"t": 1,
+"f": "lib/core/telemetry.dart"
+},
+{
+"k": "[A-Za-zçğıöşüÇĞİÖŞÜ]{2}",
+"t": 0,
+"f": "lib/core/translate.dart"
+},
+{
+"k": "January",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "February",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "March",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "April",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "May",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "June",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "July",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "August",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "September",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "October",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "November",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "December",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ocak",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Şubat",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Mart",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Nisan",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Mayıs",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Haziran",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Temmuz",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ağustos",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Eylül",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ekim",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kasım",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Aralık",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Sezon açılışı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Herkes ekran başında: tüm programlara +%6.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kış",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Evde vakit geçiren izleyici: +%4.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Bahar",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Olağan izlenme.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Yaz",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Tatil sezonu: izleyici %12 düşer (spor ve yarışma hariç).",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Okul açılışı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Çocuklar okula dönüyor; çocuk programları sabah kuşağında patlar.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Okula Dönüş Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Cumhuriyet Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Tören yayınları, belgeseller ve özel haber kuşakları.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "29 Ekim Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Öğretmenler Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Duygusal sahneler ve okul hikâyeleri ilgi görür.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Öğretmenler Günü Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Yılbaşı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Yılın en çok izlenen gecesi: eğlence, yarışma ve sürpriz konuklar. Komedi ve animasyon filmleri dolu salonlarda.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Yılbaşı Gecesi Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Sevgililer Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Aşk dizileri ve romantik filmler için en iyi gün.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Sevgililer Günü Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ramazan",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "İftar ve sahur kuşakları: talk show, dizi ve yarışmalara ilgi artar. Her yıl 11 gün öne kayar.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "İftar Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ramazan Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Bayram tatili: aileler sinemaya gider, çocuk programları ve diziler izlenir.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Bayram Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "23 Nisan Çocuk Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ekranlar çocukların: çocuk programlarına büyük ilgi.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "23 Nisan Şenliği",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Anneler Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Duygusal diziler ve sohbet programları.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Anneler Günü Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "19 Mayıs Gençlik ve Spor Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Spor yayınları ve gençlik programları öne çıkar.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "19 Mayıs Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Sezon finalleri haftası",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Dizilerin büyük finalleri: herkes merakla bekliyor.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Sezon Finali",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Karne günü ve yaz tatili",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Okullar kapandı: çocuk programları ve yarışmalar gündüz kuşağında.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Yaz Tatili Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Babalar Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Spor ve belgeseller ailece izlenir.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Babalar Günü Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kurban Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Uzun bayram tatili: sinema salonları dolar, bir kısım izleyici tatilde.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "30 Ağustos Zafer Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Tarih belgeselleri ve özel haber yayınları.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Zafer Bayramı Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Cadılar Bayramı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kostümler, korku ve şeker: Amerika ve İngiltere'de özel bölümler yurt dışına satılır. Korku filmlerine ilgi artar.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Cadılar Bayramı Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Seul Dizi Ödülleri",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Asya'nın en büyük dizi ödül gecesi: dizilerin yurt dışı hakları el değiştirir.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Seul Gala Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Şükran Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Amerika'da aileler bir araya gelir: aile dizileri ve sohbet programları.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Şükran Günü Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kutup Gün Dönümü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Güneşin hiç batmadığı gün: penguen kolonilerinin büyük belgeseli.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kutup Belgeseli Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Noel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Batı'nın en büyük tatili: Noel özel bölümleri Avrupa ve Amerika'ya satılır.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Noel Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kuzey Işıkları",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Gökyüzünde yeşil dans: dünyaca izlenen doğa belgeseli fırsatı.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kuzey Işıkları Belgeseli",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Alışveriş Festivali",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Dubai'de lüks, ışıklar ve dev ödüller: magazin ve yarışma için altın fırsat.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Festival Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ay Yeni Yılı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kore ve Japonya'da yeni yıl kutlaması: aile dizileri ve yarışmalar.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Ay Yeni Yılı Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Rio Karnavalı",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Samba, kostümler ve dev geçit töreni: dünya ekran başında.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Karnaval Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Altın Heykel Gecesi",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Los Angeles'ta yılın en büyük film ödül gecesi: kırmızı halı yayınları.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kırmızı Halı Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Kiraz Çiçeği Festivali",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Tokyo pembeye bürünür: belgesel ve magazin çekimleri için eşsiz manzara.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Hanami Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Paskalya",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Avrupa ve Amerika'da bahar tatili: çocuk programları ve aile dizileri.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Paskalya Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Bastille Günü",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Paris'te havai fişekler ve geçit töreni.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Paris Kutlaması Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Büyük Göç",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Milyonlarca hayvan savanda yola çıkar: yılın belgesel olayı.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Büyük Göç Belgeseli",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Nil Festivali",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Piramitlerin gölgesinde konserler ve tarih belgeselleri.",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Nil Özel",
+"t": 0,
+"f": "lib/data/calendar.dart"
+},
+{
+"k": "Marmara",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Ege",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Akdeniz",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "İç Anadolu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Karadeniz",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Doğu Anadolu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Güneydoğu Anadolu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Adana",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Adıyaman",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Afyonkarahisar",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Ağrı",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Amasya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Ankara",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Antalya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Artvin",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Aydın",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Balıkesir",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bilecik",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bingöl",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bitlis",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bolu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Burdur",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bursa",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Çanakkale",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Çankırı",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Çorum",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Denizli",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Diyarbakır",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Edirne",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Elazığ",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Erzincan",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Erzurum",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Eskişehir",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Gaziantep",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Giresun",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Gümüşhane",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Hakkâri",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Hatay",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Isparta",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Mersin",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "İstanbul",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "İzmir",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kars",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kastamonu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kayseri",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kırklareli",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kırşehir",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kocaeli",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Konya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kütahya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Malatya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Manisa",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kahramanmaraş",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Mardin",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Muğla",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Muş",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Nevşehir",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Niğde",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Ordu",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Rize",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Sakarya",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Samsun",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Siirt",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Sinop",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Sivas",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Tekirdağ",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Tokat",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Trabzon",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Tunceli",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Şanlıurfa",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Uşak",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Van",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Yozgat",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Zonguldak",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Aksaray",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bayburt",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Karaman",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kırıkkale",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Batman",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Şırnak",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Bartın",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Ardahan",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Iğdır",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Yalova",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Karabük",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Kilis",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Osmaniye",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Düzce",
+"t": 0,
+"f": "lib/data/cities.dart"
+},
+{
+"k": "Senarist",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yönetmen",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sunucu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sabah",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Öğle",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akşam",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Prime Time",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sabah 1",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sabah 2",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Öğle 1",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Öğle 2",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akşam 1",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akşam 2",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Prime Time 1",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Prime Time 2",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece 1",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece 2",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dizi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pahalı ama prime time'ın kralı. Sezon ortasında zirve yapar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yarışma",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sunucu ve yönetmen yeterli. Akşam ve prime time'da güçlü.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Haber",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ucuz ve hızlı. Akşam kuşağında sadık izleyici toplar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Magazin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tek sunucuyla çekilir. Gündüz ve gece kuşağına uygun.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Talk Show",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sunucunun esprisi her şey. Gece kuşağının yıldızı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Belgesel",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Drone ekibi ister. Prestij kazandırır, sakin ama istikrarlı izlenir.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Spor",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Canlı yayın aracı şart. Yayın hakları pahalı, reytingi çok yüksek.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çocuk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gündüz kuşağında rakipsiz. Ucuz, uzun soluklu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Düşük",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Orta",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yüksek",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Konaktaki Sır",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mavi Kapılı Ev",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgâr Sokağı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Son Vapur",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çınar Altı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kırk Pencere",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dut Ağacı Mahallesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gölgedeki Varis",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fener Yolu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İncir Bahçesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Adada Kalan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bil Bakalım Kazan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Altın Kutu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Hızlı Parmak",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kapıyı Seç",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Son Kalan Kazanır",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Beş Soru Bir Servet",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akşam Bülteni",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gün Ortası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Haber Masası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ana Hat",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Saat Başı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece Gündemi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Flaş Kulis",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kırmızı Halı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ekran Arkası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Paparazzi Saati",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Işıklar Altında",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dedikodu Kahvesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece Yarısı Sohbetleri",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Koltuk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kahkaha Saati",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ay Işığında",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Toprağın Sesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mavi Derinlikler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kayıp Şehirler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bozkırın Kanatları",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tribün",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Doksanıncı Dakika",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Saha Kenarı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Süper Maç Gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bulut Kasabası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Minik Kâşifler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Robot Pıtırcık",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Masal Treni",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ayla",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Cemre",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ece",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gizem",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Irmak",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Lale",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nehir",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pelin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Selin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Umay",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yaren",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ceyda",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Elif",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fulya",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İlkin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kumsal",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Melis",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nazlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tuana",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yağmur",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Defne",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ayşe",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Zeynep",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Cansu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Derin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Leyla",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Neşe",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Hatice",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nevin",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ana",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nova",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Diva",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sude",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Esra",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Merve",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bora",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Deniz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ferit",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Harun",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kaan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mert",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Oğuz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgâr",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tolga",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Volkan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Zeki",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Arda",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Berk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Doruk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gökay",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Onur",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sarp",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Utku",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Alper",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akarsu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bayraktaroğlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çınaroğlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Demirkaya",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Erdemli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fırtına",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gündoğdu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Hisarlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Işıkgöz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kaplanoğlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Karadut",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Limoncu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Martılı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Narlıdere",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ormanlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Poyrazoğlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgârlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sarıçam",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Taşdelen",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uçurumlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yelkenci",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Zeytinoğlu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ilgaz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Karabulut",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mercanlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yamaçlı",
+"t": 0,
+"f": "lib/data/content.dart"
+}
+]

@@ -1,0 +1,2292 @@
+[
+{
+"k": "Çift daire",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sekizgen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Rozet",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kalın halka",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kesik köşe",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Flama",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Tek kamera, az ışık, sade dekor.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Standart",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Olması gerektiği gibi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ek kameralar, büyük dekor, kalabalık ekip.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Premium",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Vinçler, LED duvarlar, özel efektler.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mega yapım",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünya standartlarında dev prodüksiyon.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yok",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yerel ünlü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mahalle muhtarı Cemal",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yöresel türkücü Hatice",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Esnaf komiği Rıza",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yerel spiker Nevin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Tanınan yüz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dizi oyuncusu Burak Er",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Şarkıcı Selin Akça",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Şef Doğan Usta",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Komedyen Tolga Kaya",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ünlü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Pop yıldızı Ece Ilgaz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Film yıldızı Kerem Sancak",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Rock grubu Kuzey Rüzgârı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sunucu Neşe Aral",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Süperstar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Megastar Derin Yıldız",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Efsane futbolcu Arda Çelik",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Diva Leyla Saray",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Oscar adayı Mert Ateş",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünya yıldızı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Global pop ikonu Nova Reyes",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hollywood yıldızı Jack Moreau",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "K-pop grubu STARLINE",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Süper model Ana Lund",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Konuk oyuncu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ünlü jüri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Uzman konuk",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ünlü konuk",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ünlü anlatıcı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yıldız yorumcu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ünlü maskot sesi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dram yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Komedi yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Polisiye yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Format yaratıcısı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Belgesel yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Masal yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gerilim yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Aşk romanı yazarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dizi yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Canlı yayın yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sinema yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Belgeselci",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Klip yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Aksiyon yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Animasyon yönetmeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Korku ustası",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dram oyuncusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Komedyen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Aksiyon yıldızı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Romantik başrol",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çocuk oyuncu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karakter oyuncusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Seslendirme sanatçısı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Tiyatrocu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dublör",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Haber spikeri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Şovmen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Spor yorumcusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Magazin muhabiri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sabah sunucusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çocuk sunucusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Jüri üyesi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Belgesel anlatıcısı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Savaş muhabiri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sıradan",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Disiplinli",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Programa +%3 kalite",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karizmatik",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Şöhreti 2 kat hızlı büyür",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hızlı öğrenen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Eğitimden %50 fazla gelişir",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Fenomen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sosyal medyada çok sevilir: +şöhret",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sadık",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Rakip teklifleri reddeder, zam istemez",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Huysuz yıldız",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yetenekli ama sette kriz çıkarır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çok yönlü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Her türde yarım uzmanlık bonusu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Doğal yetenek",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Genç yetenek: potansiyeline hızla ulaşır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Boğaz Setleri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yalılar, vapurlar, gece manzarası. Dizilerin ve magazinin kalbi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Boğazda gala",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yeni sezon tanıtım galası",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ege Koyları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Zeytinlikler, begonvilli sokaklar. Komedi ve romantik yapımlar için ideal.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Akdeniz Adaları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Issız koylar ve adalar. Ada yarışmaları ve aksiyon sahneleri.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Peri Bacaları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Balonlar, kayadan evler. Masalsı ve fantastik çekimler.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Balon festivali yayını",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gün doğumunda yüzlerce balon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayla Evleri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sisli yaylalar, ahşap evler. Duygusal dramların vazgeçilmezi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Doğu Dağları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Van · Ağrı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karlı zirveler, göller ve vahşi doğa. Doğa belgeselleri ve epik filmler.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Taş Konaklar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Taş sokaklar ve tarihi konaklar. Dönem dizileri ve tarih belgeselleri.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dev Heykeller",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Nemrut",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gizemli zirve. Korku ve gizem filmleri için tüyler ürpertici.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Başkent Haber Merkezi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Meclis, bakanlıklar ve canlı bağlantılar. Haberin merkezi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Marmara Dev Platoları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yeşil perdeler, dev hangarlar. Uzay serüvenleri ve yüksek bütçeli aksiyon.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Trakya Ovaları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Uçsuz ovalar. Savaş sahneleri ve süvari çekimleri.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Beyaz Travertenler",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Pamukkale",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Bembeyaz teraslar. Klip, reklam ve romantik çekimler.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Moda Podyumu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Paris",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Moda haftası, ışıltılı podyumlar ve aşk şehri.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Moda haftasında podyum",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kendi defilen, dünya basını",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sisli Sokaklar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Londra",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Polisiye ve dönem dizileri için klasik atmosfer.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gökdelen Stüdyoları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "New York",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gece talk show'ları, canlı haber ve dev ekranlar.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gala gecesi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünya basınına özel gösterim",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Tepe Platoları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Los Angeles",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünyanın film başkenti. Aksiyon, bilim kurgu, animasyon.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kırmızı halı ödül gecesi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Filmlerin dünya ödüllerine aday",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Neon Şehir",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Tokyo",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Neon ışıklar, robotlar ve animasyon kültürü.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Animasyon fuarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karakterlerin lisansları satılır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dizi Fuarı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Seul",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünyanın en büyük dizi pazarı. Dizilerini yurt dışına sat.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yurt dışına dizi satışı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dizilerinin yabancı yayın hakları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çöl Sarayı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dubai",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Lüks yarışmalar, çöl rallileri ve şaşaalı galalar.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Lüks gala",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünyanın zenginleri tek salonda",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karnaval Sahili",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Rio",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Samba, futbol ve renk cümbüşü.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Karnaval canlı yayını",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünyaya canlı yayın hakları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Savan Kampı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kenya",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Aslanlar, filler, büyük göç. Belgeselin zirvesi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Piramitler",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kahire",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Antik sırlar, çöl maceraları.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Buz Vadisi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "İzlanda",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Başka bir gezegen gibi: buzullar, volkanlar, kutup ışıkları.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Fantastik Vadiler",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yeni Zelanda",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Destansı manzaralar, fantastik dünyalar.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kutup Üssü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Antarktika",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünyanın en zor çekimi. Helikopter şart.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kapalı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Küçük ofis",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Menajerlik bürosu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Oyunculuk okulu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yetenek ajansı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ulusal ajans",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yıldız fabrikası",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Uluslararası ajans",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Global yetenek ağı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Efsaneler akademisi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Genel Müdür",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kanalın başı. Yayın gelirini artırır.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Biten sezonları yeniler, aynı kuşağa geri koyar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "reklam geliri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayın Planlama Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Akışı ve reklam sürelerini ayarlar.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hazır programları en iyi boş kuşağa koyar, reklam süresini ayarlar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "İnsan Kaynakları Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "İşe alım ve maaş pazarlıklarını yürütür.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kadroyu eğitime gönderir",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "imza ücreti indirimi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Pazarlama Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Markalarla görüşür, anlaşmaları büyütür.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "En iyi marka tekliflerini kabul eder",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "marka geliri",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Finans Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Giderleri kısar, kira ve bakım pazarlığı yapar.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kira ve bakım giderlerini düşürür",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "gider indirimi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sinema Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Filmlerin vizyon ve lisans işlerini yürütür.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Biten filmi vizyona sokar, vizyondan inen filmi platforma satar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "gişe",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ajans Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Genç yetenekleri yetiştirir, transferleri yönetir.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "İyi transfer tekliflerini kabul eder",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "genç gelişimi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hukuk Müdürü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Cezalar, davalar ve sözleşmeler.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayın Kurulu cezalarını azaltır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "ceza indirimi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Köşe Bakkal Çay",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mahalle Fırını",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ucuz Dünya Market",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Pırıl Deterjan",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sakız Pop",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Serinlik Kola",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Altın Çikolata",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kumru Turizm",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yudum Kahve",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mavi Hat GSM",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Volta Otomotiv",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Atlas Bank",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Zirve Sigorta",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Lezzet Burger",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Moda Park",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Novatek Telefon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Aurora Parfüm",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gökyüzü Havayolları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Titan Elektronik",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Prime Saat",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Orion Global",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Lumière Lüks",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Zenith Motors",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Stellar Tech",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Royal Crown Mücevher",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ürün yerleştirme",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Reklam kuşağı anlaşması",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Marka yüzü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Filmde ürün yerleştirme",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kanal sponsorluğu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🎬 Sezon finali: kim ölsün?",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" finali yazılıyor. Senaristler kararını bekliyor.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "{a} ölsün",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kötü adam ölsün",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kimse ölmesin, düğün olsun",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "💔 Aşk üçgeni",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" seyircisi {a} ile {b} arasında ikiye bölündü.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "{a} ile evlensin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "{b} ile kaçsın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kararsız kalsın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🕵️ Büyük sır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" bölümünde {a} karakterinin büyük sırrı ortaya çıkabilir.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sır şimdi açılsın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Finale saklayalım",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yeni bir sır ekleyelim",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🚑 Kaza sahnesi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" yeni bölüm: {a} karakteri trafik kazası geçiriyor.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hafızasını kaybetsin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Komaya girsin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hafif yaralansın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🏆 Büyük final: kim kazansın?",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" finalinde iki yarışmacı kaldı. Oylama mı, jüri mi?",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Halk oylaması (SMS)",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sürpriz üçüncü finalist",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Jüri karar versin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "😱 Sürpriz eleme",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" yapımcıları bu hafta sürpriz bir eleme planlıyor.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Favori elensin",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çift eleme yapılsın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Eleme olmasın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🎙️ Canlı yayında kavga!",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" konukları canlı yayında tartışmaya başladı.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayına devam!",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Reklama gir",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Barıştır, sarılsınlar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🎤 Sürpriz konuk",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" için sürpriz konuk ayarlanabilir.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Eski sevgiliyi çağır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çocukluk arkadaşı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Konuk yok",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "📸 Özel görüntüler",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" muhabiri ünlü bir çiftin gizli görüntülerini yakaladı.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hemen yayınla",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Bulanıklaştırıp yayınla",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayınlama",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🔴 Son dakika!",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" sırasında büyük bir son dakika haberi geldi.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Canlı yayına geç",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Uzman konuk çağır",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Akışa devam",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "⚽ Uzatmalar!",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" maçı uzatmaya gitti, sonraki program bekliyor.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayını uzat",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Penaltıları özel yayınla",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Akışa dön",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🐾 Nadir görüntü",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" ekibi nadir bir hayvanın izini buldu.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Günlerce bekle",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Drone ile tara",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Arşivden kullan",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "🎈 Yeni maskot",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "\"{s}\" için yeni bir maskot karakter tasarlandı.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ejderha maskot",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sevimli kedi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Eskisi kalsın",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mikrofon sustu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} konuşurken mikrofonu kesildi, stüdyo sessiz.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bağırarak devam et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} mikrofonsuz devam etti, seyirci ayakta alkışladı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host:gen} sesi duyulmadı, izleyiciler kanal değiştirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklam arası kurtardı, teknik ekip sorunu çözdü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklamdan dönüşte mikrofon hâlâ bozuktu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yazıyla anlaş",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} kartonlara yazarak konuştu, an viral oldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yazılar okunmadı, ortam karıştı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Elektrikler kesildi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Stüdyo bir anda karardı, yayın siyah ekranda.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Telefon ışıklarıyla devam",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Seyirciler telefon ışıklarını yaktı, büyülü bir an yaşandı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Karanlıkta kimse bir şey göremedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Jeneratörü bekle",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Jeneratör 20 saniyede devreye girdi, yayın kaldığı yerden sürdü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Jeneratör çalışmadı, yayın dakikalarca siyah kaldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Arşiv görüntüsü ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Eski efsane anlar ekrana geldi, izleyici nostalji yaşadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Arşivden yanlış kaset çıktı, izleyici şaşkın.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Teleprompter dondu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} okuyacak metni kaybetti, gözleri boşlukta.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ezbere doğaçla",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} doğaçlamayla şov yaptı, en iyi anı buydu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} kekeledi, sosyal medya alay etti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Konuğa söz ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Söz {guest:dat} geçti, sohbet çok samimi oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} de hazırlıksızdı, sessizlik çöktü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklamda metin düzeldi, kimse fark etmedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklamdan sonra teleprompter yine bozuldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Seyirci sahneye fırladı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Bir hayran güvenliği aşıp {host:dat} koşuyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sarıl ve sahneye al",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hayran ağlayarak teşekkür etti, an milyonlarca izlendi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hayran mikrofonu kaptı, ortalık karıştı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Güvenliği çağır",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Güvenlik nazikçe çıkardı, yayın sakinledi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Güvenlik sert davrandı, tepki çekti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Espriyle geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host:gen} esprisi salonu kırıp geçirdi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Espri yerini bulmadı, ortam gerildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yanlış isim!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host}, {guest:acc} yanlış isimle tanıttı. Herkes donup kaldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hemen özür dile",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Samimi özür herkesi gülümsetti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Özür de karışık çıktı, durum tuhaflaştı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kendinle dalga geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} kendiyle dalga geçti, kahkaha tufanı koptu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şaka anlaşılmadı, {guest} bozuldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hiçbir şey olmamış gibi",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kimse fark etmemiş, yayın akıp gitti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Herkes fark etti, kesit her yerde dönüyor.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kamera devrildi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ana kamera yere düştü, görüntü yamuk!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Telefonla çek",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Dikey telefon çekimi yeni nesle çok yakın geldi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Görüntü titredi, izleyici başı döndü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yedek kameraya geç",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reji yedek kameraya anında geçti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yedek kamera da bulanıktı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yamuk açıyla devam",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yamuk açı efsaneleşti, \"eğik yayın\" akımı başladı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici \"ne oluyor\" diye kanal değiştirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Çatıdan su damlıyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Stüdyonun tavanından {host:gen} kafasına su damlıyor.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şemsiye açıp devam",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şemsiyeli sunum yılın görüntüsü oldu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şemsiye dekoru devirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Teknik ekibi çağır",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Ekip kova koydu, yayın devam etti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Su kablolara kaçtı, yayın kesildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yağmur şarkısı söyle",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} yağmur şarkısı söyledi, salon eşlik etti!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Şarkı berbattı, alay konusu oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Konuk stüdyoyu terk ediyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} soruya sinirlendi, mikrofonu çıkarıp kalktı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Peşinden koş",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} kulise kadar koştu, {guest} gülerek geri döndü!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} kapıyı çarpıp gitti, kamera her şeyi çekti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yalnız devam et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} tek başına harika bir monolog yaptı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Boş koltuk ekranda kaldı, izleyici sıkıldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklamda barıştılar, kaldıkları yerden devam.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reklamdan sonra {guest} hâlâ yoktu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Konuk sır verdi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} canlı yayında yeni projesinin sırrını ağzından kaçırdı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Üstüne git, detay sor",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Haber tüm sitelerde manşet oldu, kaynak sizsiniz!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest:gen} menajeri yayını durdurttu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Konuyu kapat",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} jestinize teşekkür etti, tekrar gelmeye söz verdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici \"neden kapattın\" diye kızdı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Gizemli bırak",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Merak dalgası: herkes yarını bekliyor.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kimse anlamadı, an boşa gitti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Konuk ağlamaya başladı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} çocukluk anısını anlatırken gözyaşlarını tutamadı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yanına git, sarıl",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Duygusal an tüm Türkiye'yi ağlattı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Fazla dramatik bulundu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hüzünlü müzik ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Reji müzikle anı unutulmaz yaptı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Müzik yanlış çaldı: neşeli bir şarkı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{guest} toparlandı, yayın sakin devam etti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İzleyici \"duygusuz\" diye eleştirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Canlı yayına telefon!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Rakip kanalın yıldızı canlı yayını aradı, {host:dat} meydan okuyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Meydan okumayı kabul et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Atışma yılın televizyon anı seçildi!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "{host} cevap bulamadı, rakip kazandı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kibarca teşekkür et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Centilmence tavır çok beğenildi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "\"Korktu\" yorumları yağdı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hattı kes",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kesin tavır hayranları sevindirdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kaba bulundu, gündem oldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Hile iddiası!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yarışmacı, rakibinin cevapları kulaklıktan aldığını iddia ediyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Canlı yayında kontrol et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kulaklık boş çıktı, gerilim reytingi uçurdu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Kontrol uzun sürdü, yayın tıkandı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Soruyu yenile",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yeni soru herkesi rahatlattı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yeni soru daha da kolaydı, şüphe büyüdü.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İkisini de diskalifiye et",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Sert karar yarışmanın ciddiyetini gösterdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Seyirci isyan etti, protesto başladı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Butonlar çalışmıyor!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yarışmacıların butonları aynı anda yandı, kim önce bastı belli değil!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Taş kâğıt makas",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Taş kâğıt makas finali stüdyoyu coşturdu!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Seyirci \"ciddiyetsiz\" dedi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Soruyu tekrarla",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Tekrar sorulan soru adil bir sonuç verdi.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Butonlar yine bozuldu.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "İkisine de puan ver",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Cömert karar alkış aldı.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Diğer yarışmacılar itiraz etti.",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+},
+{
+"k": "Yarışmacı bayıldı!",
+"t": 0,
+"f": "lib/data/crisis_text.dart"
+}
+]

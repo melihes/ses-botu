@@ -1,0 +1,2292 @@
+[
+{
+"k": "Dağdelen",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pınarbaşı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerel Stüdyo",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bölgesel Stüdyo",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal Kanal",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Büyük Plato",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Medya Kampüsü",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Medya İmparatorluğu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Balkan Yayın Ağı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Avrasya Medya Grubu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kıtalararası Ağ",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Küresel Yayın Devi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dünya Medya İmparatorluğu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Efsanevi Medya Patronu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Saatler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Arabalar",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Evler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yatlar",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Özel Jet",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Adalar",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kronos Klasik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çelik kasa, sade şıklık.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Helvetia Royal",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Altın kasa, el işçiliği.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Aurum Tourbillon",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sınırlı üretim, koleksiyonluk.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Strada Sedan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Konforlu makam aracı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Vantor GT",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İki kapılı İtalyan tarzı GT.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Falco Hiper",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dünyada sadece 99 adet.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Şehir Rezidansı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Merkezde 3+1, manzaralı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Boğaz Manzaralı Villa",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Havuzlu, bahçeli.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuzey Ormanı Malikânesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kendi göleti olan tarihi malikâne.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Martı 40 Motoryat",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "12 metre, 6 kişilik.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Poyraz 80 Süperyat",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Jakuzili, 4 kabinli.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Okyanus 140 Megayat",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Helikopter pisti ve sinema salonu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bulut Jet S",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "8 kişilik iş jeti.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ufuk Jet XL",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kıtalararası uçuş menzili.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ege'de Küçük Ada",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Koylu, iskeleli, çam ağaçlı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akdeniz Özel Adası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kendi limanı ve villa köyü olan ada.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Derin Mavi Dalgıç",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "300 metreye dayanıklı, seramik çerçeve.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgâr 9X Speedster",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Arkadan motorlu efsane spor araba. Sınırlı seri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kartal 1967 Klasik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fabrikada yeniden üretilen klasik. Sadece 67 adet.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Volta E-Hiper",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Elektrikli hiper otomobil, 0-100 iki saniye.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Martı TV",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerel · Ege",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pusula TV",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerel · Karadeniz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Telesim",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bölgesel · Marmara",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuzey 24",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bölgesel · Haber",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mavi Ekran",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal · Aile",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yıldız Kanal",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal · Eğlence",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nova Türk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal · Dizi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ufuk Global",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uluslararası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sinema Kamerası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dizi ve belgesele sinema kalitesi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Steadicam Ekibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Titremeyen akıcı takip çekimleri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kurgu Odası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tüm yapımlar %25 daha hızlı biter.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kamera Vinci",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Stüdyo şovlarında görkemli çekimler.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Drone Ekibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Belgesel türünü açar, dizilere havadan çekim.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ses Stüdyosu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tüm programlarda temiz ses.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Canlı Yayın Aracı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Spor türünü açar, haberde sahadan canlı bağlantı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "LED Sanal Stüdyo",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Haber, magazin, talk show ve çocuk programlarına ışıltı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Görsel Efekt (VFX) Atölyesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bilim kurgu ve animasyon filmlerini açar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "8K Kamera Seti",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ultra yüksek çözünürlük: her yapım daha net.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Su Altı Kamera Ekibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Okyanus belgeselini açar; dalgıç kameramanlar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Örümcek Kamera",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Stadyumun üstünde kablolarla uçan kamera. Derbiyi açar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Helikopter Çekim Ekibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Havadan sinematik planlar. Süper yapımı açar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "IMAX Kamera",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dev perde kalitesi: filmler IMAX salonlarında oynar, uzay belgeselini açar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dolby Atmos Ses",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sinema salonunu titreten çok kanallı ses.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uydu Uplink Aracı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dünyanın her yerinden canlı yayın. Turnuvaları açar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Hareket Yakalama Stüdyosu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Oyuncu hareketlerini dijital karaktere aktarır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Verici Kulesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yayın erişimini %8 artırır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uydu Bağlantısı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yayın erişimini %12 artırır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Aksiyon",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pahalı ama gişenin kralı. Patlamalar, kovalamacalar!",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Komedi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ucuz çekilir, aileler bayılır. Gişede sürpriz yapar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dram",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Festivallerin gözdesi. Platformlarda uzun soluklu izlenir.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Korku",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Düşük bütçe, yüksek kâr. Platformlar korkuya bayılır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Romantik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İki iyi oyuncu yeter. Sevgililer gününün garantisi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bilim Kurgu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "VFX atölyesi ister. Dünya çapında platformların gözdesi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Animasyon",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "VFX atölyesi ister. Oyuncu gerekmez, çocuklar tekrar tekrar izler.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Son Kurşun",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Köprüdeki Takip",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece Operasyonu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Demir Yumruk",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kırmızı Alarm",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bizim Apartman Karışık",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Düğün Telaşı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yanlış Valiz",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kaynanam Tatilde",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Şanslı Bilet",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgârın Ardından",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sessiz Liman",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Babamın Saati",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Son Mektup",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kar Altında",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bodrum Katı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Terk Edilmiş Köy",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece Yarısı Sinyali",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuyu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fısıltılar",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Vapurda Tanıştık",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bir Bahar Akşamı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İki Kişilik Şemsiye",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yağmurdan Sonra",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yörünge 9",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Zaman Kapısı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mars Kolonisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Son İstasyon",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuantum Gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Minik Martı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sihirli Kalem",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Robot ve Kedi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ormanın Bekçileri",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uzay Tavşanı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Seyirlik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerli dizi ve filmler",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akış+",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gençlerin favorisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Perdeli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sinema severlerin adresi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Galaksi Play",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bölgenin en büyüğü",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kutu Global",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dünya çapında yayın",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Frekans 9 FM",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Magazin ve talk show programlarını radyoda tanıtır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Magazin & talk show reytingi +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Günlük Manşet",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kendi gazeten: haberlerin güvenilirliği artar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Haber reytingi +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Oyunculuk Akademisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yeni yetenekler yetiştirir.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İş ilanlarında yetenek +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Reklam Ajansı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Reklam kuşaklarını daha pahalıya satar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Reklam fiyatı +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nota Müzik Şirketi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dizi ve film müzikleri besteler.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dizi ve film kalitesi +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Plato Kiralama",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Boş platolarını diğer yapımcılara kiralar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çekim süresi -{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Beyazperde Salonları",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sinema salonları zinciri. Filmlerin kendi salonlarında oynar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gişe geliri +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ses & Dublaj Stüdyosu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Filmlerini yabancı dillere çevirir.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Platform lisans ücretleri +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kıyı Oteli & Film Festivali",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Her yaz yıldızların akın ettiği festival oteli.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Prestij +{v}",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gündüz dizisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ev içinde geçen sıcak aile hikâyesi. Ucuz ve sade.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mahalle dizisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mahallede dostluk, aşk ve dedikodu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Komedi dizisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Seyircili çekilen, kahkahalı aile komedisi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Polisiye",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece çekimleri, sirenler, kovalamacalar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dönem dizisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Saraylar, kostümler, görkemli dekorlar.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Süper yapım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dünyaya satılacak dev bütçeli epik yapım.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bilgi yarışması",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Klasik soru-cevap. Ucuz, sevimli, sadık izleyici.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çiftler yarışması",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Eşler birbirini ne kadar tanıyor? Kahkaha garantili.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Şans çarkı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çark döner, harfler açılır, ödüller dağılır.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ses yarışması",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Jüri koltukları dönüyor, en güzel ses kazanıyor.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yetenek şovu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Jüri önünde her türlü yetenek: dans, sihir, akrobasi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İki takım, ıssız bir ada, dev prodüksiyon. Drone ekibi şart.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerel bülten",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tek sunucu, sade masa, şehir haberleri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ana haber",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dev ekranlar, dönen dünya, ülke gündemi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tartışma programı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dört konuk, sıcak gündem, yüksek ses!",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sahadan canlı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Canlı yayın aracıyla olay yerinden bağlantı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Seçim gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Canlı sonuçlar, grafikler, sabaha kadar yayın.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Stüdyo magazini",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İki sunucu, bol dedikodu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kırmızı halı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ünlülerin geçidi, flaş patlamaları.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Paparazzi takibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece sokaklarda ünlü avı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ödül gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yılın yıldızlarına ödüller, canlı tören.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sabah kuşağı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mutfakta kahve eşliğinde sohbet.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gece talk show",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Şehir manzarası, ünlü konuklar, esprili sunucu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Stand-up gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tuğla duvar, tek spot, bol kahkaha.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Skeç şovu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kostümlü komedi skeçleri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yılbaşı özel",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Havai fişekler, dev kadro, rekor reyting.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Doğa belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dağlar, ormanlar, vahşi yaşam.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Okyanus belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mercanlar ve derin deniz canlıları.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tarih belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Antik kentlerin sırları.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uzay belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gezegenler, roketler, sonsuz evren.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Spor bülteni",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Günün skorları ve yorumları.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Futbol maçı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Canlı lig maçı yayını.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Basketbol maçı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Parkede heyecan, son saniye basketleri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Derbi gecesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Meşaleler, dev tribün, yılın maçı.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uluslararası turnuva",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kıtalar arası kupa yayın hakları.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çizgi film kuşağı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sevimli karakterler, ucuz ve sürekli.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kukla tiyatrosu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çocukların bayıldığı kukla gösterisi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bilim atölyesi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fokurdayan deneyler, eğlenceli bilim.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çocuk şarkı yarışması",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gökkuşağı sahnesinde minik sesler.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Oyun",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yemek",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Vlog",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Teknoloji",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Güzellik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Müzik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Videom",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Fırtına Cola",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Köpük Deterjan",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Lezzet Çikolata",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Hızlı Kargo",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mavi Banka",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Çıtır Cips",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Parla Diş Macunu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Rüzgâr Turizm",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bulut Telekom",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sıcak Fırın Bisküvi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "MRTV",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yerel yayın",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "PSLA",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Pusula Medya",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "TLSM",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bölgesel yayın",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "KZY24",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuzey 24 Haber",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "MVEK",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Mavi Ekran Grubu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal yayın",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "YLDZ",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Eğlence",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "NOVA",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nova Türk Yapım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dizi yapımı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "UFUK",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "SYRL",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Seyirlik Dijital",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Dijital platform",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "AKIS",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Akış+ Teknoloji",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "GLKS",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "VDOM",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Video platformu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "BYZP",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Beyazperde Sinemaları",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sinema",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "NOTA",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Nota Müzik",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "REKL",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Reklamix Ajans",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Reklam",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "UYDU",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yörünge Uydu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Altyapı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Holding",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Medya Grubu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yatırım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yapım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Grup",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Global",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Medya",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Trafik Güvenliği Kamu Spotu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulaştırma Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Emniyet kemeri ve hız kuralları için 30 saniyelik kamu spotu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Deprem Bilinci Kampanyası",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Afet Hazırlık Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Okullarda ve televizyonda yayınlanacak bilinçlendirme filmleri.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Bakanlık Çocuk Eğitim Dizisi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Eğitim Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "İlkokul çocukları için bilim ve doğa anlatan eğlenceli dizi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Milli Takım Marşı Klibi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Spor Federasyonu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Turnuva öncesi taraftarları coşturacak resmi marşın klip çekimi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Cumhuriyet Bayramı Özel Yayını",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kamu Yayın Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Tören alanından canlı bağlantılı, konserli bayram gecesi yayını.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Milli Takım Tanıtım Filmi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Oyuncuların hikâyeleriyle turnuva öncesi tanıtım filmi.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Turizm Tanıtım Filmi",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Turizm Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Koylardan dağlara ülkenin güzelliklerini dünyaya tanıtan film.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kültür Mirası Belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kültür Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Antik kentler ve batık gemiler: su altı ve havadan çekimli belgesel.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Olimpiyat Hazırlık Belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Gençlik ve Spor Kurulu",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Sporcuların olimpiyata giden yolculuğu, 8K kalitede.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Milli Maç Yayın Hakkı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Milli takımın eleme maçlarının canlı yayın prodüksiyonu.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uluslararası Film Festivali Açılışı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kırmızı halıdan IMAX perdeye, dünya basınına canlı açılış töreni.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ulusal Uzay Ajansı Belgeseli",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uzay Ajansı",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Uydu fırlatma görevinin IMAX ve hareket yakalama destekli belgeseli.",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Anadolu Yapım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Boğaz Film",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kuzey Medya",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Ege Prodüksiyon",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Kapadokya Stüdyoları",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Marmara Yapım",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Toros Film",
+"t": 0,
+"f": "lib/data/content.dart"
+},
+{
+"k": "Yapım A.Ş.",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Film",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Film Yapım",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Prodüksiyon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Stüdyoları",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yapımevi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Televizyon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yayıncılık",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kreatif",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ajans",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ay",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Esmer",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yıldız",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Martı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çınar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Poyraz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Lodos",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kartal",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mavi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gökkuşağı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Anka",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Toros",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kapadokya",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Boğaz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gümüş",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Altın Kare",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sarmaşık",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kervan",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Fener",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Pusula",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Hilal",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Güneş",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dalga",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dağ",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Alev",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Elmas",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Taç",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kanat",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kalp",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Şimşek",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yaprak",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Göz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Film şeridi",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kamera",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Mikrofon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Nota",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kalkan",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çark",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Atom",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kelebek",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ok",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sonsuzluk",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kule",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Anten",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Uydu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ekran",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Oynat",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kayıt",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Klaket",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Spot ışığı",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Megafon",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kupa",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Roket",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Gezegen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kristal",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Üçgen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Küp",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Spiral",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Sinyal",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çiçek",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ağaç",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Balık",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Dünya",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Bulut",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Damla",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Anahtar",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Ateş topu",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Çerçevesiz",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Daire",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Kare",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Altıgen",
+"t": 0,
+"f": "lib/data/content2.dart"
+},
+{
+"k": "Yıldız ışığı",
+"t": 0,
+"f": "lib/data/content2.dart"
+}
+]
